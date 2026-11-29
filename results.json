@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T06:07:51.603Z",
+  "generated": "2026-11-29T06:18:36.623Z",
   "results": [
     {
       "id": 560643,
@@ -110,6 +110,36 @@
       "homeScore": 3,
       "awayScore": 2,
       "winner": "home"
+    },
+    {
+      "id": 560652,
+      "date": "2026-11-28T15:00:00Z",
+      "league": "PL",
+      "homeTeam": "Leeds United",
+      "awayTeam": "Coventry City",
+      "homeScore": 3,
+      "awayScore": 0,
+      "winner": "home"
+    },
+    {
+      "id": 560655,
+      "date": "2026-11-28T15:00:00Z",
+      "league": "PL",
+      "homeTeam": "Man United",
+      "awayTeam": "Brentford",
+      "homeScore": 0,
+      "awayScore": 4,
+      "winner": "away"
+    },
+    {
+      "id": 560653,
+      "date": "2026-11-28T17:30:00Z",
+      "league": "PL",
+      "homeTeam": "Ipswich Town",
+      "awayTeam": "Aston Villa",
+      "homeScore": 2,
+      "awayScore": 2,
+      "winner": "draw"
     },
     {
       "id": 561944,
@@ -358,6 +388,106 @@
       "homeTeam": "Southampton",
       "awayTeam": "Middlesbrough",
       "homeScore": 2,
+      "awayScore": 0,
+      "winner": "home"
+    },
+    {
+      "id": 561969,
+      "date": "2026-11-28T12:30:00Z",
+      "league": "ELC",
+      "homeTeam": "Blackburn",
+      "awayTeam": "Charlton",
+      "homeScore": 1,
+      "awayScore": 0,
+      "winner": "home"
+    },
+    {
+      "id": 561972,
+      "date": "2026-11-28T12:30:00Z",
+      "league": "ELC",
+      "homeTeam": "Lincoln City",
+      "awayTeam": "Wolverhampton",
+      "homeScore": 0,
+      "awayScore": 0,
+      "winner": "draw"
+    },
+    {
+      "id": 561973,
+      "date": "2026-11-28T12:30:00Z",
+      "league": "ELC",
+      "homeTeam": "Preston NE",
+      "awayTeam": "Norwich",
+      "homeScore": 1,
+      "awayScore": 1,
+      "winner": "draw"
+    },
+    {
+      "id": 561965,
+      "date": "2026-11-28T15:00:00Z",
+      "league": "ELC",
+      "homeTeam": "Wrexham",
+      "awayTeam": "Portsmouth",
+      "homeScore": 1,
+      "awayScore": 0,
+      "winner": "home"
+    },
+    {
+      "id": 561966,
+      "date": "2026-11-28T15:00:00Z",
+      "league": "ELC",
+      "homeTeam": "QPR",
+      "awayTeam": "Sheffield Utd",
+      "homeScore": 1,
+      "awayScore": 1,
+      "winner": "draw"
+    },
+    {
+      "id": 561967,
+      "date": "2026-11-28T15:00:00Z",
+      "league": "ELC",
+      "homeTeam": "Millwall",
+      "awayTeam": "Burnley",
+      "homeScore": 0,
+      "awayScore": 1,
+      "winner": "away"
+    },
+    {
+      "id": 561970,
+      "date": "2026-11-28T15:00:00Z",
+      "league": "ELC",
+      "homeTeam": "Birmingham",
+      "awayTeam": "Bolton",
+      "homeScore": 2,
+      "awayScore": 4,
+      "winner": "away"
+    },
+    {
+      "id": 561971,
+      "date": "2026-11-28T15:00:00Z",
+      "league": "ELC",
+      "homeTeam": "Derby County",
+      "awayTeam": "Watford",
+      "homeScore": 0,
+      "awayScore": 0,
+      "winner": "draw"
+    },
+    {
+      "id": 561974,
+      "date": "2026-11-28T15:00:00Z",
+      "league": "ELC",
+      "homeTeam": "West Ham",
+      "awayTeam": "Stoke",
+      "homeScore": 1,
+      "awayScore": 0,
+      "winner": "home"
+    },
+    {
+      "id": 561975,
+      "date": "2026-11-28T15:00:00Z",
+      "league": "ELC",
+      "homeTeam": "West Brom",
+      "awayTeam": "Bristol City",
+      "homeScore": 1,
       "awayScore": 0,
       "winner": "home"
     }
