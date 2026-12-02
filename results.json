@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T06:18:11.257Z",
+  "generated": "2026-12-02T06:07:53.042Z",
   "results": [
     {
       "id": 560643,
@@ -200,6 +200,16 @@
       "homeScore": 2,
       "awayScore": 2,
       "winner": "draw"
+    },
+    {
+      "id": 560668,
+      "date": "2026-12-01T20:00:00Z",
+      "league": "PL",
+      "homeTeam": "Coventry City",
+      "awayTeam": "Ipswich Town",
+      "homeScore": 2,
+      "awayScore": 0,
+      "winner": "home"
     },
     {
       "id": 561944,
