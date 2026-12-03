@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T06:07:53.042Z",
+  "generated": "2026-12-03T06:17:45.758Z",
   "results": [
     {
       "id": 560643,
@@ -210,6 +210,86 @@
       "homeScore": 2,
       "awayScore": 0,
       "winner": "home"
+    },
+    {
+      "id": 560663,
+      "date": "2026-12-02T19:30:00Z",
+      "league": "PL",
+      "homeTeam": "Liverpool",
+      "awayTeam": "Sunderland",
+      "homeScore": 2,
+      "awayScore": 1,
+      "winner": "home"
+    },
+    {
+      "id": 560664,
+      "date": "2026-12-02T19:30:00Z",
+      "league": "PL",
+      "homeTeam": "Hull City",
+      "awayTeam": "Nottingham",
+      "homeScore": 1,
+      "awayScore": 1,
+      "winner": "draw"
+    },
+    {
+      "id": 560665,
+      "date": "2026-12-02T19:30:00Z",
+      "league": "PL",
+      "homeTeam": "Chelsea",
+      "awayTeam": "Crystal Palace",
+      "homeScore": 2,
+      "awayScore": 1,
+      "winner": "home"
+    },
+    {
+      "id": 560669,
+      "date": "2026-12-02T19:30:00Z",
+      "league": "PL",
+      "homeTeam": "Man City",
+      "awayTeam": "Leeds United",
+      "homeScore": 2,
+      "awayScore": 0,
+      "winner": "home"
+    },
+    {
+      "id": 560666,
+      "date": "2026-12-02T20:15:00Z",
+      "league": "PL",
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Everton",
+      "homeScore": 2,
+      "awayScore": 1,
+      "winner": "home"
+    },
+    {
+      "id": 560667,
+      "date": "2026-12-02T20:15:00Z",
+      "league": "PL",
+      "homeTeam": "Brentford",
+      "awayTeam": "Arsenal",
+      "homeScore": 1,
+      "awayScore": 1,
+      "winner": "draw"
+    },
+    {
+      "id": 560670,
+      "date": "2026-12-02T20:15:00Z",
+      "league": "PL",
+      "homeTeam": "Newcastle",
+      "awayTeam": "Man United",
+      "homeScore": 2,
+      "awayScore": 1,
+      "winner": "home"
+    },
+    {
+      "id": 560671,
+      "date": "2026-12-02T20:15:00Z",
+      "league": "PL",
+      "homeTeam": "Bournemouth",
+      "awayTeam": "Brighton Hove",
+      "homeScore": 0,
+      "awayScore": 0,
+      "winner": "draw"
     },
     {
       "id": 561944,
