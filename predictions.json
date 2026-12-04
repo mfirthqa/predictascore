@@ -1,200 +1,8 @@
 {
-  "generated": "2026-12-03T06:17:45.755Z",
-  "totalPredictions": 57,
-  "apiCalls": 65,
+  "generated": "2026-12-04T06:06:59.452Z",
+  "totalPredictions": 56,
+  "apiCalls": 63,
   "predictions": [
-    {
-      "fixture": {
-        "id": 560662,
-        "date": "2026-12-03T20:00:00Z",
-        "venue": "TBC",
-        "matchday": 13,
-        "referee": null
-      },
-      "league": {
-        "code": "PL",
-        "name": "Premier League",
-        "shortName": "PL"
-      },
-      "homeTeam": {
-        "id": 73,
-        "name": "Tottenham",
-        "fullName": "Tottenham Hotspur FC",
-        "crest": "https://crests.football-data.org/73.png",
-        "form": "WWLWWW",
-        "rank": 11,
-        "points": 18
-      },
-      "awayTeam": {
-        "id": 63,
-        "name": "Fulham",
-        "fullName": "Fulham FC",
-        "crest": "https://crests.football-data.org/63.png",
-        "form": "LDDDWW",
-        "rank": 17,
-        "points": 11
-      },
-      "prediction": {
-        "homeXG": 1.22,
-        "awayXG": 0.41,
-        "predictedScore": "1-0",
-        "predictedScoreProb": 23.9,
-        "outcomes": {
-          "homeWin": 57,
-          "draw": 30.6,
-          "awayWin": 12.4
-        },
-        "topScores": [
-          {
-            "score": "1-0",
-            "probability": 23.9
-          },
-          {
-            "score": "0-0",
-            "probability": 19.6
-          },
-          {
-            "score": "2-0",
-            "probability": 14.6
-          },
-          {
-            "score": "1-1",
-            "probability": 9.8
-          },
-          {
-            "score": "0-1",
-            "probability": 8
-          }
-        ],
-        "factors": [
-          "Venue: 50% home win rate",
-          "Home injuries: 5 out: Tel (£5.6m, Ankle injury - Expected back 6 Dec), Sávio (£6.4m, Hamstring injury - Unknown return date), Xavi (£5.9m, Knee injury - Unknown return date) +2 more",
-          "Home injuries: 2 doubtful: Tosin (Calf injury - 75% chance of playing), Bergvall (Illness - 75% chance of playing)",
-          "Away injuries: 4 out: Bobb (£5.5m, Groin injury - Expected back 16 Jan), Andersen (£5m, Unspecified injury - Unknown return date), Smith Rowe (£5.2m, Hip injury - Expected back 12 Dec) +1 more",
-          "Weather: good conditions (9°C, wind 6km/h)",
-          "Home motivation: mid-table (11th)",
-          "Home motivation: strong recent form (WWLWWW)",
-          "Away motivation: close to relegation zone (17th)",
-          "H2H: h2h balanced (home 4W/1D/4L, away 4W/1D/4L from 9)"
-        ],
-        "model": {
-          "homeAttackStr": 1.121,
-          "homeDefenceStr": 0.594,
-          "awayAttackStr": 0.617,
-          "awayDefenceStr": 0.589
-        }
-      },
-      "likelyScorers": {
-        "home": null,
-        "away": null
-      },
-      "discipline": {
-        "home": {
-          "avgCardsPerGame": 3.5,
-          "gamesSampled": 2
-        },
-        "away": {
-          "avgCardsPerGame": 1.5,
-          "gamesSampled": 2
-        }
-      },
-      "weather": {
-        "temp": 9,
-        "feelsLike": 9,
-        "wind": 6,
-        "windGust": 14,
-        "rain": 0,
-        "humidity": 97,
-        "description": "Clear"
-      },
-      "injuries": {
-        "home": [
-          {
-            "player": "Tosin",
-            "type": "Questionable",
-            "reason": "Calf injury - 75% chance of playing",
-            "importance": 0.139,
-            "cost": 4.3
-          },
-          {
-            "player": "Sávio",
-            "type": "Missing Fixture",
-            "reason": "Hamstring injury - Unknown return date",
-            "importance": 0.399,
-            "cost": 6.4
-          },
-          {
-            "player": "Xavi",
-            "type": "Missing Fixture",
-            "reason": "Knee injury - Unknown return date",
-            "importance": 0.147,
-            "cost": 5.9
-          },
-          {
-            "player": "Tel",
-            "type": "Missing Fixture",
-            "reason": "Ankle injury - Expected back 6 Dec",
-            "importance": 0.468,
-            "cost": 5.6
-          },
-          {
-            "player": "Odobert",
-            "type": "Missing Fixture",
-            "reason": "Knee injury - Unknown return date",
-            "importance": 0.137,
-            "cost": 5.5
-          },
-          {
-            "player": "Bergvall",
-            "type": "Questionable",
-            "reason": "Illness - 75% chance of playing",
-            "importance": 0.201,
-            "cost": 5.3
-          },
-          {
-            "player": "Mudryk",
-            "type": "Missing Fixture",
-            "reason": "Ankle injury - Unknown return date",
-            "importance": 0.137,
-            "cost": 5.2
-          }
-        ],
-        "away": [
-          {
-            "player": "Lecomte",
-            "type": "Missing Fixture",
-            "reason": "Achilles injury - Unknown return date",
-            "importance": 0.1,
-            "cost": 4
-          },
-          {
-            "player": "Andersen",
-            "type": "Missing Fixture",
-            "reason": "Unspecified injury - Unknown return date",
-            "importance": 0.191,
-            "cost": 5
-          },
-          {
-            "player": "Smith Rowe",
-            "type": "Missing Fixture",
-            "reason": "Hip injury - Expected back 12 Dec",
-            "importance": 0.168,
-            "cost": 5.2
-          },
-          {
-            "player": "Bobb",
-            "type": "Missing Fixture",
-            "reason": "Groin injury - Expected back 16 Jan",
-            "importance": 0.726,
-            "cost": 5.5
-          }
-        ]
-      },
-      "daysRest": {
-        "home": 4,
-        "away": 4
-      }
-    },
     {
       "fixture": {
         "id": 560676,
@@ -214,7 +22,7 @@
         "fullName": "Chelsea FC",
         "crest": "https://crests.football-data.org/61.png",
         "form": "WLLLWL",
-        "rank": 8,
+        "rank": 9,
         "points": 19
       },
       "awayTeam": {
@@ -227,7 +35,7 @@
         "points": 25
       },
       "prediction": {
-        "homeXG": 1.3,
+        "homeXG": 1.31,
         "awayXG": 2.32,
         "predictedScore": "1-2",
         "predictedScoreProb": 9.4,
@@ -265,27 +73,21 @@
           "Home injuries: 6 out: João Pedro (£7.5m, Thigh injury - Unknown return date), Lacroix (£5.8m, Hamstring injury - Unknown return date), Hato (£4.4m, Back injury - Unknown return date) +3 more",
           "Away injuries: 6 out: Gakpo (£7.1m, Calf injury - Expected back 5 Dec), Gravenberch (£5.8m, Foot injury - Unknown return date), Ekitiké (£7.4m, Achilles injury - Unknown return date) +3 more",
           "Weather: good conditions (9°C, wind 4km/h)",
-          "Home motivation: mid-table (8th)",
+          "Home motivation: mid-table (9th)",
           "Away motivation: playoff/European contention (3th)",
           "Away motivation: strong recent form (WDWWLW)",
           "H2H: h2h balanced (home 2W/4D/2L, away 2W/4D/2L from 8)"
         ],
         "model": {
-          "homeAttackStr": 1.322,
-          "homeDefenceStr": 1.488,
-          "awayAttackStr": 1.464,
-          "awayDefenceStr": 0.575
+          "homeAttackStr": 1.325,
+          "homeDefenceStr": 1.49,
+          "awayAttackStr": 1.467,
+          "awayDefenceStr": 0.577
         }
       },
       "likelyScorers": {
-        "home": {
-          "name": "João Pedro",
-          "goals": 5
-        },
-        "away": {
-          "name": "Alexander Isak",
-          "goals": 7
-        }
+        "home": null,
+        "away": null
       },
       "discipline": {
         "home": {
@@ -301,9 +103,9 @@
         "temp": 9,
         "feelsLike": 9,
         "wind": 4,
-        "windGust": 13,
+        "windGust": 11,
         "rain": 0,
-        "humidity": 91,
+        "humidity": 90,
         "description": "Clear"
       },
       "injuries": {
@@ -433,12 +235,12 @@
         "points": 15
       },
       "prediction": {
-        "homeXG": 2.26,
+        "homeXG": 2.27,
         "awayXG": 1.2,
         "predictedScore": "2-1",
         "predictedScoreProb": 9.6,
         "outcomes": {
-          "homeWin": 60.4,
+          "homeWin": 60.5,
           "draw": 19.5,
           "awayWin": 19.2
         },
@@ -478,17 +280,14 @@
           "H2H: no h2h data"
         ],
         "model": {
-          "homeAttackStr": 0.982,
-          "homeDefenceStr": 2.268,
-          "awayAttackStr": 0.482,
-          "awayDefenceStr": 1.525
+          "homeAttackStr": 0.984,
+          "homeDefenceStr": 2.272,
+          "awayAttackStr": 0.483,
+          "awayDefenceStr": 1.529
         }
       },
       "likelyScorers": {
-        "home": {
-          "name": "Bruno Fernandes",
-          "goals": 4
-        },
+        "home": null,
         "away": null
       },
       "discipline": {
@@ -505,9 +304,9 @@
         "temp": 9,
         "feelsLike": 9,
         "wind": 1,
-        "windGust": 6,
+        "windGust": 5,
         "rain": 0,
-        "humidity": 89,
+        "humidity": 88,
         "description": "Clear"
       },
       "injuries": {
@@ -626,65 +425,62 @@
         "fullName": "Ipswich Town FC",
         "crest": "https://crests.football-data.org/349.png",
         "form": "LDLLDD",
-        "rank": 16,
+        "rank": 17,
         "points": 12
       },
       "prediction": {
-        "homeXG": 3.52,
+        "homeXG": 3.48,
         "awayXG": 0.36,
         "predictedScore": "3-0",
-        "predictedScoreProb": 15,
+        "predictedScoreProb": 15.1,
         "outcomes": {
-          "homeWin": 86.1,
-          "draw": 5.6,
+          "homeWin": 86.2,
+          "draw": 5.8,
           "awayWin": 1.6
         },
         "topScores": [
           {
             "score": "3-0",
-            "probability": 15
+            "probability": 15.1
           },
           {
             "score": "4-0",
-            "probability": 13.2
+            "probability": 13.1
           },
           {
             "score": "2-0",
-            "probability": 12.7
+            "probability": 13
           },
           {
             "score": "5-0",
-            "probability": 9.3
+            "probability": 9.1
           },
           {
             "score": "1-0",
-            "probability": 7.2
+            "probability": 7.5
           }
         ],
         "factors": [
           "Venue: 50% home win rate",
           "Fatigue: home team only 3 days rest",
-          "Home injuries: 1 out: Mateo Joseph (£4.4m, Knee injury - Unknown return date)",
-          "Home injuries: 1 doubtful: Gudmundsson (Back injury - 75% chance of playing)",
+          "Home injuries: 2 out: James (£4.9m, Hamstring injury - Unknown return date), Mateo Joseph (£4.4m, Knee injury - Unknown return date)",
+          "Home injuries: 1 doubtful: Gudmundsson (Back injury - 50% chance of playing)",
           "Away injuries: no injuries reported",
           "Weather: good conditions (9°C, wind 1km/h)",
           "Home motivation: mid-table (7th)",
-          "Away motivation: close to relegation zone (16th)",
+          "Away motivation: close to relegation zone (17th)",
           "Away motivation: poor recent form (LDLLDD)",
           "H2H: h2h favours home team (home 2W/0D/0L from 2)"
         ],
         "model": {
-          "homeAttackStr": 1.211,
+          "homeAttackStr": 1.214,
           "homeDefenceStr": 0.369,
-          "awayAttackStr": 0.838,
-          "awayDefenceStr": 1.511
+          "awayAttackStr": 0.839,
+          "awayDefenceStr": 1.514
         }
       },
       "likelyScorers": {
-        "home": {
-          "name": "Dominic Calvert-Lewin",
-          "goals": 5
-        },
+        "home": null,
         "away": null
       },
       "discipline": {
@@ -701,9 +497,9 @@
         "temp": 9,
         "feelsLike": 9,
         "wind": 1,
-        "windGust": 6,
+        "windGust": 5,
         "rain": 0,
-        "humidity": 89,
+        "humidity": 88,
         "description": "Clear"
       },
       "injuries": {
@@ -711,9 +507,16 @@
           {
             "player": "Gudmundsson",
             "type": "Questionable",
-            "reason": "Back injury - 75% chance of playing",
+            "reason": "Back injury - 50% chance of playing",
             "importance": 0.501,
             "cost": 4.5
+          },
+          {
+            "player": "James",
+            "type": "Missing Fixture",
+            "reason": "Hamstring injury - Unknown return date",
+            "importance": 0.181,
+            "cost": 4.9
           },
           {
             "player": "Mateo Joseph",
@@ -758,35 +561,35 @@
         "fullName": "Hull City AFC",
         "crest": "https://crests.football-data.org/322.png",
         "form": "DWWLDD",
-        "rank": 10,
+        "rank": 11,
         "points": 18
       },
       "prediction": {
-        "homeXG": 1.42,
-        "awayXG": 0.39,
+        "homeXG": 1.43,
+        "awayXG": 0.38,
         "predictedScore": "1-0",
-        "predictedScoreProb": 23.3,
+        "predictedScoreProb": 23.5,
         "outcomes": {
-          "homeWin": 63.4,
-          "draw": 26.7,
-          "awayWin": 9.9
+          "homeWin": 63.6,
+          "draw": 26.6,
+          "awayWin": 9.7
         },
         "topScores": [
           {
             "score": "1-0",
-            "probability": 23.3
+            "probability": 23.5
           },
           {
             "score": "2-0",
-            "probability": 16.6
+            "probability": 16.7
           },
           {
             "score": "0-0",
-            "probability": 16.4
+            "probability": 16.5
           },
           {
             "score": "1-1",
-            "probability": 9
+            "probability": 8.9
           },
           {
             "score": "3-0",
@@ -799,29 +602,23 @@
           "Fatigue: away team only 3 days rest",
           "Home injuries: 3 out: Tóth.A (£4.9m, Hamstring injury - Unknown return date), Sanchez (£4.4m, Ankle injury - Unknown return date), J.Araujo (£4.4m, Thigh injury - Unknown return date)",
           "Away injuries: 6 out: McBurnie (£5.6m, Suspended until 14 Dec), Iroegbunam (£5m, Hamstring injury - Unknown return date), Gelhardt (£5m, Thigh injury - Expected back 14 Dec) +3 more",
-          "Away injuries: 2 doubtful: Hughes (Groin injury - 50% chance of playing), Gyabi (Thigh injury - 75% chance of playing)",
+          "Away injuries: 5 doubtful: Hughes (Groin injury - 50% chance of playing), Giles (Thigh injury - 75% chance of playing) +3 more",
           "Weather: good conditions (9°C, wind 1km/h)",
           "Home motivation: playoff/European contention (5th)",
           "Home motivation: strong recent form (DWWWWW)",
-          "Away motivation: mid-table (10th)",
+          "Away motivation: mid-table (11th)",
           "H2H: h2h balanced (home 0W/1D/1L, away 1W/1D/0L from 2)"
         ],
         "model": {
-          "homeAttackStr": 0.836,
+          "homeAttackStr": 0.838,
           "homeDefenceStr": 0.35,
-          "awayAttackStr": 1.104,
-          "awayDefenceStr": 0.923
+          "awayAttackStr": 1.106,
+          "awayDefenceStr": 0.925
         }
       },
       "likelyScorers": {
-        "home": {
-          "name": "Marcus Tavernier",
-          "goals": 6
-        },
-        "away": {
-          "name": "Oliver McBurnie",
-          "goals": 6
-        }
+        "home": null,
+        "away": null
       },
       "discipline": {
         "home": {
@@ -837,9 +634,9 @@
         "temp": 9,
         "feelsLike": 9,
         "wind": 1,
-        "windGust": 6,
+        "windGust": 5,
         "rain": 0,
-        "humidity": 89,
+        "humidity": 88,
         "description": "Clear"
       },
       "injuries": {
@@ -882,6 +679,13 @@
             "cost": 3.9
           },
           {
+            "player": "Giles",
+            "type": "Questionable",
+            "reason": "Thigh injury - 75% chance of playing",
+            "importance": 0.439,
+            "cost": 4
+          },
+          {
             "player": "Matazo",
             "type": "Missing Fixture",
             "reason": "Knee injury - Unknown return date",
@@ -922,6 +726,20 @@
             "reason": "Groin injury - Unknown return date",
             "importance": 0.178,
             "cost": 4.9
+          },
+          {
+            "player": "Stroud",
+            "type": "Questionable",
+            "reason": "Calf injury - 25% chance of playing",
+            "importance": 0.369,
+            "cost": 4.9
+          },
+          {
+            "player": "Norton-Cuffy",
+            "type": "Questionable",
+            "reason": "Knee injury - 75% chance of playing",
+            "importance": 0.184,
+            "cost": 3.9
           }
         ]
       },
@@ -967,9 +785,9 @@
         "predictedScore": "2-0",
         "predictedScoreProb": 12.8,
         "outcomes": {
-          "homeWin": 70.1,
-          "draw": 18,
-          "awayWin": 11.1
+          "homeWin": 70.3,
+          "draw": 17.9,
+          "awayWin": 11
         },
         "topScores": [
           {
@@ -978,11 +796,11 @@
           },
           {
             "score": "1-0",
-            "probability": 11.5
+            "probability": 11.6
           },
           {
             "score": "2-1",
-            "probability": 9.5
+            "probability": 9.4
           },
           {
             "score": "3-0",
@@ -990,7 +808,7 @@
           },
           {
             "score": "1-1",
-            "probability": 8.6
+            "probability": 8.5
           }
         ],
         "factors": [
@@ -999,7 +817,7 @@
           "Fatigue: away team only 3 days rest",
           "Home injuries: 2 out: Ruggeri (£4.3m, Hamstring injury - Expected back 2 Jan), Onana (£4.9m, Knee injury - Unknown return date)",
           "Away injuries: 2 out: Sarr (£6.2m, Groin injury - Expected back 5 Dec), Chadi Riad (£4.3m, Knee injury - Unknown return date)",
-          "Away injuries: 1 doubtful: Tomiyasu (Calf injury - 25% chance of playing)",
+          "Away injuries: 2 doubtful: Mitchell (Unspecified injury - 75% chance of playing), Tomiyasu (Calf injury - 50% chance of playing)",
           "Weather: good conditions (9°C, wind 1km/h)",
           "Home motivation: mid-table (12th)",
           "Away motivation: relegation battle (20th of 20)",
@@ -1007,17 +825,14 @@
           "H2H: h2h balanced (home 2W/2D/4L, away 4W/2D/2L from 8)"
         ],
         "model": {
-          "homeAttackStr": 0.841,
-          "homeDefenceStr": 0.879,
-          "awayAttackStr": 0.775,
-          "awayDefenceStr": 1.565
+          "homeAttackStr": 0.843,
+          "homeDefenceStr": 0.88,
+          "awayAttackStr": 0.776,
+          "awayDefenceStr": 1.569
         }
       },
       "likelyScorers": {
-        "home": {
-          "name": "Nicolas Jackson",
-          "goals": 6
-        },
+        "home": null,
         "away": null
       },
       "discipline": {
@@ -1034,9 +849,9 @@
         "temp": 9,
         "feelsLike": 9,
         "wind": 1,
-        "windGust": 6,
+        "windGust": 5,
         "rain": 0,
-        "humidity": 89,
+        "humidity": 88,
         "description": "Clear"
       },
       "injuries": {
@@ -1065,11 +880,11 @@
             "cost": 5.3
           },
           {
-            "player": "Disasi",
-            "type": "Unavailable",
-            "reason": "Ineligible to face parent club - Expected back 5 Dec",
-            "importance": 0.284,
-            "cost": 4.4
+            "player": "Mitchell",
+            "type": "Questionable",
+            "reason": "Unspecified injury - 75% chance of playing",
+            "importance": 0.584,
+            "cost": 4.3
           },
           {
             "player": "Chadi Riad",
@@ -1088,7 +903,7 @@
           {
             "player": "Tomiyasu",
             "type": "Questionable",
-            "reason": "Calf injury - 25% chance of playing",
+            "reason": "Calf injury - 50% chance of playing",
             "importance": 0.155,
             "cost": 4.3
           }
@@ -1170,24 +985,21 @@
           "Home injuries: 2 doubtful: Milenković (Illness - 75% chance of playing), McAtee (Hamstring injury - 75% chance of playing)",
           "Away injuries: 6 out: Dunk (£4.5m, Unspecified injury - Unknown return date), Yalcouyé (£4.3m, Unspecified injury - Unknown return date), O'Riley (£5.4m, Ankle injury - Unknown return date) +3 more",
           "Away injuries: 2 doubtful: Wieffer (Ankle injury - 75% chance of playing), Tzimas (Lack of match fitness - 25% chance of playing)",
-          "Weather: good conditions (8°C, wind 4km/h)",
+          "Weather: good conditions (8°C, wind 1km/h)",
           "Home motivation: close to relegation zone (15th)",
           "Away motivation: playoff/European contention (4th)",
           "H2H: h2h balanced (home 2W/2D/4L, away 4W/2D/2L from 8)"
         ],
         "model": {
-          "homeAttackStr": 1.021,
-          "homeDefenceStr": 0.953,
-          "awayAttackStr": 0.925,
-          "awayDefenceStr": 0.669
+          "homeAttackStr": 1.024,
+          "homeDefenceStr": 0.954,
+          "awayAttackStr": 0.926,
+          "awayDefenceStr": 0.67
         }
       },
       "likelyScorers": {
         "home": null,
-        "away": {
-          "name": "Pascal Groß",
-          "goals": 4
-        }
+        "away": null
       },
       "discipline": {
         "home": {
@@ -1202,10 +1014,10 @@
       "weather": {
         "temp": 8,
         "feelsLike": 8,
-        "wind": 4,
-        "windGust": 7,
+        "wind": 1,
+        "windGust": 4,
         "rain": 0,
-        "humidity": 90,
+        "humidity": 91,
         "description": "Clear"
       },
       "injuries": {
@@ -1342,10 +1154,10 @@
         "points": 26
       },
       "prediction": {
-        "homeXG": 2.68,
+        "homeXG": 2.69,
         "awayXG": 0.79,
         "predictedScore": "2-0",
-        "predictedScoreProb": 11.2,
+        "predictedScoreProb": 11.1,
         "outcomes": {
           "homeWin": 75.4,
           "draw": 14.1,
@@ -1354,7 +1166,7 @@
         "topScores": [
           {
             "score": "2-0",
-            "probability": 11.2
+            "probability": 11.1
           },
           {
             "score": "3-0",
@@ -1379,27 +1191,21 @@
           "Fatigue: away team only 3 days rest",
           "Home injuries: 6 out: Wilson (£5.3m, Ankle injury - Expected back 5 Dec), Collins (£5.4m, Knee injury - Expected back 5 Dec), Hickey (£4.4m, Hamstring injury - Expected back 5 Dec) +3 more",
           "Away injuries: 1 doubtful: Anderson (Hip injury - 75% chance of playing)",
-          "Weather: good conditions (7°C, wind 2km/h)",
+          "Weather: good conditions (8°C, wind 2km/h)",
           "Home motivation: playoff/European contention (6th)",
           "Away motivation: title/promotion contender (2nd)",
           "H2H: h2h favours away team (away 6W/1D/2L from 9)"
         ],
         "model": {
-          "homeAttackStr": 1.446,
-          "homeDefenceStr": 0.45,
-          "awayAttackStr": 1.462,
-          "awayDefenceStr": 1.039
+          "homeAttackStr": 1.45,
+          "homeDefenceStr": 0.451,
+          "awayAttackStr": 1.464,
+          "awayDefenceStr": 1.042
         }
       },
       "likelyScorers": {
-        "home": {
-          "name": "Keane Lewis-Potter",
-          "goals": 4
-        },
-        "away": {
-          "name": "Erling Haaland",
-          "goals": 11
-        }
+        "home": null,
+        "away": null
       },
       "discipline": {
         "home": {
@@ -1412,10 +1218,10 @@
         }
       },
       "weather": {
-        "temp": 7,
-        "feelsLike": 7,
+        "temp": 8,
+        "feelsLike": 8,
         "wind": 2,
-        "windGust": 5,
+        "windGust": 6,
         "rain": 0,
         "humidity": 93,
         "description": "Clear"
@@ -1499,7 +1305,7 @@
         "fullName": "Newcastle United FC",
         "crest": "https://crests.football-data.org/67.png",
         "form": "WWDDLW",
-        "rank": 9,
+        "rank": 10,
         "points": 19
       },
       "awayTeam": {
@@ -1513,26 +1319,26 @@
       },
       "prediction": {
         "homeXG": 2.15,
-        "awayXG": 0.79,
+        "awayXG": 0.8,
         "predictedScore": "2-0",
-        "predictedScoreProb": 12.3,
+        "predictedScoreProb": 12.1,
         "outcomes": {
-          "homeWin": 68,
+          "homeWin": 67.7,
           "draw": 18.9,
-          "awayWin": 12.5
+          "awayWin": 12.7
         },
         "topScores": [
           {
             "score": "2-0",
-            "probability": 12.3
+            "probability": 12.1
           },
           {
             "score": "1-0",
-            "probability": 11.4
+            "probability": 11.2
           },
           {
             "score": "2-1",
-            "probability": 9.6
+            "probability": 9.7
           },
           {
             "score": "1-1",
@@ -1540,33 +1346,30 @@
           },
           {
             "score": "3-0",
-            "probability": 8.8
+            "probability": 8.7
           }
         ],
         "factors": [
           "Venue: weak home record (29% win rate at home)",
           "Home injuries: 3 out: Fernandez-Pardo (£5.8m, Foot injury - Unknown return date), Joelinton (£5.4m, Unspecified injury - Unknown return date), Jaouen (£4.4m, Hamstring injury - Unknown return date)",
           "Home injuries: 1 doubtful: Steur (Illness - 75% chance of playing)",
-          "Away injuries: 7 out: E.Le Fée (£5.7m, Knee injury - Expected back 13 Dec), Xhaka (£5.3m, Calf injury - Unknown return date), Brobbey (£5.6m, Muscular injury - Unknown return date) +4 more",
-          "Away injuries: 2 doubtful: Mukiele (Leg injury - 75% chance of playing), Alderete (Illness - 75% chance of playing)",
-          "Weather: no weather data",
-          "Home motivation: mid-table (9th)",
+          "Away injuries: 5 out: E.Le Fée (£5.6m, Knee injury - Expected back 13 Dec), Xhaka (£5.3m, Calf injury - Unknown return date), Meunier (£4.4m, Suspended until 20 Dec) +2 more",
+          "Away injuries: 4 doubtful: Mukiele (Leg injury - 75% chance of playing), Alderete (Illness - 75% chance of playing) +2 more",
+          "Weather: good conditions (9°C, wind 6km/h)",
+          "Home motivation: mid-table (10th)",
           "Away motivation: relegation battle (18th of 20)",
           "Away motivation: poor recent form (LLDWLD)",
           "H2H: h2h favours away team (away 2W/0D/0L from 2)"
         ],
         "model": {
-          "homeAttackStr": 0.992,
-          "homeDefenceStr": 1.073,
-          "awayAttackStr": 0.699,
-          "awayDefenceStr": 1.253
+          "homeAttackStr": 0.994,
+          "homeDefenceStr": 1.074,
+          "awayAttackStr": 0.7,
+          "awayDefenceStr": 1.256
         }
       },
       "likelyScorers": {
-        "home": {
-          "name": "Harvey Barnes",
-          "goals": 6
-        },
+        "home": null,
         "away": null
       },
       "discipline": {
@@ -1579,7 +1382,15 @@
           "gamesSampled": 3
         }
       },
-      "weather": null,
+      "weather": {
+        "temp": 9,
+        "feelsLike": 9,
+        "wind": 6,
+        "windGust": 16,
+        "rain": 0,
+        "humidity": 84,
+        "description": "Clear"
+      },
       "injuries": {
         "home": [
           {
@@ -1644,13 +1455,13 @@
             "player": "E.Le Fée",
             "type": "Missing Fixture",
             "reason": "Knee injury - Expected back 13 Dec",
-            "importance": 0.77,
-            "cost": 5.7
+            "importance": 0.768,
+            "cost": 5.6
           },
           {
             "player": "Diarra",
-            "type": "Missing Fixture",
-            "reason": "Muscular injury - Unknown return date",
+            "type": "Questionable",
+            "reason": "Muscular injury - 50% chance of playing",
             "importance": 0.191,
             "cost": 5.3
           },
@@ -1670,8 +1481,8 @@
           },
           {
             "player": "Brobbey",
-            "type": "Missing Fixture",
-            "reason": "Muscular injury - Unknown return date",
+            "type": "Questionable",
+            "reason": "Muscular injury - 50% chance of playing",
             "importance": 0.529,
             "cost": 5.6
           }
@@ -1709,64 +1520,62 @@
         "name": "Fulham",
         "fullName": "Fulham FC",
         "crest": "https://crests.football-data.org/63.png",
-        "form": "LDDDWW",
-        "rank": 17,
-        "points": 11
+        "form": "DLDDDW",
+        "rank": 16,
+        "points": 12
       },
       "prediction": {
-        "homeXG": 1.1,
-        "awayXG": 0.62,
+        "homeXG": 1.15,
+        "awayXG": 0.58,
         "predictedScore": "1-0",
-        "predictedScoreProb": 19.7,
+        "predictedScoreProb": 20.3,
         "outcomes": {
-          "homeWin": 47.1,
-          "draw": 32.4,
-          "awayWin": 20.5
+          "homeWin": 49.6,
+          "draw": 31.7,
+          "awayWin": 18.7
         },
         "topScores": [
           {
             "score": "1-0",
-            "probability": 19.7
+            "probability": 20.3
           },
           {
             "score": "0-0",
-            "probability": 17.9
+            "probability": 17.7
           },
           {
             "score": "1-1",
-            "probability": 12.2
-          },
-          {
-            "score": "0-1",
-            "probability": 11.1
+            "probability": 11.8
           },
           {
             "score": "2-0",
-            "probability": 10.9
+            "probability": 11.7
+          },
+          {
+            "score": "0-1",
+            "probability": 10.3
           }
         ],
         "factors": [
           "Venue: 50% home win rate",
-          "Rest: away team well rested (7 days)",
+          "Fatigue: away team only 3 days rest",
           "Home injuries: 2 out: Tarkowski (£6.1m, Suspended until 13 Dec), Nørgaard (£4.8m, Achilles injury - Unknown return date)",
           "Away injuries: 4 out: Bobb (£5.5m, Groin injury - Expected back 16 Jan), Andersen (£5m, Unspecified injury - Unknown return date), Smith Rowe (£5.2m, Hip injury - Expected back 12 Dec) +1 more",
-          "Weather: no weather data",
+          "Weather: good conditions (9°C, wind 6km/h)",
           "Home motivation: mid-table (13th)",
-          "Away motivation: close to relegation zone (17th)",
+          "Away motivation: close to relegation zone (16th)",
+          "Away motivation: poor recent form (DLDDDW)",
           "H2H: h2h balanced (home 3W/3D/3L, away 3W/3D/3L from 9)"
         ],
         "model": {
-          "homeAttackStr": 0.983,
-          "homeDefenceStr": 0.88,
-          "awayAttackStr": 0.617,
-          "awayDefenceStr": 0.589
+          "homeAttackStr": 0.985,
+          "homeDefenceStr": 0.882,
+          "awayAttackStr": 0.644,
+          "awayDefenceStr": 0.615
         }
       },
       "likelyScorers": {
-        "home": {
-          "name": "Thierno Barry",
-          "goals": 6
-        },
+        "home": null,
         "away": null
       },
       "discipline": {
@@ -1779,7 +1588,15 @@
           "gamesSampled": 2
         }
       },
-      "weather": null,
+      "weather": {
+        "temp": 9,
+        "feelsLike": 9,
+        "wind": 6,
+        "windGust": 16,
+        "rain": 0,
+        "humidity": 84,
+        "description": "Clear"
+      },
       "injuries": {
         "home": [
           {
@@ -1830,7 +1647,7 @@
       },
       "daysRest": {
         "home": 4,
-        "away": 7
+        "away": 3
       }
     },
     {
@@ -1851,9 +1668,9 @@
         "name": "Tottenham",
         "fullName": "Tottenham Hotspur FC",
         "crest": "https://crests.football-data.org/73.png",
-        "form": "WWLWWW",
-        "rank": 11,
-        "points": 18
+        "form": "DWWLWW",
+        "rank": 8,
+        "points": 19
       },
       "awayTeam": {
         "id": 57,
@@ -1865,62 +1682,57 @@
         "points": 30
       },
       "prediction": {
-        "homeXG": 1.38,
-        "awayXG": 0.7,
+        "homeXG": 1.05,
+        "awayXG": 0.79,
         "predictedScore": "1-0",
-        "predictedScoreProb": 17.2,
+        "predictedScoreProb": 16.7,
         "outcomes": {
-          "homeWin": 53,
-          "draw": 27.9,
-          "awayWin": 19.1
+          "homeWin": 41.1,
+          "draw": 32,
+          "awayWin": 26.8
         },
         "topScores": [
           {
             "score": "1-0",
-            "probability": 17.2
+            "probability": 16.7
           },
           {
             "score": "0-0",
-            "probability": 12.5
+            "probability": 15.9
           },
           {
             "score": "1-1",
-            "probability": 12.1
-          },
-          {
-            "score": "2-0",
-            "probability": 11.8
+            "probability": 13.2
           },
           {
             "score": "0-1",
+            "probability": 12.5
+          },
+          {
+            "score": "2-0",
             "probability": 8.8
           }
         ],
         "factors": [
-          "Venue: 50% home win rate",
-          "Rest: home team well rested (7 days)",
+          "Venue: 43% home win rate",
+          "Fatigue: home team only 3 days rest",
           "Home injuries: 5 out: Tel (£5.6m, Ankle injury - Expected back 6 Dec), Sávio (£6.4m, Hamstring injury - Unknown return date), Xavi (£5.9m, Knee injury - Unknown return date) +2 more",
-          "Home injuries: 2 doubtful: Tosin (Calf injury - 75% chance of playing), Bergvall (Illness - 75% chance of playing)",
           "Away injuries: 2 out: Saka (£9.4m, Thigh injury - Expected back 20 Dec), Zubimendi (£5.2m, Hamstring injury - Unknown return date)",
-          "Weather: no weather data",
-          "Home motivation: mid-table (11th)",
-          "Home motivation: strong recent form (WWLWWW)",
+          "Weather: good conditions (9°C, wind 6km/h)",
+          "Home motivation: mid-table (8th)",
           "Away motivation: title/promotion contender (1st)",
           "H2H: h2h favours away team (away 8W/1D/1L from 10)"
         ],
         "model": {
-          "homeAttackStr": 1.121,
-          "homeDefenceStr": 0.594,
-          "awayAttackStr": 0.975,
-          "awayDefenceStr": 0.649
+          "homeAttackStr": 0.969,
+          "homeDefenceStr": 0.665,
+          "awayAttackStr": 0.976,
+          "awayDefenceStr": 0.651
         }
       },
       "likelyScorers": {
         "home": null,
-        "away": {
-          "name": "Kai Havertz",
-          "goals": 4
-        }
+        "away": null
       },
       "discipline": {
         "home": {
@@ -1932,16 +1744,17 @@
           "gamesSampled": 3
         }
       },
-      "weather": null,
+      "weather": {
+        "temp": 9,
+        "feelsLike": 9,
+        "wind": 6,
+        "windGust": 16,
+        "rain": 0,
+        "humidity": 84,
+        "description": "Clear"
+      },
       "injuries": {
         "home": [
-          {
-            "player": "Tosin",
-            "type": "Questionable",
-            "reason": "Calf injury - 75% chance of playing",
-            "importance": 0.139,
-            "cost": 4.3
-          },
           {
             "player": "Sávio",
             "type": "Missing Fixture",
@@ -1971,13 +1784,6 @@
             "cost": 5.5
           },
           {
-            "player": "Bergvall",
-            "type": "Questionable",
-            "reason": "Illness - 75% chance of playing",
-            "importance": 0.201,
-            "cost": 5.3
-          },
-          {
             "player": "Mudryk",
             "type": "Missing Fixture",
             "reason": "Ankle injury - Unknown return date",
@@ -2003,7 +1809,7 @@
         ]
       },
       "daysRest": {
-        "home": 7,
+        "home": 3,
         "away": 4
       }
     },
@@ -2026,7 +1832,7 @@
         "fullName": "Ipswich Town FC",
         "crest": "https://crests.football-data.org/349.png",
         "form": "LDLLDD",
-        "rank": 16,
+        "rank": 17,
         "points": 12
       },
       "awayTeam": {
@@ -2035,7 +1841,7 @@
         "fullName": "Newcastle United FC",
         "crest": "https://crests.football-data.org/67.png",
         "form": "WWDDLW",
-        "rank": 9,
+        "rank": 10,
         "points": 19
       },
       "prediction": {
@@ -2078,24 +1884,21 @@
           "Away injuries: 3 out: Fernandez-Pardo (£5.8m, Foot injury - Unknown return date), Joelinton (£5.4m, Unspecified injury - Unknown return date), Jaouen (£4.4m, Hamstring injury - Unknown return date)",
           "Away injuries: 1 doubtful: Steur (Illness - 75% chance of playing)",
           "Weather: no weather data",
-          "Home motivation: close to relegation zone (16th)",
+          "Home motivation: close to relegation zone (17th)",
           "Home motivation: poor recent form (LDLLDD)",
-          "Away motivation: mid-table (9th)",
+          "Away motivation: mid-table (10th)",
           "H2H: h2h favours away team (away 2W/0D/0L from 2)"
         ],
         "model": {
-          "homeAttackStr": 0.869,
-          "homeDefenceStr": 1.294,
-          "awayAttackStr": 1.048,
-          "awayDefenceStr": 0.765
+          "homeAttackStr": 0.871,
+          "homeDefenceStr": 1.296,
+          "awayAttackStr": 1.05,
+          "awayDefenceStr": 0.767
         }
       },
       "likelyScorers": {
         "home": null,
-        "away": {
-          "name": "Harvey Barnes",
-          "goals": 6
-        }
+        "away": null
       },
       "discipline": {
         "home": {
@@ -2179,30 +1982,30 @@
       },
       "prediction": {
         "homeXG": 1.69,
-        "awayXG": 0.76,
+        "awayXG": 0.75,
         "predictedScore": "1-0",
-        "predictedScoreProb": 14.6,
+        "predictedScoreProb": 14.8,
         "outcomes": {
-          "homeWin": 59.4,
-          "draw": 23.9,
-          "awayWin": 16.6
+          "homeWin": 59.7,
+          "draw": 23.8,
+          "awayWin": 16.3
         },
         "topScores": [
           {
             "score": "1-0",
-            "probability": 14.6
+            "probability": 14.8
           },
           {
             "score": "2-0",
-            "probability": 12.3
+            "probability": 12.5
           },
           {
             "score": "1-1",
-            "probability": 11.1
+            "probability": 11
           },
           {
             "score": "2-1",
-            "probability": 9.4
+            "probability": 9.3
           },
           {
             "score": "0-0",
@@ -2214,8 +2017,8 @@
           "Rest: home team well rested (10 days)",
           "Rest: away team well rested (10 days)",
           "Home injuries: 6 out: Gakpo (£7.1m, Calf injury - Expected back 5 Dec), Gravenberch (£5.8m, Foot injury - Unknown return date), Ekitiké (£7.4m, Achilles injury - Unknown return date) +3 more",
-          "Away injuries: 1 out: Mateo Joseph (£4.4m, Knee injury - Unknown return date)",
-          "Away injuries: 1 doubtful: Gudmundsson (Back injury - 75% chance of playing)",
+          "Away injuries: 2 out: James (£4.9m, Hamstring injury - Unknown return date), Mateo Joseph (£4.4m, Knee injury - Unknown return date)",
+          "Away injuries: 1 doubtful: Gudmundsson (Back injury - 50% chance of playing)",
           "Weather: no weather data",
           "Home motivation: playoff/European contention (3th)",
           "Home motivation: strong recent form (WDWWLW)",
@@ -2223,21 +2026,15 @@
           "H2H: h2h balanced (home 4W/3D/1L, away 1W/3D/4L from 8)"
         ],
         "model": {
-          "homeAttackStr": 1.14,
-          "homeDefenceStr": 0.713,
-          "awayAttackStr": 0.891,
-          "awayDefenceStr": 0.799
+          "homeAttackStr": 1.143,
+          "homeDefenceStr": 0.714,
+          "awayAttackStr": 0.893,
+          "awayDefenceStr": 0.801
         }
       },
       "likelyScorers": {
-        "home": {
-          "name": "Alexander Isak",
-          "goals": 7
-        },
-        "away": {
-          "name": "Dominic Calvert-Lewin",
-          "goals": 5
-        }
+        "home": null,
+        "away": null
       },
       "discipline": {
         "home": {
@@ -2299,9 +2096,16 @@
           {
             "player": "Gudmundsson",
             "type": "Questionable",
-            "reason": "Back injury - 75% chance of playing",
+            "reason": "Back injury - 50% chance of playing",
             "importance": 0.501,
             "cost": 4.5
+          },
+          {
+            "player": "James",
+            "type": "Missing Fixture",
+            "reason": "Hamstring injury - Unknown return date",
+            "importance": 0.181,
+            "cost": 4.9
           },
           {
             "player": "Mateo Joseph",
@@ -2335,9 +2139,9 @@
         "name": "Fulham",
         "fullName": "Fulham FC",
         "crest": "https://crests.football-data.org/63.png",
-        "form": "LDDDWW",
-        "rank": 17,
-        "points": 11
+        "form": "DLDDDW",
+        "rank": 16,
+        "points": 12
       },
       "awayTeam": {
         "id": 402,
@@ -2349,61 +2153,59 @@
         "points": 21
       },
       "prediction": {
-        "homeXG": 0.99,
-        "awayXG": 2.01,
+        "homeXG": 0.96,
+        "awayXG": 2.11,
         "predictedScore": "0-2",
-        "predictedScoreProb": 10.1,
+        "predictedScoreProb": 10.3,
         "outcomes": {
-          "homeWin": 17.9,
-          "draw": 21,
-          "awayWin": 60.6
+          "homeWin": 16.2,
+          "draw": 20.1,
+          "awayWin": 63.1
         },
         "topScores": [
           {
             "score": "0-2",
-            "probability": 10.1
-          },
-          {
-            "score": "0-1",
-            "probability": 10
+            "probability": 10.3
           },
           {
             "score": "1-2",
-            "probability": 10
-          },
-          {
-            "score": "1-1",
             "probability": 9.9
           },
           {
+            "score": "0-1",
+            "probability": 9.8
+          },
+          {
+            "score": "1-1",
+            "probability": 9.4
+          },
+          {
             "score": "0-3",
-            "probability": 6.8
+            "probability": 7.3
           }
         ],
         "factors": [
           "Venue: weak home record (17% win rate at home)",
-          "Rest: home team well rested (13 days)",
+          "Rest: home team well rested (9 days)",
           "Rest: away team well rested (10 days)",
           "Home injuries: 4 out: Bobb (£5.5m, Groin injury - Expected back 16 Jan), Andersen (£5m, Unspecified injury - Unknown return date), Smith Rowe (£5.2m, Hip injury - Expected back 12 Dec) +1 more",
           "Away injuries: 6 out: Wilson (£5.3m, Ankle injury - Expected back 5 Dec), Collins (£5.4m, Knee injury - Expected back 5 Dec), Hickey (£4.4m, Hamstring injury - Expected back 5 Dec) +3 more",
           "Weather: no weather data",
-          "Home motivation: close to relegation zone (17th)",
+          "Home motivation: close to relegation zone (16th)",
+          "Home motivation: poor recent form (DLDDDW)",
           "Away motivation: playoff/European contention (6th)",
           "H2H: h2h balanced (home 5W/2D/2L, away 2W/2D/5L from 9)"
         ],
         "model": {
-          "homeAttackStr": 0.807,
-          "homeDefenceStr": 1.226,
-          "awayAttackStr": 1.464,
-          "awayDefenceStr": 0.743
+          "homeAttackStr": 0.809,
+          "homeDefenceStr": 1.284,
+          "awayAttackStr": 1.467,
+          "awayDefenceStr": 0.745
         }
       },
       "likelyScorers": {
         "home": null,
-        "away": {
-          "name": "Keane Lewis-Potter",
-          "goals": 4
-        }
+        "away": null
       },
       "discipline": {
         "home": {
@@ -2493,7 +2295,7 @@
         ]
       },
       "daysRest": {
-        "home": 13,
+        "home": 9,
         "away": 10
       }
     },
@@ -2525,7 +2327,7 @@
         "fullName": "Chelsea FC",
         "crest": "https://crests.football-data.org/61.png",
         "form": "WLLLWL",
-        "rank": 8,
+        "rank": 9,
         "points": 19
       },
       "prediction": {
@@ -2535,7 +2337,7 @@
         "predictedScoreProb": 8.4,
         "outcomes": {
           "homeWin": 77.2,
-          "draw": 10.3,
+          "draw": 10.2,
           "awayWin": 6.6
         },
         "topScores": [
@@ -2549,7 +2351,7 @@
           },
           {
             "score": "2-0",
-            "probability": 7.4
+            "probability": 7.3
           },
           {
             "score": "4-0",
@@ -2568,25 +2370,19 @@
           "Away injuries: 6 out: João Pedro (£7.5m, Thigh injury - Unknown return date), Lacroix (£5.8m, Hamstring injury - Unknown return date), Hato (£4.4m, Back injury - Unknown return date) +3 more",
           "Weather: no weather data",
           "Home motivation: title/promotion contender (2nd)",
-          "Away motivation: mid-table (8th)",
+          "Away motivation: mid-table (9th)",
           "H2H: h2h balanced (home 4W/3D/0L, away 0W/3D/4L from 7)"
         ],
         "model": {
-          "homeAttackStr": 1.178,
-          "homeDefenceStr": 0.829,
-          "awayAttackStr": 1.074,
-          "awayDefenceStr": 1.319
+          "homeAttackStr": 1.181,
+          "homeDefenceStr": 0.83,
+          "awayAttackStr": 1.075,
+          "awayDefenceStr": 1.322
         }
       },
       "likelyScorers": {
-        "home": {
-          "name": "Erling Haaland",
-          "goals": 11
-        },
-        "away": {
-          "name": "João Pedro",
-          "goals": 5
-        }
+        "home": null,
+        "away": null
       },
       "discipline": {
         "home": {
@@ -2691,43 +2487,43 @@
         "points": 13
       },
       "prediction": {
-        "homeXG": 0.42,
+        "homeXG": 0.43,
         "awayXG": 0.74,
         "predictedScore": "0-0",
-        "predictedScoreProb": 31.3,
+        "predictedScoreProb": 31,
         "outcomes": {
-          "homeWin": 19.1,
-          "draw": 41.9,
-          "awayWin": 39
+          "homeWin": 19.5,
+          "draw": 41.8,
+          "awayWin": 38.8
         },
         "topScores": [
           {
             "score": "0-0",
-            "probability": 31.3
+            "probability": 31
           },
           {
             "score": "0-1",
-            "probability": 23.1
+            "probability": 22.9
           },
           {
             "score": "1-0",
-            "probability": 13.3
+            "probability": 13.4
           },
           {
             "score": "1-1",
-            "probability": 9.8
+            "probability": 9.9
           },
           {
             "score": "0-2",
-            "probability": 8.5
+            "probability": 8.4
           }
         ],
         "factors": [
           "Venue: 33% home win rate",
           "Rest: home team well rested (11 days)",
           "Rest: away team well rested (11 days)",
-          "Home injuries: 7 out: E.Le Fée (£5.7m, Knee injury - Expected back 13 Dec), Xhaka (£5.3m, Calf injury - Unknown return date), Brobbey (£5.6m, Muscular injury - Unknown return date) +4 more",
-          "Home injuries: 2 doubtful: Mukiele (Leg injury - 75% chance of playing), Alderete (Illness - 75% chance of playing)",
+          "Home injuries: 5 out: E.Le Fée (£5.6m, Knee injury - Expected back 13 Dec), Xhaka (£5.3m, Calf injury - Unknown return date), Meunier (£4.4m, Suspended until 20 Dec) +2 more",
+          "Home injuries: 4 doubtful: Mukiele (Leg injury - 75% chance of playing), Alderete (Illness - 75% chance of playing) +2 more",
           "Away injuries: 3 out: Delap (£5.3m, Suspended until 13 Dec), Dominguez (£4.8m, Muscular injury - Expected back 30 Dec), Savona (£4.5m, Knee injury - Unknown return date)",
           "Away injuries: 2 doubtful: Milenković (Illness - 75% chance of playing), McAtee (Hamstring injury - 75% chance of playing)",
           "Weather: no weather data",
@@ -2737,10 +2533,10 @@
           "H2H: h2h balanced (home 1W/0D/1L, away 1W/0D/1L from 2)"
         ],
         "model": {
-          "homeAttackStr": 0.242,
-          "homeDefenceStr": 0.832,
-          "awayAttackStr": 0.77,
-          "awayDefenceStr": 1.094
+          "homeAttackStr": 0.243,
+          "homeDefenceStr": 0.833,
+          "awayAttackStr": 0.772,
+          "awayDefenceStr": 1.097
         }
       },
       "likelyScorers": {
@@ -2792,13 +2588,13 @@
             "player": "E.Le Fée",
             "type": "Missing Fixture",
             "reason": "Knee injury - Expected back 13 Dec",
-            "importance": 0.77,
-            "cost": 5.7
+            "importance": 0.768,
+            "cost": 5.6
           },
           {
             "player": "Diarra",
-            "type": "Missing Fixture",
-            "reason": "Muscular injury - Unknown return date",
+            "type": "Questionable",
+            "reason": "Muscular injury - 50% chance of playing",
             "importance": 0.191,
             "cost": 5.3
           },
@@ -2818,8 +2614,8 @@
           },
           {
             "player": "Brobbey",
-            "type": "Missing Fixture",
-            "reason": "Muscular injury - Unknown return date",
+            "type": "Questionable",
+            "reason": "Muscular injury - 50% chance of playing",
             "importance": 0.529,
             "cost": 5.6
           }
@@ -2899,13 +2695,13 @@
         "points": 17
       },
       "prediction": {
-        "homeXG": 2.68,
+        "homeXG": 2.69,
         "awayXG": 0.24,
         "predictedScore": "2-0",
         "predictedScoreProb": 19.3,
         "outcomes": {
-          "homeWin": 86.5,
-          "draw": 9.5,
+          "homeWin": 86.6,
+          "draw": 9.4,
           "awayWin": 2
         },
         "topScores": [
@@ -2919,7 +2715,7 @@
           },
           {
             "score": "1-0",
-            "probability": 14.4
+            "probability": 14.3
           },
           {
             "score": "4-0",
@@ -2943,21 +2739,15 @@
           "H2H: h2h balanced (home 3W/3D/4L, away 4W/3D/3L from 10)"
         ],
         "model": {
-          "homeAttackStr": 1.178,
-          "homeDefenceStr": 0.355,
+          "homeAttackStr": 1.181,
+          "homeDefenceStr": 0.356,
           "awayAttackStr": 0.587,
-          "awayDefenceStr": 1.171
+          "awayDefenceStr": 1.174
         }
       },
       "likelyScorers": {
-        "home": {
-          "name": "Pascal Groß",
-          "goals": 4
-        },
-        "away": {
-          "name": "Thierno Barry",
-          "goals": 6
-        }
+        "home": null,
+        "away": null
       },
       "discipline": {
         "home": {
@@ -3083,12 +2873,12 @@
         "points": 22
       },
       "prediction": {
-        "homeXG": 2.5,
+        "homeXG": 2.51,
         "awayXG": 1.14,
         "predictedScore": "2-1",
         "predictedScoreProb": 9.3,
         "outcomes": {
-          "homeWin": 65.6,
+          "homeWin": 65.7,
           "draw": 17.4,
           "awayWin": 15.5
         },
@@ -3107,7 +2897,7 @@
           },
           {
             "score": "1-1",
-            "probability": 7.5
+            "probability": 7.4
           },
           {
             "score": "3-0",
@@ -3127,21 +2917,15 @@
           "H2H: h2h favours home team (home 5W/0D/3L from 8)"
         ],
         "model": {
-          "homeAttackStr": 1.234,
-          "homeDefenceStr": 0.631,
-          "awayAttackStr": 1.478,
-          "awayDefenceStr": 0.926
+          "homeAttackStr": 1.237,
+          "homeDefenceStr": 0.632,
+          "awayAttackStr": 1.48,
+          "awayDefenceStr": 0.929
         }
       },
       "likelyScorers": {
-        "home": {
-          "name": "Kai Havertz",
-          "goals": 4
-        },
-        "away": {
-          "name": "Marcus Tavernier",
-          "goals": 6
-        }
+        "home": null,
+        "away": null
       },
       "discipline": {
         "home": {
@@ -3252,7 +3036,7 @@
           },
           {
             "score": "2-2",
-            "probability": 5.6
+            "probability": 5.5
           },
           {
             "score": "2-1",
@@ -3276,18 +3060,15 @@
           "H2H: no h2h data"
         ],
         "model": {
-          "homeAttackStr": 1.221,
-          "homeDefenceStr": 1.162,
-          "awayAttackStr": 1.497,
-          "awayDefenceStr": 1.386
+          "homeAttackStr": 1.224,
+          "homeDefenceStr": 1.163,
+          "awayAttackStr": 1.499,
+          "awayDefenceStr": 1.389
         }
       },
       "likelyScorers": {
         "home": null,
-        "away": {
-          "name": "Nicolas Jackson",
-          "goals": 6
-        }
+        "away": null
       },
       "discipline": {
         "home": {
@@ -3399,14 +3180,14 @@
         "points": 8
       },
       "prediction": {
-        "homeXG": 2.53,
+        "homeXG": 2.52,
         "awayXG": 1.33,
         "predictedScore": "2-1",
         "predictedScoreProb": 9,
         "outcomes": {
-          "homeWin": 62,
-          "draw": 17.9,
-          "awayWin": 18.5
+          "homeWin": 61.8,
+          "draw": 18,
+          "awayWin": 18.7
         },
         "topScores": [
           {
@@ -3415,11 +3196,11 @@
           },
           {
             "score": "3-1",
-            "probability": 7.6
+            "probability": 7.5
           },
           {
             "score": "1-1",
-            "probability": 7.1
+            "probability": 7.2
           },
           {
             "score": "2-0",
@@ -3435,7 +3216,7 @@
           "Rest: home team well rested (11 days)",
           "Rest: away team well rested (11 days)",
           "Home injuries: 2 out: Sarr (£6.2m, Groin injury - Expected back 5 Dec), Chadi Riad (£4.3m, Knee injury - Unknown return date)",
-          "Home injuries: 1 doubtful: Tomiyasu (Calf injury - 25% chance of playing)",
+          "Home injuries: 2 doubtful: Mitchell (Unspecified injury - 75% chance of playing), Tomiyasu (Calf injury - 50% chance of playing)",
           "Away injuries: 4 out: Rashford (£6.8m, Hip injury - Unknown return date), Šeško (£6.8m, Shin injury - Unknown return date), Baleba (£4.9m, Hamstring injury - Expected back 1 Feb) +1 more",
           "Away injuries: 1 doubtful: Mazraoui (Illness - 50% chance of playing)",
           "Weather: no weather data",
@@ -3446,18 +3227,15 @@
           "H2H: h2h balanced (home 4W/2D/3L, away 3W/2D/4L from 9)"
         ],
         "model": {
-          "homeAttackStr": 0.956,
-          "homeDefenceStr": 2.144,
-          "awayAttackStr": 0.552,
-          "awayDefenceStr": 1.56
+          "homeAttackStr": 0.958,
+          "homeDefenceStr": 2.147,
+          "awayAttackStr": 0.553,
+          "awayDefenceStr": 1.564
         }
       },
       "likelyScorers": {
         "home": null,
-        "away": {
-          "name": "Bruno Fernandes",
-          "goals": 4
-        }
+        "away": null
       },
       "discipline": {
         "home": {
@@ -3480,11 +3258,11 @@
             "cost": 5.3
           },
           {
-            "player": "Disasi",
-            "type": "Unavailable",
-            "reason": "Ineligible to face parent club - Expected back 5 Dec",
-            "importance": 0.284,
-            "cost": 4.4
+            "player": "Mitchell",
+            "type": "Questionable",
+            "reason": "Unspecified injury - 75% chance of playing",
+            "importance": 0.584,
+            "cost": 4.3
           },
           {
             "player": "Chadi Riad",
@@ -3503,7 +3281,7 @@
           {
             "player": "Tomiyasu",
             "type": "Questionable",
-            "reason": "Calf injury - 25% chance of playing",
+            "reason": "Calf injury - 50% chance of playing",
             "importance": 0.155,
             "cost": 4.3
           }
@@ -3570,7 +3348,7 @@
         "fullName": "Hull City AFC",
         "crest": "https://crests.football-data.org/322.png",
         "form": "DWWLDD",
-        "rank": 10,
+        "rank": 11,
         "points": 18
       },
       "awayTeam": {
@@ -3578,68 +3356,63 @@
         "name": "Tottenham",
         "fullName": "Tottenham Hotspur FC",
         "crest": "https://crests.football-data.org/73.png",
-        "form": "WWLWWW",
-        "rank": 11,
-        "points": 18
+        "form": "DWWLWW",
+        "rank": 8,
+        "points": 19
       },
       "prediction": {
-        "homeXG": 0.68,
-        "awayXG": 0.67,
+        "homeXG": 0.7,
+        "awayXG": 0.64,
         "predictedScore": "0-0",
-        "predictedScoreProb": 25.9,
+        "predictedScoreProb": 26.2,
         "outcomes": {
-          "homeWin": 30.5,
-          "draw": 39.1,
-          "awayWin": 30.3
+          "homeWin": 32.1,
+          "draw": 39.3,
+          "awayWin": 28.6
         },
         "topScores": [
           {
             "score": "0-0",
-            "probability": 25.9
+            "probability": 26.2
           },
           {
             "score": "1-0",
-            "probability": 17.5
+            "probability": 18.3
           },
           {
             "score": "0-1",
-            "probability": 17.4
+            "probability": 16.8
           },
           {
             "score": "1-1",
-            "probability": 11.8
+            "probability": 11.7
           },
           {
             "score": "2-0",
-            "probability": 5.9
+            "probability": 6.4
           }
         ],
         "factors": [
           "Venue: weak home record (29% win rate at home)",
           "Rest: home team well rested (12 days)",
-          "Rest: away team well rested (15 days)",
+          "Rest: away team well rested (11 days)",
           "Home injuries: 6 out: McBurnie (£5.6m, Suspended until 14 Dec), Iroegbunam (£5m, Hamstring injury - Unknown return date), Gelhardt (£5m, Thigh injury - Expected back 14 Dec) +3 more",
-          "Home injuries: 2 doubtful: Hughes (Groin injury - 50% chance of playing), Gyabi (Thigh injury - 75% chance of playing)",
+          "Home injuries: 5 doubtful: Hughes (Groin injury - 50% chance of playing), Giles (Thigh injury - 75% chance of playing) +3 more",
           "Away injuries: 5 out: Tel (£5.6m, Ankle injury - Expected back 6 Dec), Sávio (£6.4m, Hamstring injury - Unknown return date), Xavi (£5.9m, Knee injury - Unknown return date) +2 more",
-          "Away injuries: 2 doubtful: Tosin (Calf injury - 75% chance of playing), Bergvall (Illness - 75% chance of playing)",
           "Weather: no weather data",
-          "Home motivation: mid-table (10th)",
-          "Away motivation: mid-table (11th)",
-          "Away motivation: strong recent form (WWLWWW)",
+          "Home motivation: mid-table (11th)",
+          "Away motivation: mid-table (8th)",
           "H2H: no h2h data"
         ],
         "model": {
-          "homeAttackStr": 0.986,
-          "homeDefenceStr": 0.72,
-          "awayAttackStr": 0.826,
-          "awayDefenceStr": 0.421
+          "homeAttackStr": 0.988,
+          "homeDefenceStr": 0.721,
+          "awayAttackStr": 0.803,
+          "awayDefenceStr": 0.441
         }
       },
       "likelyScorers": {
-        "home": {
-          "name": "Oliver McBurnie",
-          "goals": 6
-        },
+        "home": null,
         "away": null
       },
       "discipline": {
@@ -3668,6 +3441,13 @@
             "reason": "Groin injury - 50% chance of playing",
             "importance": 0.098,
             "cost": 3.9
+          },
+          {
+            "player": "Giles",
+            "type": "Questionable",
+            "reason": "Thigh injury - 75% chance of playing",
+            "importance": 0.439,
+            "cost": 4
           },
           {
             "player": "Matazo",
@@ -3710,16 +3490,23 @@
             "reason": "Groin injury - Unknown return date",
             "importance": 0.178,
             "cost": 4.9
+          },
+          {
+            "player": "Stroud",
+            "type": "Questionable",
+            "reason": "Calf injury - 25% chance of playing",
+            "importance": 0.369,
+            "cost": 4.9
+          },
+          {
+            "player": "Norton-Cuffy",
+            "type": "Questionable",
+            "reason": "Knee injury - 75% chance of playing",
+            "importance": 0.184,
+            "cost": 3.9
           }
         ],
         "away": [
-          {
-            "player": "Tosin",
-            "type": "Questionable",
-            "reason": "Calf injury - 75% chance of playing",
-            "importance": 0.139,
-            "cost": 4.3
-          },
           {
             "player": "Sávio",
             "type": "Missing Fixture",
@@ -3749,13 +3536,6 @@
             "cost": 5.5
           },
           {
-            "player": "Bergvall",
-            "type": "Questionable",
-            "reason": "Illness - 75% chance of playing",
-            "importance": 0.201,
-            "cost": 5.3
-          },
-          {
             "player": "Mudryk",
             "type": "Missing Fixture",
             "reason": "Ankle injury - Unknown return date",
@@ -3766,7 +3546,7 @@
       },
       "daysRest": {
         "home": 12,
-        "away": 15
+        "away": 11
       }
     },
     {
@@ -3836,7 +3616,7 @@
           "Venue: 50% home win rate",
           "Home injuries: no injuries reported",
           "Away injuries: no injuries reported",
-          "Weather: good conditions (8°C, wind 3km/h)",
+          "Weather: good conditions (8°C, wind 5km/h)",
           "Home motivation: mid-table (11th)",
           "Away motivation: mid-table (10th)",
           "H2H: h2h balanced (home 1W/1D/3L, away 3W/1D/1L from 5)"
@@ -3870,11 +3650,11 @@
       },
       "weather": {
         "temp": 8,
-        "feelsLike": 9,
-        "wind": 3,
-        "windGust": 8,
+        "feelsLike": 8,
+        "wind": 5,
+        "windGust": 11,
         "rain": 0,
-        "humidity": 92,
+        "humidity": 93,
         "description": "Clear"
       },
       "injuries": {
@@ -3988,9 +3768,9 @@
         "temp": 9,
         "feelsLike": 9,
         "wind": 4,
-        "windGust": 13,
+        "windGust": 11,
         "rain": 0,
-        "humidity": 91,
+        "humidity": 90,
         "description": "Clear"
       },
       "injuries": {
@@ -4108,9 +3888,9 @@
         "temp": 9,
         "feelsLike": 9,
         "wind": 4,
-        "windGust": 13,
+        "windGust": 11,
         "rain": 0,
-        "humidity": 91,
+        "humidity": 90,
         "description": "Clear"
       },
       "injuries": {
@@ -4223,9 +4003,9 @@
         "temp": 9,
         "feelsLike": 9,
         "wind": 4,
-        "windGust": 13,
+        "windGust": 11,
         "rain": 0,
-        "humidity": 91,
+        "humidity": 90,
         "description": "Clear"
       },
       "injuries": {
@@ -4340,9 +4120,9 @@
         "temp": 9,
         "feelsLike": 9,
         "wind": 4,
-        "windGust": 13,
+        "windGust": 11,
         "rain": 0,
-        "humidity": 91,
+        "humidity": 90,
         "description": "Clear"
       },
       "injuries": {
@@ -4457,9 +4237,9 @@
         "temp": 9,
         "feelsLike": 9,
         "wind": 1,
-        "windGust": 6,
+        "windGust": 5,
         "rain": 0,
-        "humidity": 89,
+        "humidity": 88,
         "description": "Clear"
       },
       "injuries": {
@@ -4576,9 +4356,9 @@
         "temp": 9,
         "feelsLike": 9,
         "wind": 1,
-        "windGust": 6,
+        "windGust": 5,
         "rain": 0,
-        "humidity": 89,
+        "humidity": 88,
         "description": "Clear"
       },
       "injuries": {
@@ -4695,9 +4475,9 @@
         "temp": 9,
         "feelsLike": 9,
         "wind": 1,
-        "windGust": 6,
+        "windGust": 5,
         "rain": 0,
-        "humidity": 89,
+        "humidity": 88,
         "description": "Clear"
       },
       "injuries": {
@@ -4815,9 +4595,9 @@
         "temp": 9,
         "feelsLike": 9,
         "wind": 1,
-        "windGust": 6,
+        "windGust": 5,
         "rain": 0,
-        "humidity": 89,
+        "humidity": 88,
         "description": "Clear"
       },
       "injuries": {
@@ -4932,9 +4712,9 @@
         "temp": 9,
         "feelsLike": 9,
         "wind": 1,
-        "windGust": 6,
+        "windGust": 5,
         "rain": 0,
-        "humidity": 89,
+        "humidity": 88,
         "description": "Clear"
       },
       "injuries": {
@@ -5046,9 +4826,9 @@
         "temp": 9,
         "feelsLike": 9,
         "wind": 1,
-        "windGust": 6,
+        "windGust": 5,
         "rain": 0,
-        "humidity": 89,
+        "humidity": 88,
         "description": "Clear"
       },
       "injuries": {
@@ -5129,7 +4909,7 @@
           "Rest: away team well rested (8 days)",
           "Home injuries: no injuries reported",
           "Away injuries: no injuries reported",
-          "Weather: no weather data",
+          "Weather: good conditions (9°C, wind 5km/h)",
           "Home motivation: relegation battle (22th of 24)",
           "Away motivation: relegation battle (23th of 24)",
           "H2H: h2h balanced (home 1W/3D/0L, away 0W/3D/1L from 4)"
@@ -5155,7 +4935,15 @@
           "gamesSampled": 3
         }
       },
-      "weather": null,
+      "weather": {
+        "temp": 9,
+        "feelsLike": 9,
+        "wind": 5,
+        "windGust": 13,
+        "rain": 0,
+        "humidity": 82,
+        "description": "Clear"
+      },
       "injuries": {
         "home": [],
         "away": []
@@ -7796,10 +7584,10 @@
       "shortName": "PL",
       "totalTeams": 20,
       "leagueAvg": {
-        "avgHomeGoals": 1.565891472868217,
-        "avgAwayGoals": 1.193798449612403,
-        "avgGoalsPerGame": 2.75968992248062,
-        "games": 129
+        "avgHomeGoals": 1.5615384615384615,
+        "avgAwayGoals": 1.1923076923076923,
+        "avgGoalsPerGame": 2.753846153846154,
+        "games": 130
       },
       "gamesRemaining": 25
     },
