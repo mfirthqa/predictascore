@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T06:06:59.456Z",
+  "generated": "2026-12-05T06:19:33.501Z",
   "results": [
     {
       "id": 560643,
@@ -660,6 +660,16 @@
       "homeScore": 3,
       "awayScore": 0,
       "winner": "home"
+    },
+    {
+      "id": 561979,
+      "date": "2026-12-04T20:00:00Z",
+      "league": "ELC",
+      "homeTeam": "Sheffield Utd",
+      "awayTeam": "West Ham",
+      "homeScore": 1,
+      "awayScore": 1,
+      "winner": "draw"
     }
   ]
 }
