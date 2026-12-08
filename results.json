@@ -1,16 +1,6 @@
 {
-  "generated": "2026-12-07T06:18:20.689Z",
+  "generated": "2026-12-08T06:06:59.362Z",
   "results": [
-    {
-      "id": 560649,
-      "date": "2026-11-23T20:00:00Z",
-      "league": "PL",
-      "homeTeam": "Brentford",
-      "awayTeam": "Everton",
-      "homeScore": 4,
-      "awayScore": 0,
-      "winner": "home"
-    },
     {
       "id": 560658,
       "date": "2026-11-27T20:00:00Z",
