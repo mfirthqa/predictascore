@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-08T06:06:59.359Z",
-  "totalPredictions": 56,
-  "apiCalls": 63,
+  "generated": "2026-12-09T06:18:17.574Z",
+  "totalPredictions": 48,
+  "apiCalls": 56,
   "predictions": [
     {
       "fixture": {
@@ -88,7 +88,10 @@
       },
       "likelyScorers": {
         "home": null,
-        "away": null
+        "away": {
+          "name": "Harvey Barnes",
+          "goals": 6
+        }
       },
       "discipline": {
         "home": {
@@ -191,9 +194,9 @@
         "predictedScore": "1-0",
         "predictedScoreProb": 13.2,
         "outcomes": {
-          "homeWin": 52.7,
-          "draw": 25.4,
-          "awayWin": 21.8
+          "homeWin": 52.9,
+          "draw": 25.3,
+          "awayWin": 21.7
         },
         "topScores": [
           {
@@ -202,11 +205,11 @@
           },
           {
             "score": "1-1",
-            "probability": 12
+            "probability": 11.9
           },
           {
             "score": "2-0",
-            "probability": 10.3
+            "probability": 10.4
           },
           {
             "score": "2-1",
@@ -221,8 +224,8 @@
           "Venue: 43% home win rate",
           "Rest: home team well rested (7 days)",
           "Rest: away team well rested (7 days)",
-          "Home injuries: 8 out: Barcola (£8.1m, Suspended until 19 Dec), Gakpo (£7m, Calf injury - Expected back 12 Dec), Mac Allister (£5.4m, Suspended until 19 Dec) +5 more",
-          "Home injuries: 1 doubtful: Frimpong (Illness - 75% chance of playing)",
+          "Home injuries: 7 out: Barcola (£8.1m, Suspended until 19 Dec), Mac Allister (£5.4m, Suspended until 19 Dec), Gravenberch (£5.8m, Foot injury - Unknown return date) +4 more",
+          "Home injuries: 2 doubtful: Frimpong (Illness - 75% chance of playing), Gakpo (Calf injury - 50% chance of playing)",
           "Away injuries: 2 out: James (£4.9m, Hamstring injury - Unknown return date), Mateo Joseph (£4.4m, Knee injury - Unknown return date)",
           "Away injuries: 1 doubtful: Okafor (Knock - 75% chance of playing)",
           "Weather: no weather data",
@@ -239,13 +242,19 @@
         }
       },
       "likelyScorers": {
-        "home": null,
-        "away": null
+        "home": {
+          "name": "Alexander Isak",
+          "goals": 7
+        },
+        "away": {
+          "name": "Dominic Calvert-Lewin",
+          "goals": 7
+        }
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 3,
-          "gamesSampled": 3
+          "avgCardsPerGame": 2.5,
+          "gamesSampled": 2
         },
         "away": {
           "avgCardsPerGame": 2,
@@ -285,8 +294,8 @@
           },
           {
             "player": "Gakpo",
-            "type": "Missing Fixture",
-            "reason": "Calf injury - Expected back 12 Dec",
+            "type": "Questionable",
+            "reason": "Calf injury - 50% chance of playing",
             "importance": 0.665,
             "cost": 7
           },
@@ -432,7 +441,10 @@
       },
       "likelyScorers": {
         "home": null,
-        "away": null
+        "away": {
+          "name": "Keane Lewis-Potter",
+          "goals": 4
+        }
       },
       "discipline": {
         "home": {
@@ -636,13 +648,19 @@
         }
       },
       "likelyScorers": {
-        "home": null,
-        "away": null
+        "home": {
+          "name": "Erling Haaland",
+          "goals": 12
+        },
+        "away": {
+          "name": "João Pedro",
+          "goals": 5
+        }
       },
       "discipline": {
         "home": {
           "avgCardsPerGame": 1,
-          "gamesSampled": 2
+          "gamesSampled": 3
         },
         "away": {
           "avgCardsPerGame": 2.7,
@@ -791,8 +809,8 @@
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 3.3,
-          "gamesSampled": 3
+          "avgCardsPerGame": 4,
+          "gamesSampled": 2
         },
         "away": {
           "avgCardsPerGame": 3,
@@ -971,13 +989,19 @@
         }
       },
       "likelyScorers": {
-        "home": null,
-        "away": null
+        "home": {
+          "name": "Pascal Groß",
+          "goals": 4
+        },
+        "away": {
+          "name": "Thierno Barry",
+          "goals": 7
+        }
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 3.3,
-          "gamesSampled": 3
+          "avgCardsPerGame": 4,
+          "gamesSampled": 2
         },
         "away": {
           "avgCardsPerGame": 1.3,
@@ -1141,17 +1165,23 @@
         }
       },
       "likelyScorers": {
-        "home": null,
-        "away": null
+        "home": {
+          "name": "Kai Havertz",
+          "goals": 4
+        },
+        "away": {
+          "name": "Marcus Tavernier",
+          "goals": 6
+        }
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 2,
-          "gamesSampled": 3
+          "avgCardsPerGame": 3,
+          "gamesSampled": 2
         },
         "away": {
-          "avgCardsPerGame": 2,
-          "gamesSampled": 3
+          "avgCardsPerGame": 2.5,
+          "gamesSampled": 2
         }
       },
       "weather": null,
@@ -1234,13 +1264,13 @@
       },
       "prediction": {
         "homeXG": 3.4,
-        "awayXG": 2.15,
+        "awayXG": 2.16,
         "predictedScore": "3-2",
         "predictedScoreProb": 5.9,
         "outcomes": {
-          "homeWin": 56.5,
+          "homeWin": 56.3,
           "draw": 15.3,
-          "awayWin": 21.9
+          "awayWin": 22
         },
         "topScores": [
           {
@@ -1249,7 +1279,7 @@
           },
           {
             "score": "3-1",
-            "probability": 5.5
+            "probability": 5.4
           },
           {
             "score": "2-2",
@@ -1271,7 +1301,6 @@
           "Home injuries: 5 out: Awoniyi (£5.4m, Ankle injury - Unknown return date), Amenda (£3.8m, Calf injury - Unknown return date), Wright (£5.3m, Lack of match fitness - Unknown return date) +2 more",
           "Home injuries: 1 doubtful: Yirenkyi (Unspecified injury - 75% chance of playing)",
           "Away injuries: 2 out: Ruggeri (£4.3m, Hamstring injury - Expected back 13 Dec), Onana (£4.9m, Knee injury - Unknown return date)",
-          "Away injuries: 1 doubtful: Mings (Hamstring injury - 75% chance of playing)",
           "Weather: no weather data",
           "Home motivation: mid-table (14th)",
           "Away motivation: mid-table (11th)",
@@ -1286,7 +1315,10 @@
       },
       "likelyScorers": {
         "home": null,
-        "away": null
+        "away": {
+          "name": "Nicolas Jackson",
+          "goals": 6
+        }
       },
       "discipline": {
         "home": {
@@ -1295,7 +1327,7 @@
         },
         "away": {
           "avgCardsPerGame": 2,
-          "gamesSampled": 2
+          "gamesSampled": 3
         }
       },
       "weather": null,
@@ -1345,13 +1377,6 @@
           }
         ],
         "away": [
-          {
-            "player": "Mings",
-            "type": "Questionable",
-            "reason": "Hamstring injury - 75% chance of playing",
-            "importance": 0.285,
-            "cost": 4.5
-          },
           {
             "player": "Onana",
             "type": "Missing Fixture",
@@ -1406,13 +1431,13 @@
       },
       "prediction": {
         "homeXG": 2.7,
-        "awayXG": 1.52,
+        "awayXG": 1.54,
         "predictedScore": "2-1",
         "predictedScoreProb": 8.1,
         "outcomes": {
-          "homeWin": 60.5,
+          "homeWin": 60.1,
           "draw": 17.4,
-          "awayWin": 20
+          "awayWin": 20.3
         },
         "topScores": [
           {
@@ -1443,7 +1468,7 @@
           "Home injuries: 2 out: Sarr (£6.2m, Groin injury - Expected back 13 Dec), Chadi Riad (£4.3m, Knee injury - Unknown return date)",
           "Home injuries: 2 doubtful: Mitchell (Unspecified injury - 75% chance of playing), Tomiyasu (Calf injury - 50% chance of playing)",
           "Away injuries: 4 out: Yoro (£4.8m, Hamstring injury - Unknown return date), Šeško (£6.8m, Shin injury - Unknown return date), Baleba (£4.9m, Hamstring injury - Expected back 1 Feb) +1 more",
-          "Away injuries: 5 doubtful: Maguire (Unspecified injury - 50% chance of playing), Martinez (Unspecified injury - 75% chance of playing) +3 more",
+          "Away injuries: 3 doubtful: Martinez (Unspecified injury - 75% chance of playing), Rashford (Hip injury - 75% chance of playing) +1 more",
           "Weather: no weather data",
           "Home motivation: relegation battle (20th of 20)",
           "Home motivation: poor recent form (DLLLLL)",
@@ -1459,16 +1484,19 @@
       },
       "likelyScorers": {
         "home": null,
-        "away": null
+        "away": {
+          "name": "Bruno Fernandes",
+          "goals": 5
+        }
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 2.7,
-          "gamesSampled": 3
+          "avgCardsPerGame": 3,
+          "gamesSampled": 2
         },
         "away": {
-          "avgCardsPerGame": 2,
-          "gamesSampled": 2
+          "avgCardsPerGame": 1.3,
+          "gamesSampled": 3
         }
       },
       "weather": null,
@@ -1512,13 +1540,6 @@
             "cost": 4.9
           },
           {
-            "player": "Maguire",
-            "type": "Questionable",
-            "reason": "Unspecified injury - 50% chance of playing",
-            "importance": 0.445,
-            "cost": 4.5
-          },
-          {
             "player": "Martinez",
             "type": "Questionable",
             "reason": "Unspecified injury - 75% chance of playing",
@@ -1531,13 +1552,6 @@
             "reason": "Hamstring injury - Unknown return date",
             "importance": 0.324,
             "cost": 4.8
-          },
-          {
-            "player": "Shaw",
-            "type": "Questionable",
-            "reason": "Unspecified injury - 75% chance of playing",
-            "importance": 0.399,
-            "cost": 4.2
           },
           {
             "player": "Rashford",
@@ -1658,7 +1672,10 @@
         }
       },
       "likelyScorers": {
-        "home": null,
+        "home": {
+          "name": "Oliver McBurnie",
+          "goals": 6
+        },
         "away": null
       },
       "discipline": {
@@ -1850,8 +1867,14 @@
         }
       },
       "likelyScorers": {
-        "home": null,
-        "away": null
+        "home": {
+          "name": "Keane Lewis-Potter",
+          "goals": 4
+        },
+        "away": {
+          "name": "Harvey Barnes",
+          "goals": 6
+        }
       },
       "discipline": {
         "home": {
@@ -2031,7 +2054,10 @@
         }
       },
       "likelyScorers": {
-        "home": null,
+        "home": {
+          "name": "Dominic Calvert-Lewin",
+          "goals": 7
+        },
         "away": null
       },
       "discipline": {
@@ -2217,13 +2243,19 @@
         }
       },
       "likelyScorers": {
-        "home": null,
-        "away": null
+        "home": {
+          "name": "Erling Haaland",
+          "goals": 12
+        },
+        "away": {
+          "name": "Oliver McBurnie",
+          "goals": 6
+        }
       },
       "discipline": {
         "home": {
           "avgCardsPerGame": 1,
-          "gamesSampled": 2
+          "gamesSampled": 3
         },
         "away": {
           "avgCardsPerGame": 3.7,
@@ -2381,13 +2413,16 @@
         }
       },
       "likelyScorers": {
-        "home": null,
+        "home": {
+          "name": "Marcus Tavernier",
+          "goals": 6
+        },
         "away": null
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 2,
-          "gamesSampled": 3
+          "avgCardsPerGame": 2.5,
+          "gamesSampled": 2
         },
         "away": {
           "avgCardsPerGame": 1,
@@ -2501,19 +2536,19 @@
         "points": 20
       },
       "prediction": {
-        "homeXG": 0.9,
+        "homeXG": 0.91,
         "awayXG": 0.69,
         "predictedScore": "0-0",
-        "predictedScoreProb": 20.3,
+        "predictedScoreProb": 20.2,
         "outcomes": {
-          "homeWin": 38.5,
-          "draw": 35.1,
+          "homeWin": 38.6,
+          "draw": 35,
           "awayWin": 26.4
         },
         "topScores": [
           {
             "score": "0-0",
-            "probability": 20.3
+            "probability": 20.2
           },
           {
             "score": "1-0",
@@ -2536,8 +2571,8 @@
           "Venue: 43% home win rate",
           "Rest: home team well rested (14 days)",
           "Rest: away team well rested (13 days)",
-          "Home injuries: 8 out: Barcola (£8.1m, Suspended until 19 Dec), Gakpo (£7m, Calf injury - Expected back 12 Dec), Mac Allister (£5.4m, Suspended until 19 Dec) +5 more",
-          "Home injuries: 1 doubtful: Frimpong (Illness - 75% chance of playing)",
+          "Home injuries: 7 out: Barcola (£8.1m, Suspended until 19 Dec), Mac Allister (£5.4m, Suspended until 19 Dec), Gravenberch (£5.8m, Foot injury - Unknown return date) +4 more",
+          "Home injuries: 2 doubtful: Frimpong (Illness - 75% chance of playing), Gakpo (Calf injury - 50% chance of playing)",
           "Away injuries: 5 out: Tel (£5.6m, Ankle injury - Unknown return date), Sávio (£6.4m, Hamstring injury - Unknown return date), Xavi (£5.9m, Knee injury - Unknown return date) +2 more",
           "Weather: no weather data",
           "Home motivation: playoff/European contention (3th)",
@@ -2552,13 +2587,16 @@
         }
       },
       "likelyScorers": {
-        "home": null,
+        "home": {
+          "name": "Alexander Isak",
+          "goals": 7
+        },
         "away": null
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 3,
-          "gamesSampled": 3
+          "avgCardsPerGame": 2.5,
+          "gamesSampled": 2
         },
         "away": {
           "avgCardsPerGame": 3,
@@ -2598,8 +2636,8 @@
           },
           {
             "player": "Gakpo",
-            "type": "Missing Fixture",
-            "reason": "Calf injury - Expected back 12 Dec",
+            "type": "Questionable",
+            "reason": "Calf injury - 50% chance of playing",
             "importance": 0.665,
             "cost": 7
           },
@@ -2760,13 +2798,16 @@
         }
       },
       "likelyScorers": {
-        "home": null,
+        "home": {
+          "name": "Pascal Groß",
+          "goals": 4
+        },
         "away": null
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 3.3,
-          "gamesSampled": 3
+          "avgCardsPerGame": 4,
+          "gamesSampled": 2
         },
         "away": {
           "avgCardsPerGame": 1.7,
@@ -2938,7 +2979,10 @@
       },
       "likelyScorers": {
         "home": null,
-        "away": null
+        "away": {
+          "name": "Thierno Barry",
+          "goals": 7
+        }
       },
       "discipline": {
         "home": {
@@ -3080,12 +3124,12 @@
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 3.3,
-          "gamesSampled": 3
+          "avgCardsPerGame": 4,
+          "gamesSampled": 2
         },
         "away": {
-          "avgCardsPerGame": 2.7,
-          "gamesSampled": 3
+          "avgCardsPerGame": 3,
+          "gamesSampled": 2
         }
       },
       "weather": null,
@@ -3219,16 +3263,16 @@
         "homeXG": 4.02,
         "awayXG": 0.48,
         "predictedScore": "4-0",
-        "predictedScoreProb": 12.1,
+        "predictedScoreProb": 12,
         "outcomes": {
-          "homeWin": 82.7,
-          "draw": 4.5,
+          "homeWin": 82.6,
+          "draw": 4.6,
           "awayWin": 1.5
         },
         "topScores": [
           {
             "score": "4-0",
-            "probability": 12.1
+            "probability": 12
           },
           {
             "score": "3-0",
@@ -3240,7 +3284,7 @@
           },
           {
             "score": "2-0",
-            "probability": 9
+            "probability": 8.9
           },
           {
             "score": "6-0",
@@ -3253,7 +3297,7 @@
           "Rest: away team well rested (15 days)",
           "Home injuries: 2 out: Saka (£9.4m, Thigh injury - Expected back 20 Dec), Zubimendi (£5.2m, Hamstring injury - Expected back 13 Dec)",
           "Away injuries: 4 out: Yoro (£4.8m, Hamstring injury - Unknown return date), Šeško (£6.8m, Shin injury - Unknown return date), Baleba (£4.9m, Hamstring injury - Expected back 1 Feb) +1 more",
-          "Away injuries: 5 doubtful: Maguire (Unspecified injury - 50% chance of playing), Martinez (Unspecified injury - 75% chance of playing) +3 more",
+          "Away injuries: 3 doubtful: Martinez (Unspecified injury - 75% chance of playing), Rashford (Hip injury - 75% chance of playing) +1 more",
           "Weather: no weather data",
           "Home motivation: title/promotion contender (1st)",
           "Away motivation: relegation battle (19th of 20)",
@@ -3267,17 +3311,23 @@
         }
       },
       "likelyScorers": {
-        "home": null,
-        "away": null
+        "home": {
+          "name": "Kai Havertz",
+          "goals": 4
+        },
+        "away": {
+          "name": "Bruno Fernandes",
+          "goals": 5
+        }
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 2,
-          "gamesSampled": 3
+          "avgCardsPerGame": 3,
+          "gamesSampled": 2
         },
         "away": {
-          "avgCardsPerGame": 2,
-          "gamesSampled": 2
+          "avgCardsPerGame": 1.3,
+          "gamesSampled": 3
         }
       },
       "weather": null,
@@ -3307,13 +3357,6 @@
             "cost": 4.9
           },
           {
-            "player": "Maguire",
-            "type": "Questionable",
-            "reason": "Unspecified injury - 50% chance of playing",
-            "importance": 0.445,
-            "cost": 4.5
-          },
-          {
             "player": "Martinez",
             "type": "Questionable",
             "reason": "Unspecified injury - 75% chance of playing",
@@ -3326,13 +3369,6 @@
             "reason": "Hamstring injury - Unknown return date",
             "importance": 0.324,
             "cost": 4.8
-          },
-          {
-            "player": "Shaw",
-            "type": "Questionable",
-            "reason": "Unspecified injury - 75% chance of playing",
-            "importance": 0.399,
-            "cost": 4.2
           },
           {
             "player": "Rashford",
@@ -3402,13 +3438,13 @@
       },
       "prediction": {
         "homeXG": 4.15,
-        "awayXG": 2.17,
+        "awayXG": 2.18,
         "predictedScore": "4-2",
         "predictedScoreProb": 5.2,
         "outcomes": {
-          "homeWin": 59.5,
+          "homeWin": 59.4,
           "draw": 12.1,
-          "awayWin": 15
+          "awayWin": 15.2
         },
         "topScores": [
           {
@@ -3429,7 +3465,7 @@
           },
           {
             "score": "5-2",
-            "probability": 4.4
+            "probability": 4.3
           }
         ],
         "factors": [
@@ -3438,7 +3474,6 @@
           "Rest: away team well rested (16 days)",
           "Home injuries: 5 out: João Pedro (£7.5m, Thigh injury - Unknown return date), Lacroix (£5.8m, Hamstring injury - Unknown return date), Hato (£4.4m, Back injury - Unknown return date) +2 more",
           "Away injuries: 2 out: Ruggeri (£4.3m, Hamstring injury - Expected back 13 Dec), Onana (£4.9m, Knee injury - Unknown return date)",
-          "Away injuries: 1 doubtful: Mings (Hamstring injury - 75% chance of playing)",
           "Weather: no weather data",
           "Home motivation: mid-table (7th)",
           "Away motivation: mid-table (11th)",
@@ -3452,8 +3487,14 @@
         }
       },
       "likelyScorers": {
-        "home": null,
-        "away": null
+        "home": {
+          "name": "João Pedro",
+          "goals": 5
+        },
+        "away": {
+          "name": "Nicolas Jackson",
+          "goals": 6
+        }
       },
       "discipline": {
         "home": {
@@ -3462,7 +3503,7 @@
         },
         "away": {
           "avgCardsPerGame": 2,
-          "gamesSampled": 2
+          "gamesSampled": 3
         }
       },
       "weather": null,
@@ -3506,13 +3547,6 @@
         ],
         "away": [
           {
-            "player": "Mings",
-            "type": "Questionable",
-            "reason": "Hamstring injury - 75% chance of playing",
-            "importance": 0.285,
-            "cost": 4.5
-          },
-          {
             "player": "Onana",
             "type": "Missing Fixture",
             "reason": "Knee injury - Unknown return date",
@@ -3531,951 +3565,6 @@
       "daysRest": {
         "home": 16,
         "away": 16
-      }
-    },
-    {
-      "fixture": {
-        "id": 561990,
-        "date": "2026-12-08T19:45:00Z",
-        "venue": "TBC",
-        "matchday": 20,
-        "referee": null
-      },
-      "league": {
-        "code": "ELC",
-        "name": "Championship",
-        "shortName": "CH"
-      },
-      "homeTeam": {
-        "id": 59,
-        "name": "Blackburn",
-        "fullName": "Blackburn Rovers FC",
-        "crest": "https://crests.football-data.org/59.png",
-        "form": "LWWDWL",
-        "rank": 11,
-        "points": 28
-      },
-      "awayTeam": {
-        "id": 68,
-        "name": "Norwich",
-        "fullName": "Norwich City FC",
-        "crest": "https://crests.football-data.org/68.png",
-        "form": "DDDWWW",
-        "rank": 12,
-        "points": 27
-      },
-      "prediction": {
-        "homeXG": 0.93,
-        "awayXG": 1.56,
-        "predictedScore": "0-1",
-        "predictedScoreProb": 12.9,
-        "outcomes": {
-          "homeWin": 22.6,
-          "draw": 25.5,
-          "awayWin": 51.8
-        },
-        "topScores": [
-          {
-            "score": "0-1",
-            "probability": 12.9
-          },
-          {
-            "score": "1-1",
-            "probability": 12
-          },
-          {
-            "score": "0-2",
-            "probability": 10
-          },
-          {
-            "score": "1-2",
-            "probability": 9.4
-          },
-          {
-            "score": "0-0",
-            "probability": 8.3
-          }
-        ],
-        "factors": [
-          "Venue: strong home fortress (75% win rate, 1.5 GPG at home)",
-          "Fatigue: home team only 3 days rest",
-          "Fatigue: away team only 3 days rest",
-          "Home injuries: no injuries reported",
-          "Away injuries: no injuries reported",
-          "Weather: good conditions (7°C, wind 10km/h)",
-          "Home motivation: mid-table (11th)",
-          "Away motivation: mid-table (12th)",
-          "H2H: h2h balanced (home 2W/4D/3L, away 3W/4D/2L from 9)"
-        ],
-        "model": {
-          "homeAttackStr": 0.933,
-          "homeDefenceStr": 0.651,
-          "awayAttackStr": 2.148,
-          "awayDefenceStr": 0.486
-        }
-      },
-      "likelyScorers": {
-        "home": {
-          "name": "Andri Guðjohnsen",
-          "goals": 11
-        },
-        "away": {
-          "name": "Mathias Kvistgaarden",
-          "goals": 5
-        }
-      },
-      "discipline": {
-        "home": {
-          "avgCardsPerGame": 3,
-          "gamesSampled": 2
-        },
-        "away": {
-          "avgCardsPerGame": 0,
-          "gamesSampled": 1
-        }
-      },
-      "weather": {
-        "temp": 7,
-        "feelsLike": 5,
-        "wind": 10,
-        "windGust": 25,
-        "rain": 0,
-        "humidity": 87,
-        "description": "Clear"
-      },
-      "injuries": {
-        "home": [],
-        "away": []
-      },
-      "daysRest": {
-        "home": 3,
-        "away": 3
-      }
-    },
-    {
-      "fixture": {
-        "id": 561991,
-        "date": "2026-12-08T19:45:00Z",
-        "venue": "TBC",
-        "matchday": 20,
-        "referee": null
-      },
-      "league": {
-        "code": "ELC",
-        "name": "Championship",
-        "shortName": "CH"
-      },
-      "homeTeam": {
-        "id": 74,
-        "name": "West Brom",
-        "fullName": "West Bromwich Albion FC",
-        "crest": "https://crests.football-data.org/74.png",
-        "form": "WWWDWD",
-        "rank": 2,
-        "points": 38
-      },
-      "awayTeam": {
-        "id": 715,
-        "name": "Cardiff",
-        "fullName": "Cardiff City FC",
-        "crest": "https://crests.football-data.org/715.png",
-        "form": "WLLLWD",
-        "rank": 18,
-        "points": 21
-      },
-      "prediction": {
-        "homeXG": 4.37,
-        "awayXG": 0.2,
-        "predictedScore": "4-0",
-        "predictedScoreProb": 15.7,
-        "outcomes": {
-          "homeWin": 82.2,
-          "draw": 2.2,
-          "awayWin": 0.3
-        },
-        "topScores": [
-          {
-            "score": "4-0",
-            "probability": 15.7
-          },
-          {
-            "score": "3-0",
-            "probability": 14.4
-          },
-          {
-            "score": "5-0",
-            "probability": 13.8
-          },
-          {
-            "score": "6-0",
-            "probability": 10
-          },
-          {
-            "score": "2-0",
-            "probability": 9.9
-          }
-        ],
-        "factors": [
-          "Venue: strong home fortress (67% win rate, 1.7 GPG at home)",
-          "Fatigue: home team only 3 days rest",
-          "Fatigue: away team only 3 days rest",
-          "Home injuries: no injuries reported",
-          "Away injuries: no injuries reported",
-          "Weather: good conditions (7°C, wind 10km/h)",
-          "Home motivation: title/promotion contender (2nd)",
-          "Home motivation: strong recent form (WWWDWD)",
-          "Away motivation: mid-table (18th)",
-          "H2H: h2h balanced (home 3W/5D/1L, away 1W/5D/3L from 9)"
-        ],
-        "model": {
-          "homeAttackStr": 1.128,
-          "homeDefenceStr": 0.263,
-          "awayAttackStr": 0.398,
-          "awayDefenceStr": 1.77
-        }
-      },
-      "likelyScorers": {
-        "home": {
-          "name": "Jimmy Morgan",
-          "goals": 7
-        },
-        "away": {
-          "name": "Jack Moylan",
-          "goals": 12
-        }
-      },
-      "discipline": {
-        "home": {
-          "avgCardsPerGame": 1.5,
-          "gamesSampled": 2
-        },
-        "away": {
-          "avgCardsPerGame": 2,
-          "gamesSampled": 2
-        }
-      },
-      "weather": {
-        "temp": 7,
-        "feelsLike": 5,
-        "wind": 10,
-        "windGust": 25,
-        "rain": 0,
-        "humidity": 87,
-        "description": "Clear"
-      },
-      "injuries": {
-        "home": [],
-        "away": []
-      },
-      "daysRest": {
-        "home": 3,
-        "away": 3
-      }
-    },
-    {
-      "fixture": {
-        "id": 561992,
-        "date": "2026-12-08T19:45:00Z",
-        "venue": "TBC",
-        "matchday": 20,
-        "referee": null
-      },
-      "league": {
-        "code": "ELC",
-        "name": "Championship",
-        "shortName": "CH"
-      },
-      "homeTeam": {
-        "id": 404,
-        "name": "Wrexham",
-        "fullName": "Wrexham AFC",
-        "crest": "https://crests.football-data.org/404.png",
-        "form": "DWDWDW",
-        "rank": 13,
-        "points": 26
-      },
-      "awayTeam": {
-        "id": 348,
-        "name": "Charlton",
-        "fullName": "Charlton Athletic FC",
-        "crest": "https://crests.football-data.org/348.png",
-        "form": "WLWLWL",
-        "rank": 16,
-        "points": 23
-      },
-      "prediction": {
-        "homeXG": 1.95,
-        "awayXG": 0.2,
-        "predictedScore": "1-0",
-        "predictedScoreProb": 22.7,
-        "outcomes": {
-          "homeWin": 79.8,
-          "draw": 16.7,
-          "awayWin": 3.1
-        },
-        "topScores": [
-          {
-            "score": "1-0",
-            "probability": 22.7
-          },
-          {
-            "score": "2-0",
-            "probability": 22.1
-          },
-          {
-            "score": "3-0",
-            "probability": 14.4
-          },
-          {
-            "score": "0-0",
-            "probability": 11.7
-          },
-          {
-            "score": "4-0",
-            "probability": 7
-          }
-        ],
-        "factors": [
-          "Venue: strong home fortress (67% win rate, 1.3 GPG at home)",
-          "Fatigue: home team only 3 days rest",
-          "Fatigue: away team only 3 days rest",
-          "Home injuries: no injuries reported",
-          "Away injuries: no injuries reported",
-          "Weather: good conditions (7°C, wind 10km/h)",
-          "Home motivation: mid-table (13th)",
-          "Away motivation: mid-table (16th)",
-          "H2H: h2h favours home team (home 2W/0D/0L from 2)"
-        ],
-        "model": {
-          "homeAttackStr": 0.822,
-          "homeDefenceStr": 0.293,
-          "awayAttackStr": 0.403,
-          "awayDefenceStr": 1.107
-        }
-      },
-      "likelyScorers": {
-        "home": {
-          "name": "Kieffer Moore",
-          "goals": 5
-        },
-        "away": {
-          "name": "Tyreece Campbell",
-          "goals": 5
-        }
-      },
-      "discipline": {
-        "home": {
-          "avgCardsPerGame": 1.5,
-          "gamesSampled": 2
-        },
-        "away": {
-          "avgCardsPerGame": 2.5,
-          "gamesSampled": 2
-        }
-      },
-      "weather": {
-        "temp": 7,
-        "feelsLike": 5,
-        "wind": 10,
-        "windGust": 25,
-        "rain": 0,
-        "humidity": 87,
-        "description": "Clear"
-      },
-      "injuries": {
-        "home": [],
-        "away": []
-      },
-      "daysRest": {
-        "home": 3,
-        "away": 3
-      }
-    },
-    {
-      "fixture": {
-        "id": 561993,
-        "date": "2026-12-08T19:45:00Z",
-        "venue": "TBC",
-        "matchday": 20,
-        "referee": null
-      },
-      "league": {
-        "code": "ELC",
-        "name": "Championship",
-        "shortName": "CH"
-      },
-      "homeTeam": {
-        "id": 384,
-        "name": "Millwall",
-        "fullName": "Millwall FC",
-        "crest": "https://crests.football-data.org/384.png",
-        "form": "WLLLLL",
-        "rank": 17,
-        "points": 21
-      },
-      "awayTeam": {
-        "id": 356,
-        "name": "Sheffield Utd",
-        "fullName": "Sheffield United FC",
-        "crest": "https://crests.football-data.org/356.png",
-        "form": "DDDWLW",
-        "rank": 10,
-        "points": 28
-      },
-      "prediction": {
-        "homeXG": 0.85,
-        "awayXG": 1.28,
-        "predictedScore": "0-1",
-        "predictedScoreProb": 15.2,
-        "outcomes": {
-          "homeWin": 24.7,
-          "draw": 28.8,
-          "awayWin": 46.5
-        },
-        "topScores": [
-          {
-            "score": "0-1",
-            "probability": 15.2
-          },
-          {
-            "score": "1-1",
-            "probability": 12.9
-          },
-          {
-            "score": "0-0",
-            "probability": 11.9
-          },
-          {
-            "score": "1-0",
-            "probability": 10.1
-          },
-          {
-            "score": "0-2",
-            "probability": 9.7
-          }
-        ],
-        "factors": [
-          "Venue: weak home record (25% win rate at home)",
-          "Fatigue: home team only 3 days rest",
-          "Home injuries: no injuries reported",
-          "Away injuries: no injuries reported",
-          "Weather: good conditions (7°C, wind 10km/h)",
-          "Home motivation: mid-table (17th)",
-          "Home motivation: poor recent form (WLLLLL)",
-          "Away motivation: mid-table (10th)",
-          "H2H: h2h favours home team (home 5W/1D/2L from 8)"
-        ],
-        "model": {
-          "homeAttackStr": 0.482,
-          "homeDefenceStr": 0.854,
-          "awayAttackStr": 1.279,
-          "awayDefenceStr": 1.002
-        }
-      },
-      "likelyScorers": {
-        "home": null,
-        "away": {
-          "name": "Patrick Bamford",
-          "goals": 7
-        }
-      },
-      "discipline": {
-        "home": {
-          "avgCardsPerGame": 1.5,
-          "gamesSampled": 2
-        },
-        "away": {
-          "avgCardsPerGame": 1,
-          "gamesSampled": 2
-        }
-      },
-      "weather": {
-        "temp": 7,
-        "feelsLike": 5,
-        "wind": 10,
-        "windGust": 25,
-        "rain": 0,
-        "humidity": 87,
-        "description": "Clear"
-      },
-      "injuries": {
-        "home": [],
-        "away": []
-      },
-      "daysRest": {
-        "home": 3,
-        "away": 4
-      }
-    },
-    {
-      "fixture": {
-        "id": 561994,
-        "date": "2026-12-08T19:45:00Z",
-        "venue": "TBC",
-        "matchday": 20,
-        "referee": null
-      },
-      "league": {
-        "code": "ELC",
-        "name": "Championship",
-        "shortName": "CH"
-      },
-      "homeTeam": {
-        "id": 72,
-        "name": "Swansea",
-        "fullName": "Swansea City AFC",
-        "crest": "https://crests.football-data.org/72.png",
-        "form": "WWLDLL",
-        "rank": 5,
-        "points": 33
-      },
-      "awayTeam": {
-        "id": 60,
-        "name": "Bolton",
-        "fullName": "Bolton Wanderers FC",
-        "crest": "https://crests.football-data.org/60.png",
-        "form": "WWLDLW",
-        "rank": 15,
-        "points": 24
-      },
-      "prediction": {
-        "homeXG": 4.28,
-        "awayXG": 1.29,
-        "predictedScore": "4-1",
-        "predictedScoreProb": 6.9,
-        "outcomes": {
-          "homeWin": 71.9,
-          "draw": 7.9,
-          "awayWin": 5.9
-        },
-        "topScores": [
-          {
-            "score": "4-1",
-            "probability": 6.9
-          },
-          {
-            "score": "3-1",
-            "probability": 6.4
-          },
-          {
-            "score": "5-1",
-            "probability": 5.9
-          },
-          {
-            "score": "4-0",
-            "probability": 5.3
-          },
-          {
-            "score": "3-0",
-            "probability": 5
-          }
-        ],
-        "factors": [
-          "Venue: strong home fortress (75% win rate, 2.8 GPG at home)",
-          "Fatigue: home team only 3 days rest",
-          "Fatigue: away team only 3 days rest",
-          "Home injuries: no injuries reported",
-          "Away injuries: no injuries reported",
-          "Weather: good conditions (7°C, wind 10km/h)",
-          "Home motivation: playoff/European contention (5th)",
-          "Away motivation: mid-table (15th)",
-          "H2H: no h2h data"
-        ],
-        "model": {
-          "homeAttackStr": 1.766,
-          "homeDefenceStr": 0.675,
-          "awayAttackStr": 1.716,
-          "awayDefenceStr": 1.154
-        }
-      },
-      "likelyScorers": {
-        "home": {
-          "name": "Joseph Opoku",
-          "goals": 5
-        },
-        "away": {
-          "name": "Sam Dalby",
-          "goals": 7
-        }
-      },
-      "discipline": {
-        "home": {
-          "avgCardsPerGame": 2,
-          "gamesSampled": 2
-        },
-        "away": {
-          "avgCardsPerGame": 1.5,
-          "gamesSampled": 2
-        }
-      },
-      "weather": {
-        "temp": 7,
-        "feelsLike": 5,
-        "wind": 10,
-        "windGust": 25,
-        "rain": 0,
-        "humidity": 87,
-        "description": "Clear"
-      },
-      "injuries": {
-        "home": [],
-        "away": []
-      },
-      "daysRest": {
-        "home": 3,
-        "away": 3
-      }
-    },
-    {
-      "fixture": {
-        "id": 561995,
-        "date": "2026-12-08T19:45:00Z",
-        "venue": "TBC",
-        "matchday": 20,
-        "referee": null
-      },
-      "league": {
-        "code": "ELC",
-        "name": "Championship",
-        "shortName": "CH"
-      },
-      "homeTeam": {
-        "id": 69,
-        "name": "QPR",
-        "fullName": "Queens Park Rangers FC",
-        "crest": "https://crests.football-data.org/69.png",
-        "form": "LDDWWD",
-        "rank": 8,
-        "points": 29
-      },
-      "awayTeam": {
-        "id": 76,
-        "name": "Wolverhampton",
-        "fullName": "Wolverhampton Wanderers FC",
-        "crest": "https://crests.football-data.org/76.png",
-        "form": "WDWWDW",
-        "rank": 1,
-        "points": 38
-      },
-      "prediction": {
-        "homeXG": 0.93,
-        "awayXG": 0.68,
-        "predictedScore": "0-0",
-        "predictedScoreProb": 20,
-        "outcomes": {
-          "homeWin": 39.9,
-          "draw": 34.8,
-          "awayWin": 25.4
-        },
-        "topScores": [
-          {
-            "score": "0-0",
-            "probability": 20
-          },
-          {
-            "score": "1-0",
-            "probability": 18.6
-          },
-          {
-            "score": "0-1",
-            "probability": 13.5
-          },
-          {
-            "score": "1-1",
-            "probability": 12.6
-          },
-          {
-            "score": "2-0",
-            "probability": 8.7
-          }
-        ],
-        "factors": [
-          "Venue: 50% home win rate",
-          "Fatigue: home team only 3 days rest",
-          "Fatigue: away team only 3 days rest",
-          "Home injuries: no injuries reported",
-          "Away injuries: no injuries reported",
-          "Weather: good conditions (7°C, wind 10km/h)",
-          "Home motivation: mid-table (8th)",
-          "Away motivation: title/promotion contender (1st)",
-          "Away motivation: strong recent form (WDWWDW)",
-          "H2H: no h2h data"
-        ],
-        "model": {
-          "homeAttackStr": 1.194,
-          "homeDefenceStr": 0.653,
-          "awayAttackStr": 0.876,
-          "awayDefenceStr": 0.403
-        }
-      },
-      "likelyScorers": {
-        "home": null,
-        "away": {
-          "name": "Adam Armstrong",
-          "goals": 8
-        }
-      },
-      "discipline": {
-        "home": {
-          "avgCardsPerGame": 1.5,
-          "gamesSampled": 2
-        },
-        "away": {
-          "avgCardsPerGame": 1.5,
-          "gamesSampled": 2
-        }
-      },
-      "weather": {
-        "temp": 7,
-        "feelsLike": 5,
-        "wind": 10,
-        "windGust": 25,
-        "rain": 0,
-        "humidity": 87,
-        "description": "Clear"
-      },
-      "injuries": {
-        "home": [],
-        "away": []
-      },
-      "daysRest": {
-        "home": 3,
-        "away": 3
-      }
-    },
-    {
-      "fixture": {
-        "id": 561989,
-        "date": "2026-12-08T20:00:00Z",
-        "venue": "TBC",
-        "matchday": 20,
-        "referee": null
-      },
-      "league": {
-        "code": "ELC",
-        "name": "Championship",
-        "shortName": "CH"
-      },
-      "homeTeam": {
-        "id": 563,
-        "name": "West Ham",
-        "fullName": "West Ham United FC",
-        "crest": "https://crests.football-data.org/563.png",
-        "form": "DWLDLD",
-        "rank": 9,
-        "points": 28
-      },
-      "awayTeam": {
-        "id": 343,
-        "name": "Middlesbrough",
-        "fullName": "Middlesbrough FC",
-        "crest": "https://crests.football-data.org/343.png",
-        "form": "DLWWDL",
-        "rank": 4,
-        "points": 36
-      },
-      "prediction": {
-        "homeXG": 1.12,
-        "awayXG": 1,
-        "predictedScore": "1-1",
-        "predictedScoreProb": 13.4,
-        "outcomes": {
-          "homeWin": 38.1,
-          "draw": 29.7,
-          "awayWin": 32.1
-        },
-        "topScores": [
-          {
-            "score": "1-1",
-            "probability": 13.4
-          },
-          {
-            "score": "1-0",
-            "probability": 13.4
-          },
-          {
-            "score": "0-1",
-            "probability": 12
-          },
-          {
-            "score": "0-0",
-            "probability": 12
-          },
-          {
-            "score": "2-1",
-            "probability": 7.5
-          }
-        ],
-        "factors": [
-          "Venue: weak home record (25% win rate at home)",
-          "Fatigue: away team only 3 days rest",
-          "Home injuries: no injuries reported",
-          "Away injuries: no injuries reported",
-          "Weather: good conditions (8°C, wind 11km/h)",
-          "Home motivation: mid-table (9th)",
-          "Away motivation: playoff/European contention (4th)",
-          "H2H: no h2h data"
-        ],
-        "model": {
-          "homeAttackStr": 0.748,
-          "homeDefenceStr": 1.116,
-          "awayAttackStr": 0.789,
-          "awayDefenceStr": 0.813
-        }
-      },
-      "likelyScorers": {
-        "home": {
-          "name": "Jarrod Bowen",
-          "goals": 7
-        },
-        "away": {
-          "name": "William Lankshear",
-          "goals": 15
-        }
-      },
-      "discipline": {
-        "home": {
-          "avgCardsPerGame": 2.5,
-          "gamesSampled": 2
-        },
-        "away": {
-          "avgCardsPerGame": 1.5,
-          "gamesSampled": 2
-        }
-      },
-      "weather": {
-        "temp": 8,
-        "feelsLike": 6,
-        "wind": 11,
-        "windGust": 28,
-        "rain": 0,
-        "humidity": 93,
-        "description": "Clear"
-      },
-      "injuries": {
-        "home": [],
-        "away": []
-      },
-      "daysRest": {
-        "home": 4,
-        "away": 3
-      }
-    },
-    {
-      "fixture": {
-        "id": 561996,
-        "date": "2026-12-08T20:00:00Z",
-        "venue": "TBC",
-        "matchday": 20,
-        "referee": null
-      },
-      "league": {
-        "code": "ELC",
-        "name": "Championship",
-        "shortName": "CH"
-      },
-      "homeTeam": {
-        "id": 332,
-        "name": "Birmingham",
-        "fullName": "Birmingham City FC",
-        "crest": "https://crests.football-data.org/332.png",
-        "form": "LLWLWW",
-        "rank": 6,
-        "points": 32
-      },
-      "awayTeam": {
-        "id": 346,
-        "name": "Watford",
-        "fullName": "Watford FC",
-        "crest": "https://crests.football-data.org/346.png",
-        "form": "LDLLDW",
-        "rank": 20,
-        "points": 16
-      },
-      "prediction": {
-        "homeXG": 2.91,
-        "awayXG": 0.48,
-        "predictedScore": "2-0",
-        "predictedScoreProb": 14.2,
-        "outcomes": {
-          "homeWin": 83.3,
-          "draw": 10,
-          "awayWin": 3.8
-        },
-        "topScores": [
-          {
-            "score": "2-0",
-            "probability": 14.2
-          },
-          {
-            "score": "3-0",
-            "probability": 13.8
-          },
-          {
-            "score": "4-0",
-            "probability": 10.1
-          },
-          {
-            "score": "1-0",
-            "probability": 9.8
-          },
-          {
-            "score": "2-1",
-            "probability": 6.9
-          }
-        ],
-        "factors": [
-          "Venue: 50% home win rate",
-          "Fatigue: home team only 3 days rest",
-          "Fatigue: away team only 3 days rest",
-          "Home injuries: no injuries reported",
-          "Away injuries: no injuries reported",
-          "Weather: good conditions (8°C, wind 11km/h)",
-          "Home motivation: playoff/European contention (6th)",
-          "Away motivation: close to relegation zone (20th)",
-          "Away motivation: poor recent form (LDLLDW)",
-          "H2H: h2h favours away team (away 6W/1D/1L from 8)"
-        ],
-        "model": {
-          "homeAttackStr": 1.286,
-          "homeDefenceStr": 1.361,
-          "awayAttackStr": 0.311,
-          "awayDefenceStr": 1.145
-        }
-      },
-      "likelyScorers": {
-        "home": {
-          "name": "August Priske",
-          "goals": 8
-        },
-        "away": null
-      },
-      "discipline": {
-        "home": {
-          "avgCardsPerGame": 1.5,
-          "gamesSampled": 2
-        },
-        "away": {
-          "avgCardsPerGame": 3,
-          "gamesSampled": 2
-        }
-      },
-      "weather": {
-        "temp": 8,
-        "feelsLike": 6,
-        "wind": 11,
-        "windGust": 28,
-        "rain": 0,
-        "humidity": 93,
-        "description": "Clear"
-      },
-      "injuries": {
-        "home": [],
-        "away": []
-      },
-      "daysRest": {
-        "home": 3,
-        "away": 3
       }
     },
     {
@@ -4506,39 +3595,39 @@
         "fullName": "Portsmouth FC",
         "crest": "https://crests.football-data.org/325.png",
         "form": "LLWDLW",
-        "rank": 14,
+        "rank": 15,
         "points": 26
       },
       "prediction": {
         "homeXG": 0.87,
-        "awayXG": 0.41,
+        "awayXG": 0.4,
         "predictedScore": "0-0",
-        "predictedScoreProb": 27.8,
+        "predictedScoreProb": 28.1,
         "outcomes": {
-          "homeWin": 45,
-          "draw": 38.6,
-          "awayWin": 16.4
+          "homeWin": 45.2,
+          "draw": 38.7,
+          "awayWin": 16.1
         },
         "topScores": [
           {
             "score": "0-0",
-            "probability": 27.8
+            "probability": 28.1
           },
           {
             "score": "1-0",
-            "probability": 24.3
+            "probability": 24.5
           },
           {
             "score": "0-1",
-            "probability": 11.3
+            "probability": 11.2
           },
           {
             "score": "2-0",
-            "probability": 10.6
+            "probability": 10.7
           },
           {
             "score": "1-1",
-            "probability": 9.9
+            "probability": 9.8
           }
         ],
         "factors": [
@@ -4546,17 +3635,17 @@
           "Fatigue: home team only 3 days rest",
           "Home injuries: no injuries reported",
           "Away injuries: no injuries reported",
-          "Weather: good conditions (12°C, wind 13km/h)",
+          "Weather: good conditions (11°C, wind 14km/h)",
           "Home motivation: relegation battle (23th of 24)",
-          "Away motivation: mid-table (14th)",
+          "Away motivation: mid-table (15th)",
           "Away motivation: poor recent form (LLWDLW)",
           "H2H: h2h balanced (home 2W/0D/2L, away 2W/0D/2L from 4)"
         ],
         "model": {
-          "homeAttackStr": 0.845,
-          "homeDefenceStr": 0.925,
-          "awayAttackStr": 0.385,
-          "awayDefenceStr": 0.575
+          "homeAttackStr": 0.849,
+          "homeDefenceStr": 0.905,
+          "awayAttackStr": 0.377,
+          "awayDefenceStr": 0.576
         }
       },
       "likelyScorers": {
@@ -4566,18 +3655,18 @@
       "discipline": {
         "home": {
           "avgCardsPerGame": 3,
-          "gamesSampled": 3
+          "gamesSampled": 2
         },
         "away": {
-          "avgCardsPerGame": 2.3,
-          "gamesSampled": 3
+          "avgCardsPerGame": 2.5,
+          "gamesSampled": 2
         }
       },
       "weather": {
-        "temp": 12,
+        "temp": 11,
         "feelsLike": 10,
-        "wind": 13,
-        "windGust": 32,
+        "wind": 14,
+        "windGust": 33,
         "rain": 0,
         "humidity": 88,
         "description": "Clear"
@@ -4619,18 +3708,18 @@
         "fullName": "Stoke City FC",
         "crest": "https://crests.football-data.org/70.png",
         "form": "WLWWWW",
-        "rank": 3,
+        "rank": 4,
         "points": 38
       },
       "prediction": {
         "homeXG": 0.64,
-        "awayXG": 1.16,
+        "awayXG": 1.15,
         "predictedScore": "0-1",
         "predictedScoreProb": 19.3,
         "outcomes": {
-          "homeWin": 20.1,
-          "draw": 31.2,
-          "awayWin": 48.6
+          "homeWin": 20.5,
+          "draw": 31.5,
+          "awayWin": 48
         },
         "topScores": [
           {
@@ -4639,37 +3728,37 @@
           },
           {
             "score": "0-0",
-            "probability": 16.5
+            "probability": 16.8
           },
           {
             "score": "1-1",
-            "probability": 12.2
+            "probability": 12.3
           },
           {
             "score": "0-2",
-            "probability": 11.2
+            "probability": 11
           },
           {
             "score": "1-0",
-            "probability": 10.5
+            "probability": 10.7
           }
         ],
         "factors": [
           "Venue: weak home record (25% win rate at home)",
           "Home injuries: no injuries reported",
           "Away injuries: no injuries reported",
-          "Weather: good conditions (12°C, wind 13km/h)",
+          "Weather: good conditions (11°C, wind 14km/h)",
           "Home motivation: close to relegation zone (21th)",
           "Home motivation: poor recent form (LDLLLL)",
-          "Away motivation: playoff/European contention (3th)",
+          "Away motivation: playoff/European contention (4th)",
           "Away motivation: strong recent form (WLWWWW)",
           "H2H: no h2h data"
         ],
         "model": {
-          "homeAttackStr": 0.573,
-          "homeDefenceStr": 0.945,
-          "awayAttackStr": 1,
-          "awayDefenceStr": 0.614
+          "homeAttackStr": 0.578,
+          "homeDefenceStr": 0.925,
+          "awayAttackStr": 0.979,
+          "awayDefenceStr": 0.617
         }
       },
       "likelyScorers": {
@@ -4678,19 +3767,19 @@
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 1.7,
-          "gamesSampled": 3
+          "avgCardsPerGame": 2,
+          "gamesSampled": 2
         },
         "away": {
-          "avgCardsPerGame": 3,
-          "gamesSampled": 3
+          "avgCardsPerGame": 3.5,
+          "gamesSampled": 2
         }
       },
       "weather": {
-        "temp": 12,
+        "temp": 11,
         "feelsLike": 10,
-        "wind": 13,
-        "windGust": 32,
+        "wind": 14,
+        "windGust": 33,
         "rain": 0,
         "humidity": 88,
         "description": "Clear"
@@ -4737,26 +3826,26 @@
       },
       "prediction": {
         "homeXG": 1.11,
-        "awayXG": 0.7,
+        "awayXG": 0.69,
         "predictedScore": "1-0",
-        "predictedScoreProb": 18.2,
+        "predictedScoreProb": 18.4,
         "outcomes": {
-          "homeWin": 45.3,
+          "homeWin": 45.6,
           "draw": 31.8,
-          "awayWin": 22.9
+          "awayWin": 22.6
         },
         "topScores": [
           {
             "score": "1-0",
-            "probability": 18.2
+            "probability": 18.4
           },
           {
             "score": "0-0",
-            "probability": 16.4
+            "probability": 16.6
           },
           {
             "score": "1-1",
-            "probability": 12.7
+            "probability": 12.6
           },
           {
             "score": "0-1",
@@ -4764,14 +3853,14 @@
           },
           {
             "score": "2-0",
-            "probability": 10.1
+            "probability": 10.2
           }
         ],
         "factors": [
           "Venue: 33% home win rate",
           "Home injuries: no injuries reported",
           "Away injuries: no injuries reported",
-          "Weather: good conditions (12°C, wind 13km/h)",
+          "Weather: good conditions (11°C, wind 14km/h)",
           "Home motivation: relegation battle (24th of 24)",
           "Home motivation: poor recent form (DDLLWL)",
           "Away motivation: close to relegation zone (19th)",
@@ -4779,10 +3868,10 @@
           "H2H: h2h balanced (home 3W/1D/5L, away 5W/1D/3L from 9)"
         ],
         "model": {
-          "homeAttackStr": 0.614,
-          "homeDefenceStr": 1.219,
-          "awayAttackStr": 0.497,
-          "awayDefenceStr": 0.952
+          "homeAttackStr": 0.617,
+          "homeDefenceStr": 1.192,
+          "awayAttackStr": 0.486,
+          "awayDefenceStr": 0.955
         }
       },
       "likelyScorers": {
@@ -4792,18 +3881,18 @@
       "discipline": {
         "home": {
           "avgCardsPerGame": 1,
-          "gamesSampled": 3
+          "gamesSampled": 2
         },
         "away": {
-          "avgCardsPerGame": 1,
-          "gamesSampled": 2
+          "avgCardsPerGame": 2,
+          "gamesSampled": 1
         }
       },
       "weather": {
-        "temp": 12,
+        "temp": 11,
         "feelsLike": 10,
-        "wind": 13,
-        "windGust": 32,
+        "wind": 14,
+        "windGust": 33,
         "rain": 0,
         "humidity": 88,
         "description": "Clear"
@@ -4852,7 +3941,7 @@
         "homeXG": 4.5,
         "awayXG": 0.53,
         "predictedScore": "4-0",
-        "predictedScoreProb": 11.1,
+        "predictedScoreProb": 11.2,
         "outcomes": {
           "homeWin": 78.5,
           "draw": 3.4,
@@ -4861,11 +3950,11 @@
         "topScores": [
           {
             "score": "4-0",
-            "probability": 11.1
+            "probability": 11.2
           },
           {
             "score": "5-0",
-            "probability": 10
+            "probability": 10.1
           },
           {
             "score": "3-0",
@@ -4891,10 +3980,10 @@
           "H2H: h2h balanced (home 2W/1D/2L, away 2W/1D/2L from 5)"
         ],
         "model": {
-          "homeAttackStr": 1.511,
-          "homeDefenceStr": 0.333,
-          "awayAttackStr": 1.397,
-          "awayDefenceStr": 1.438
+          "homeAttackStr": 1.52,
+          "homeDefenceStr": 0.328,
+          "awayAttackStr": 1.368,
+          "awayDefenceStr": 1.446
         }
       },
       "likelyScorers": {
@@ -4906,19 +3995,19 @@
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 0.7,
-          "gamesSampled": 3
+          "avgCardsPerGame": 0.5,
+          "gamesSampled": 2
         },
         "away": {
-          "avgCardsPerGame": 3.3,
-          "gamesSampled": 3
+          "avgCardsPerGame": 3,
+          "gamesSampled": 2
         }
       },
       "weather": {
         "temp": 11,
-        "feelsLike": 10,
+        "feelsLike": 9,
         "wind": 14,
-        "windGust": 33,
+        "windGust": 32,
         "rain": 0,
         "humidity": 88,
         "description": "Clear"
@@ -4950,65 +4039,69 @@
         "name": "Bolton",
         "fullName": "Bolton Wanderers FC",
         "crest": "https://crests.football-data.org/60.png",
-        "form": "WWLDLW",
-        "rank": 15,
-        "points": 24
+        "form": "WWWLDL",
+        "rank": 14,
+        "points": 27
       },
       "awayTeam": {
         "id": 404,
         "name": "Wrexham",
         "fullName": "Wrexham AFC",
         "crest": "https://crests.football-data.org/404.png",
-        "form": "DWDWDW",
-        "rank": 13,
-        "points": 26
+        "form": "WDWDWD",
+        "rank": 10,
+        "points": 29
       },
       "prediction": {
-        "homeXG": 1.25,
+        "homeXG": 1.2,
         "awayXG": 1.29,
         "predictedScore": "1-1",
-        "predictedScoreProb": 12.7,
+        "predictedScoreProb": 12.9,
         "outcomes": {
-          "homeWin": 35.6,
-          "draw": 26.7,
-          "awayWin": 37.6
+          "homeWin": 34.2,
+          "draw": 27.1,
+          "awayWin": 38.6
         },
         "topScores": [
           {
             "score": "1-1",
-            "probability": 12.7
+            "probability": 12.9
           },
           {
             "score": "0-1",
-            "probability": 10.2
+            "probability": 10.8
           },
           {
             "score": "1-0",
-            "probability": 9.8
+            "probability": 10
+          },
+          {
+            "score": "0-0",
+            "probability": 8.4
           },
           {
             "score": "1-2",
-            "probability": 8.2
-          },
-          {
-            "score": "2-1",
-            "probability": 7.9
+            "probability": 8.3
           }
         ],
         "factors": [
           "Venue: weak home record (20% win rate at home)",
+          "Fatigue: home team only 3 days rest",
+          "Fatigue: away team only 3 days rest",
           "Home injuries: no injuries reported",
           "Away injuries: no injuries reported",
-          "Weather: no weather data",
-          "Home motivation: mid-table (15th)",
-          "Away motivation: mid-table (13th)",
+          "Weather: good conditions (3°C, wind 4km/h)",
+          "Home motivation: mid-table (14th)",
+          "Home motivation: strong recent form (WWWLDL)",
+          "Away motivation: mid-table (10th)",
+          "Away motivation: strong recent form (WDWDWD)",
           "H2H: no h2h data"
         ],
         "model": {
-          "homeAttackStr": 1.18,
-          "homeDefenceStr": 1.87,
-          "awayAttackStr": 0.589,
-          "awayDefenceStr": 0.588
+          "homeAttackStr": 1.189,
+          "homeDefenceStr": 1.81,
+          "awayAttackStr": 0.603,
+          "awayDefenceStr": 0.577
         }
       },
       "likelyScorers": {
@@ -5023,22 +4116,30 @@
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 1.5,
-          "gamesSampled": 2
+          "avgCardsPerGame": 1.7,
+          "gamesSampled": 3
         },
         "away": {
-          "avgCardsPerGame": 1.5,
-          "gamesSampled": 2
+          "avgCardsPerGame": 1,
+          "gamesSampled": 3
         }
       },
-      "weather": null,
+      "weather": {
+        "temp": 3,
+        "feelsLike": 2,
+        "wind": 4,
+        "windGust": 8,
+        "rain": 0,
+        "humidity": 76,
+        "description": "Clear"
+      },
       "injuries": {
         "home": [],
         "away": []
       },
       "daysRest": {
-        "home": 6,
-        "away": 6
+        "home": 3,
+        "away": 3
       }
     },
     {
@@ -5068,74 +4169,73 @@
         "name": "Middlesbrough",
         "fullName": "Middlesbrough FC",
         "crest": "https://crests.football-data.org/343.png",
-        "form": "DLWWDL",
-        "rank": 4,
-        "points": 36
+        "form": "WDLWWD",
+        "rank": 2,
+        "points": 39
       },
       "prediction": {
-        "homeXG": 1.3,
-        "awayXG": 0.89,
-        "predictedScore": "1-0",
-        "predictedScoreProb": 14.5,
+        "homeXG": 0.93,
+        "awayXG": 1.17,
+        "predictedScore": "0-1",
+        "predictedScoreProb": 14.3,
         "outcomes": {
-          "homeWin": 46,
-          "draw": 28.4,
-          "awayWin": 25.6
+          "homeWin": 29.1,
+          "draw": 29.7,
+          "awayWin": 41.2
         },
         "topScores": [
           {
-            "score": "1-0",
-            "probability": 14.5
+            "score": "0-1",
+            "probability": 14.3
           },
           {
             "score": "1-1",
-            "probability": 12.9
+            "probability": 13.3
           },
           {
             "score": "0-0",
-            "probability": 11.2
+            "probability": 12.2
           },
           {
-            "score": "0-1",
-            "probability": 10
+            "score": "1-0",
+            "probability": 11.4
           },
           {
-            "score": "2-0",
-            "probability": 9.4
+            "score": "0-2",
+            "probability": 8.4
           }
         ],
         "factors": [
           "Venue: weak home record (25% win rate at home)",
-          "Rest: away team well rested (7 days)",
           "Home injuries: no injuries reported",
           "Away injuries: no injuries reported",
           "Weather: no weather data",
           "Home motivation: relegation battle (23th of 24)",
-          "Away motivation: playoff/European contention (4th)",
+          "Away motivation: title/promotion contender (2nd)",
           "H2H: h2h balanced (home 5W/2D/3L, away 3W/2D/5L from 10)"
         ],
         "model": {
-          "homeAttackStr": 0.845,
-          "homeDefenceStr": 0.925,
-          "awayAttackStr": 0.789,
-          "awayDefenceStr": 0.813
+          "homeAttackStr": 0.849,
+          "homeDefenceStr": 0.905,
+          "awayAttackStr": 1.034,
+          "awayDefenceStr": 0.586
         }
       },
       "likelyScorers": {
         "home": null,
         "away": {
           "name": "William Lankshear",
-          "goals": 15
+          "goals": 16
         }
       },
       "discipline": {
         "home": {
           "avgCardsPerGame": 3,
-          "gamesSampled": 3
+          "gamesSampled": 2
         },
         "away": {
-          "avgCardsPerGame": 1.5,
-          "gamesSampled": 2
+          "avgCardsPerGame": 1.7,
+          "gamesSampled": 3
         }
       },
       "weather": null,
@@ -5145,7 +4245,7 @@
       },
       "daysRest": {
         "home": 6,
-        "away": 7
+        "away": 4
       }
     },
     {
@@ -5166,8 +4266,8 @@
         "name": "QPR",
         "fullName": "Queens Park Rangers FC",
         "crest": "https://crests.football-data.org/69.png",
-        "form": "LDDWWD",
-        "rank": 8,
+        "form": "LLDDWW",
+        "rank": 9,
         "points": 29
       },
       "awayTeam": {
@@ -5175,59 +4275,58 @@
         "name": "Watford",
         "fullName": "Watford FC",
         "crest": "https://crests.football-data.org/346.png",
-        "form": "LDLLDW",
+        "form": "DLDLLD",
         "rank": 20,
-        "points": 16
+        "points": 17
       },
       "prediction": {
-        "homeXG": 2.84,
-        "awayXG": 0.24,
+        "homeXG": 2.36,
+        "awayXG": 0.7,
         "predictedScore": "2-0",
-        "predictedScoreProb": 18.5,
+        "predictedScoreProb": 13.1,
         "outcomes": {
-          "homeWin": 87.4,
-          "draw": 8.3,
-          "awayWin": 1.7
+          "homeWin": 73.5,
+          "draw": 16.3,
+          "awayWin": 9.2
         },
         "topScores": [
           {
             "score": "2-0",
-            "probability": 18.5
-          },
-          {
-            "score": "3-0",
-            "probability": 17.6
+            "probability": 13.1
           },
           {
             "score": "1-0",
-            "probability": 13
+            "probability": 11.1
           },
           {
-            "score": "4-0",
-            "probability": 12.5
+            "score": "3-0",
+            "probability": 10.3
           },
           {
-            "score": "5-0",
-            "probability": 7.1
+            "score": "2-1",
+            "probability": 9.1
+          },
+          {
+            "score": "1-1",
+            "probability": 7.7
           }
         ],
         "factors": [
-          "Venue: 50% home win rate",
-          "Rest: home team well rested (7 days)",
-          "Rest: away team well rested (7 days)",
+          "Venue: 40% home win rate",
           "Home injuries: no injuries reported",
           "Away injuries: no injuries reported",
           "Weather: no weather data",
-          "Home motivation: mid-table (8th)",
+          "Home motivation: mid-table (9th)",
+          "Home motivation: poor recent form (LLDDWW)",
           "Away motivation: close to relegation zone (20th)",
-          "Away motivation: poor recent form (LDLLDW)",
+          "Away motivation: poor recent form (DLDLLD)",
           "H2H: h2h balanced (home 5W/2D/3L, away 3W/2D/5L from 10)"
         ],
         "model": {
-          "homeAttackStr": 1.194,
-          "homeDefenceStr": 0.653,
-          "awayAttackStr": 0.311,
-          "awayDefenceStr": 1.145
+          "homeAttackStr": 0.889,
+          "homeDefenceStr": 0.672,
+          "awayAttackStr": 0.874,
+          "awayDefenceStr": 1.411
         }
       },
       "likelyScorers": {
@@ -5236,12 +4335,12 @@
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 1.5,
-          "gamesSampled": 2
+          "avgCardsPerGame": 1.3,
+          "gamesSampled": 3
         },
         "away": {
-          "avgCardsPerGame": 3,
-          "gamesSampled": 2
+          "avgCardsPerGame": 4.3,
+          "gamesSampled": 3
         }
       },
       "weather": null,
@@ -5250,8 +4349,8 @@
         "away": []
       },
       "daysRest": {
-        "home": 7,
-        "away": 7
+        "home": 4,
+        "away": 4
       }
     },
     {
@@ -5273,7 +4372,7 @@
         "fullName": "Stoke City FC",
         "crest": "https://crests.football-data.org/70.png",
         "form": "WLWWWW",
-        "rank": 3,
+        "rank": 4,
         "points": 38
       },
       "awayTeam": {
@@ -5281,60 +4380,59 @@
         "name": "West Brom",
         "fullName": "West Bromwich Albion FC",
         "crest": "https://crests.football-data.org/74.png",
-        "form": "WWWDWD",
-        "rank": 2,
-        "points": 38
+        "form": "DWWWDW",
+        "rank": 3,
+        "points": 39
       },
       "prediction": {
-        "homeXG": 1.03,
-        "awayXG": 0.49,
+        "homeXG": 1.05,
+        "awayXG": 0.46,
         "predictedScore": "1-0",
-        "predictedScoreProb": 22.6,
+        "predictedScoreProb": 23.2,
         "outcomes": {
-          "homeWin": 48.5,
-          "draw": 34.3,
-          "awayWin": 17.2
+          "homeWin": 49.9,
+          "draw": 34.1,
+          "awayWin": 16
         },
         "topScores": [
           {
             "score": "1-0",
-            "probability": 22.6
+            "probability": 23.2
           },
           {
             "score": "0-0",
-            "probability": 21.8
+            "probability": 22
           },
           {
             "score": "2-0",
-            "probability": 11.7
+            "probability": 12.2
           },
           {
             "score": "1-1",
-            "probability": 11
+            "probability": 10.7
           },
           {
             "score": "0-1",
-            "probability": 10.6
+            "probability": 10.1
           }
         ],
         "factors": [
           "Venue: strong home fortress (80% win rate, 1.2 GPG at home)",
           "Rest: home team well rested (7 days)",
-          "Rest: away team well rested (7 days)",
           "Home injuries: no injuries reported",
           "Away injuries: no injuries reported",
           "Weather: no weather data",
-          "Home motivation: playoff/European contention (3th)",
+          "Home motivation: playoff/European contention (4th)",
           "Home motivation: strong recent form (WLWWWW)",
-          "Away motivation: title/promotion contender (2nd)",
-          "Away motivation: strong recent form (WWWDWD)",
+          "Away motivation: playoff/European contention (3th)",
+          "Away motivation: strong recent form (DWWWDW)",
           "H2H: h2h balanced (home 1W/4D/4L, away 4W/4D/1L from 9)"
         ],
         "model": {
-          "homeAttackStr": 0.798,
-          "homeDefenceStr": 0.219,
-          "awayAttackStr": 1.755,
-          "awayDefenceStr": 0.558
+          "homeAttackStr": 0.801,
+          "homeDefenceStr": 0.215,
+          "awayAttackStr": 1.691,
+          "awayDefenceStr": 0.571
         }
       },
       "likelyScorers": {
@@ -5346,12 +4444,12 @@
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 3,
-          "gamesSampled": 3
+          "avgCardsPerGame": 3.5,
+          "gamesSampled": 2
         },
         "away": {
-          "avgCardsPerGame": 1.5,
-          "gamesSampled": 2
+          "avgCardsPerGame": 2,
+          "gamesSampled": 3
         }
       },
       "weather": null,
@@ -5361,7 +4459,7 @@
       },
       "daysRest": {
         "home": 7,
-        "away": 7
+        "away": 4
       }
     },
     {
@@ -5382,7 +4480,7 @@
         "name": "Charlton",
         "fullName": "Charlton Athletic FC",
         "crest": "https://crests.football-data.org/348.png",
-        "form": "WLWLWL",
+        "form": "LWLWLW",
         "rank": 16,
         "points": 23
       },
@@ -5391,58 +4489,56 @@
         "name": "Swansea",
         "fullName": "Swansea City AFC",
         "crest": "https://crests.football-data.org/72.png",
-        "form": "WWLDLL",
-        "rank": 5,
+        "form": "LWWLDL",
+        "rank": 6,
         "points": 33
       },
       "prediction": {
-        "homeXG": 4,
-        "awayXG": 1.42,
+        "homeXG": 3.88,
+        "awayXG": 1.44,
         "predictedScore": "3-1",
-        "predictedScoreProb": 6.7,
+        "predictedScoreProb": 6.9,
         "outcomes": {
-          "homeWin": 70.7,
-          "draw": 9.8,
-          "awayWin": 8.4
+          "homeWin": 70.5,
+          "draw": 10.5,
+          "awayWin": 9.2
         },
         "topScores": [
           {
             "score": "3-1",
-            "probability": 6.7
+            "probability": 6.9
           },
           {
             "score": "4-1",
             "probability": 6.7
           },
           {
-            "score": "5-1",
-            "probability": 5.4
+            "score": "2-1",
+            "probability": 5.3
           },
           {
-            "score": "2-1",
-            "probability": 5
+            "score": "5-1",
+            "probability": 5.2
           },
           {
             "score": "3-2",
-            "probability": 4.8
+            "probability": 4.9
           }
         ],
         "factors": [
           "Venue: strong home fortress (67% win rate, 1.8 GPG at home)",
-          "Rest: home team well rested (7 days)",
-          "Rest: away team well rested (7 days)",
           "Home injuries: no injuries reported",
           "Away injuries: no injuries reported",
           "Weather: no weather data",
           "Home motivation: mid-table (16th)",
-          "Away motivation: playoff/European contention (5th)",
+          "Away motivation: playoff/European contention (6th)",
           "H2H: h2h favours away team (away 2W/1D/0L from 3)"
         ],
         "model": {
-          "homeAttackStr": 1.273,
-          "homeDefenceStr": 0.848,
-          "awayAttackStr": 1.321,
-          "awayDefenceStr": 1.42
+          "homeAttackStr": 1.275,
+          "homeDefenceStr": 0.853,
+          "awayAttackStr": 1.314,
+          "awayDefenceStr": 1.417
         }
       },
       "likelyScorers": {
@@ -5457,12 +4553,12 @@
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 2.5,
-          "gamesSampled": 2
+          "avgCardsPerGame": 2.3,
+          "gamesSampled": 3
         },
         "away": {
-          "avgCardsPerGame": 2,
-          "gamesSampled": 2
+          "avgCardsPerGame": 3,
+          "gamesSampled": 3
         }
       },
       "weather": null,
@@ -5471,8 +4567,8 @@
         "away": []
       },
       "daysRest": {
-        "home": 7,
-        "away": 7
+        "home": 4,
+        "away": 4
       }
     },
     {
@@ -5493,8 +4589,8 @@
         "name": "West Ham",
         "fullName": "West Ham United FC",
         "crest": "https://crests.football-data.org/563.png",
-        "form": "DWLDLD",
-        "rank": 9,
+        "form": "LDWLDL",
+        "rank": 12,
         "points": 28
       },
       "awayTeam": {
@@ -5507,54 +4603,53 @@
         "points": 19
       },
       "prediction": {
-        "homeXG": 1.34,
-        "awayXG": 0.65,
-        "predictedScore": "1-0",
-        "predictedScoreProb": 18.3,
+        "homeXG": 0.92,
+        "awayXG": 0.74,
+        "predictedScore": "0-0",
+        "predictedScoreProb": 19,
         "outcomes": {
-          "homeWin": 53.3,
-          "draw": 28.5,
-          "awayWin": 18.2
+          "homeWin": 37.9,
+          "draw": 34.3,
+          "awayWin": 27.7
         },
         "topScores": [
           {
-            "score": "1-0",
-            "probability": 18.3
-          },
-          {
             "score": "0-0",
-            "probability": 13.7
+            "probability": 19
           },
           {
-            "score": "2-0",
-            "probability": 12.2
-          },
-          {
-            "score": "1-1",
-            "probability": 11.9
+            "score": "1-0",
+            "probability": 17.5
           },
           {
             "score": "0-1",
-            "probability": 8.9
+            "probability": 14.1
+          },
+          {
+            "score": "1-1",
+            "probability": 12.9
+          },
+          {
+            "score": "2-0",
+            "probability": 8.1
           }
         ],
         "factors": [
-          "Venue: weak home record (25% win rate at home)",
-          "Rest: home team well rested (8 days)",
+          "Venue: weak home record (20% win rate at home)",
           "Rest: away team well rested (7 days)",
           "Home injuries: no injuries reported",
           "Away injuries: no injuries reported",
           "Weather: no weather data",
-          "Home motivation: mid-table (9th)",
+          "Home motivation: mid-table (12th)",
           "Away motivation: close to relegation zone (19th)",
           "Away motivation: poor recent form (LLDLLL)",
           "H2H: no h2h data"
         ],
         "model": {
-          "homeAttackStr": 0.748,
-          "homeDefenceStr": 1.116,
-          "awayAttackStr": 0.497,
-          "awayDefenceStr": 0.952
+          "homeAttackStr": 0.541,
+          "homeDefenceStr": 1.261,
+          "awayAttackStr": 0.486,
+          "awayDefenceStr": 0.955
         }
       },
       "likelyScorers": {
@@ -5566,12 +4661,12 @@
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 2.5,
-          "gamesSampled": 2
+          "avgCardsPerGame": 2.3,
+          "gamesSampled": 3
         },
         "away": {
-          "avgCardsPerGame": 1,
-          "gamesSampled": 2
+          "avgCardsPerGame": 2,
+          "gamesSampled": 1
         }
       },
       "weather": null,
@@ -5580,7 +4675,7 @@
         "away": []
       },
       "daysRest": {
-        "home": 8,
+        "home": 4,
         "away": 7
       }
     },
@@ -5602,9 +4697,9 @@
         "name": "Blackburn",
         "fullName": "Blackburn Rovers FC",
         "crest": "https://crests.football-data.org/59.png",
-        "form": "LWWDWL",
+        "form": "DLWWDW",
         "rank": 11,
-        "points": 28
+        "points": 29
       },
       "awayTeam": {
         "id": 342,
@@ -5616,40 +4711,39 @@
         "points": 12
       },
       "prediction": {
-        "homeXG": 2.54,
-        "awayXG": 0.41,
+        "homeXG": 2.72,
+        "awayXG": 0.55,
         "predictedScore": "2-0",
-        "predictedScoreProb": 16.9,
+        "predictedScoreProb": 14,
         "outcomes": {
-          "homeWin": 82,
-          "draw": 12.3,
-          "awayWin": 4.2
+          "homeWin": 80.6,
+          "draw": 12,
+          "awayWin": 5.2
         },
         "topScores": [
           {
             "score": "2-0",
-            "probability": 16.9
+            "probability": 14
           },
           {
             "score": "3-0",
-            "probability": 14.3
+            "probability": 12.7
           },
           {
             "score": "1-0",
-            "probability": 13.3
+            "probability": 10.3
           },
           {
             "score": "4-0",
-            "probability": 9.1
+            "probability": 8.6
           },
           {
             "score": "2-1",
-            "probability": 6.9
+            "probability": 7.7
           }
         ],
         "factors": [
-          "Venue: strong home fortress (75% win rate, 1.5 GPG at home)",
-          "Rest: home team well rested (7 days)",
+          "Venue: 60% home win rate",
           "Rest: away team well rested (7 days)",
           "Home injuries: no injuries reported",
           "Away injuries: no injuries reported",
@@ -5660,10 +4754,10 @@
           "H2H: h2h balanced (home 5W/0D/4L, away 4W/0D/5L from 9)"
         ],
         "model": {
-          "homeAttackStr": 0.933,
-          "homeDefenceStr": 0.651,
-          "awayAttackStr": 0.529,
-          "awayDefenceStr": 1.231
+          "homeAttackStr": 1.048,
+          "homeDefenceStr": 0.867,
+          "awayAttackStr": 0.518,
+          "awayDefenceStr": 1.237
         }
       },
       "likelyScorers": {
@@ -5676,11 +4770,11 @@
       "discipline": {
         "home": {
           "avgCardsPerGame": 3,
-          "gamesSampled": 2
+          "gamesSampled": 3
         },
         "away": {
           "avgCardsPerGame": 1,
-          "gamesSampled": 3
+          "gamesSampled": 2
         }
       },
       "weather": null,
@@ -5689,7 +4783,7 @@
         "away": []
       },
       "daysRest": {
-        "home": 7,
+        "home": 4,
         "away": 7
       }
     },
@@ -5712,7 +4806,7 @@
         "fullName": "Portsmouth FC",
         "crest": "https://crests.football-data.org/325.png",
         "form": "LLWDLW",
-        "rank": 14,
+        "rank": 15,
         "points": 26
       },
       "awayTeam": {
@@ -5720,76 +4814,76 @@
         "name": "Birmingham",
         "fullName": "Birmingham City FC",
         "crest": "https://crests.football-data.org/332.png",
-        "form": "LLWLWW",
-        "rank": 6,
-        "points": 32
+        "form": "DLLWLW",
+        "rank": 5,
+        "points": 33
       },
       "prediction": {
-        "homeXG": 1.19,
-        "awayXG": 1.19,
+        "homeXG": 1.26,
+        "awayXG": 1.16,
         "predictedScore": "1-1",
-        "predictedScoreProb": 13.1,
+        "predictedScoreProb": 13,
         "outcomes": {
-          "homeWin": 36,
-          "draw": 27.9,
-          "awayWin": 36.1
+          "homeWin": 38.6,
+          "draw": 27.5,
+          "awayWin": 33.8
         },
         "topScores": [
           {
             "score": "1-1",
-            "probability": 13.1
-          },
-          {
-            "score": "0-1",
-            "probability": 11.1
+            "probability": 13
           },
           {
             "score": "1-0",
-            "probability": 11.1
+            "probability": 11.2
+          },
+          {
+            "score": "0-1",
+            "probability": 10.3
           },
           {
             "score": "0-0",
-            "probability": 9.3
+            "probability": 8.9
           },
           {
-            "score": "1-2",
-            "probability": 7.8
+            "score": "2-1",
+            "probability": 8.2
           }
         ],
         "factors": [
           "Venue: 60% home win rate",
           "Rest: home team well rested (7 days)",
-          "Rest: away team well rested (7 days)",
           "Home injuries: no injuries reported",
           "Away injuries: no injuries reported",
           "Weather: no weather data",
-          "Home motivation: mid-table (14th)",
+          "Home motivation: mid-table (15th)",
           "Home motivation: poor recent form (LLWDLW)",
-          "Away motivation: playoff/European contention (6th)",
+          "Away motivation: playoff/European contention (5th)",
+          "Away motivation: poor recent form (DLLWLW)",
           "H2H: h2h balanced (home 0W/1D/1L, away 1W/1D/0L from 2)"
         ],
         "model": {
-          "homeAttackStr": 0.745,
-          "homeDefenceStr": 0.981,
-          "awayAttackStr": 0.99,
-          "awayDefenceStr": 0.759
+          "homeAttackStr": 0.75,
+          "homeDefenceStr": 0.962,
+          "awayAttackStr": 1.009,
+          "awayDefenceStr": 0.809
         }
       },
       "likelyScorers": {
         "home": null,
         "away": {
           "name": "August Priske",
-          "goals": 8
+          "goals": 9
         }
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 2.3,
-          "gamesSampled": 3
+          "avgCardsPerGame": 2.5,
+          "gamesSampled": 2
         },
         "away": {
-          "avgCardsPerGame": 1.5,
-          "gamesSampled": 2
+          "avgCardsPerGame": 1.7,
+          "gamesSampled": 3
         }
       },
       "weather": null,
@@ -5799,7 +4893,7 @@
       },
       "daysRest": {
         "home": 7,
-        "away": 7
+        "away": 4
       }
     },
     {
@@ -5820,9 +4914,9 @@
         "name": "Sheffield Utd",
         "fullName": "Sheffield United FC",
         "crest": "https://crests.football-data.org/356.png",
-        "form": "DDDWLW",
-        "rank": 10,
-        "points": 28
+        "form": "DDDDWL",
+        "rank": 8,
+        "points": 29
       },
       "awayTeam": {
         "id": 328,
@@ -5834,26 +4928,22 @@
         "points": 15
       },
       "prediction": {
-        "homeXG": 2.95,
-        "awayXG": 0.98,
-        "predictedScore": "2-0",
+        "homeXG": 2.91,
+        "awayXG": 1.01,
+        "predictedScore": "2-1",
         "predictedScoreProb": 8.5,
         "outcomes": {
-          "homeWin": 74.1,
-          "draw": 13.3,
-          "awayWin": 9.4
+          "homeWin": 73.1,
+          "draw": 13.8,
+          "awayWin": 10.2
         },
         "topScores": [
           {
-            "score": "2-0",
+            "score": "2-1",
             "probability": 8.5
           },
           {
-            "score": "3-0",
-            "probability": 8.4
-          },
-          {
-            "score": "2-1",
+            "score": "2-0",
             "probability": 8.4
           },
           {
@@ -5861,25 +4951,28 @@
             "probability": 8.2
           },
           {
-            "score": "4-0",
-            "probability": 6.2
+            "score": "3-0",
+            "probability": 8.1
+          },
+          {
+            "score": "4-1",
+            "probability": 6
           }
         ],
         "factors": [
           "Venue: 40% home win rate",
-          "Rest: home team well rested (8 days)",
           "Home injuries: no injuries reported",
           "Away injuries: no injuries reported",
           "Weather: no weather data",
-          "Home motivation: mid-table (10th)",
+          "Home motivation: mid-table (8th)",
           "Away motivation: relegation battle (22th of 24)",
           "H2H: h2h favours away team (away 6W/1D/2L from 9)"
         ],
         "model": {
-          "homeAttackStr": 1.028,
-          "homeDefenceStr": 0.559,
-          "awayAttackStr": 1.397,
-          "awayDefenceStr": 1.438
+          "homeAttackStr": 1.037,
+          "homeDefenceStr": 0.573,
+          "awayAttackStr": 1.368,
+          "awayDefenceStr": 1.446
         }
       },
       "likelyScorers": {
@@ -5891,12 +4984,12 @@
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 1,
-          "gamesSampled": 2
+          "avgCardsPerGame": 2.7,
+          "gamesSampled": 3
         },
         "away": {
-          "avgCardsPerGame": 3.3,
-          "gamesSampled": 3
+          "avgCardsPerGame": 3,
+          "gamesSampled": 2
         }
       },
       "weather": null,
@@ -5905,7 +4998,7 @@
         "away": []
       },
       "daysRest": {
-        "home": 8,
+        "home": 4,
         "away": 6
       }
     },
@@ -5927,69 +5020,66 @@
         "name": "Wolverhampton",
         "fullName": "Wolverhampton Wanderers FC",
         "crest": "https://crests.football-data.org/76.png",
-        "form": "WDWWDW",
+        "form": "WWDWWD",
         "rank": 1,
-        "points": 38
+        "points": 41
       },
       "awayTeam": {
         "id": 384,
         "name": "Millwall",
         "fullName": "Millwall FC",
         "crest": "https://crests.football-data.org/384.png",
-        "form": "WLLLLL",
+        "form": "DWLLLL",
         "rank": 17,
-        "points": 21
+        "points": 22
       },
       "prediction": {
         "homeXG": 4.5,
-        "awayXG": 0.44,
+        "awayXG": 0.47,
         "predictedScore": "4-0",
-        "predictedScoreProb": 12.2,
+        "predictedScoreProb": 11.8,
         "outcomes": {
-          "homeWin": 79.2,
-          "draw": 3,
-          "awayWin": 0.9
+          "homeWin": 78.9,
+          "draw": 3.2,
+          "awayWin": 1
         },
         "topScores": [
           {
             "score": "4-0",
-            "probability": 12.2
+            "probability": 11.8
           },
           {
             "score": "5-0",
-            "probability": 11
+            "probability": 10.6
           },
           {
             "score": "3-0",
-            "probability": 10.9
+            "probability": 10.5
           },
           {
             "score": "6-0",
-            "probability": 8.2
+            "probability": 8
           },
           {
             "score": "2-0",
-            "probability": 7.2
+            "probability": 7
           }
         ],
         "factors": [
           "Venue: strong home fortress (71% win rate, 2.3 GPG at home)",
-          "Rest: home team well rested (7 days)",
-          "Rest: away team well rested (7 days)",
           "Home injuries: no injuries reported",
           "Away injuries: no injuries reported",
           "Weather: no weather data",
           "Home motivation: title/promotion contender (1st)",
-          "Home motivation: strong recent form (WDWWDW)",
+          "Home motivation: strong recent form (WWDWWD)",
           "Away motivation: mid-table (17th)",
-          "Away motivation: poor recent form (WLLLLL)",
           "H2H: no h2h data"
         ],
         "model": {
-          "homeAttackStr": 1.65,
-          "homeDefenceStr": 0.554,
-          "awayAttackStr": 0.686,
-          "awayDefenceStr": 1.326
+          "homeAttackStr": 1.627,
+          "homeDefenceStr": 0.524,
+          "awayAttackStr": 0.751,
+          "awayDefenceStr": 1.303
         }
       },
       "likelyScorers": {
@@ -6001,11 +5091,11 @@
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 1.5,
-          "gamesSampled": 2
+          "avgCardsPerGame": 1.7,
+          "gamesSampled": 3
         },
         "away": {
-          "avgCardsPerGame": 1.5,
+          "avgCardsPerGame": 2.5,
           "gamesSampled": 2
         }
       },
@@ -6015,8 +5105,8 @@
         "away": []
       },
       "daysRest": {
-        "home": 7,
-        "away": 7
+        "home": 4,
+        "away": 4
       }
     },
     {
@@ -6037,9 +5127,9 @@
         "name": "Cardiff",
         "fullName": "Cardiff City FC",
         "crest": "https://crests.football-data.org/715.png",
-        "form": "WLLLWD",
+        "form": "DWLLLW",
         "rank": 18,
-        "points": 21
+        "points": 22
       },
       "awayTeam": {
         "id": 340,
@@ -6051,19 +5141,19 @@
         "points": 31
       },
       "prediction": {
-        "homeXG": 3.78,
-        "awayXG": 2.36,
+        "homeXG": 3.57,
+        "awayXG": 2.25,
         "predictedScore": "3-2",
-        "predictedScoreProb": 5.4,
+        "predictedScoreProb": 5.7,
         "outcomes": {
-          "homeWin": 55.5,
-          "draw": 14.1,
-          "awayWin": 20.5
+          "homeWin": 56.1,
+          "draw": 14.7,
+          "awayWin": 21.4
         },
         "topScores": [
           {
             "score": "3-2",
-            "probability": 5.4
+            "probability": 5.7
           },
           {
             "score": "4-2",
@@ -6071,20 +5161,19 @@
           },
           {
             "score": "3-1",
-            "probability": 4.6
-          },
-          {
-            "score": "4-1",
-            "probability": 4.3
+            "probability": 5.1
           },
           {
             "score": "2-2",
-            "probability": 4.3
+            "probability": 4.8
+          },
+          {
+            "score": "4-1",
+            "probability": 4.5
           }
         ],
         "factors": [
           "Venue: 60% home win rate",
-          "Rest: home team well rested (7 days)",
           "Rest: away team well rested (7 days)",
           "Home injuries: no injuries reported",
           "Away injuries: no injuries reported",
@@ -6094,16 +5183,16 @@
           "H2H: h2h balanced (home 1W/0D/1L, away 1W/0D/1L from 2)"
         ],
         "model": {
-          "homeAttackStr": 1.512,
-          "homeDefenceStr": 2.197,
-          "awayAttackStr": 0.897,
-          "awayDefenceStr": 1.156
+          "homeAttackStr": 1.466,
+          "homeDefenceStr": 2.082,
+          "awayAttackStr": 0.878,
+          "awayDefenceStr": 1.16
         }
       },
       "likelyScorers": {
         "home": {
           "name": "Jack Moylan",
-          "goals": 12
+          "goals": 13
         },
         "away": {
           "name": "Cyle Larin",
@@ -6112,12 +5201,12 @@
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 2,
-          "gamesSampled": 2
+          "avgCardsPerGame": 1.7,
+          "gamesSampled": 3
         },
         "away": {
-          "avgCardsPerGame": 0.7,
-          "gamesSampled": 3
+          "avgCardsPerGame": 0.5,
+          "gamesSampled": 2
         }
       },
       "weather": null,
@@ -6126,7 +5215,7 @@
         "away": []
       },
       "daysRest": {
-        "home": 7,
+        "home": 4,
         "away": 7
       }
     },
@@ -6157,59 +5246,58 @@
         "name": "Norwich",
         "fullName": "Norwich City FC",
         "crest": "https://crests.football-data.org/68.png",
-        "form": "DDDWWW",
-        "rank": 12,
-        "points": 27
+        "form": "DDDDWW",
+        "rank": 13,
+        "points": 28
       },
       "prediction": {
-        "homeXG": 0.51,
-        "awayXG": 2.43,
+        "homeXG": 0.77,
+        "awayXG": 2.14,
         "predictedScore": "0-2",
-        "predictedScoreProb": 15.6,
+        "predictedScoreProb": 12.4,
         "outcomes": {
-          "homeWin": 6,
-          "draw": 14.2,
-          "awayWin": 78.5
+          "homeWin": 12.2,
+          "draw": 18.9,
+          "awayWin": 68.2
         },
         "topScores": [
           {
             "score": "0-2",
-            "probability": 15.6
+            "probability": 12.4
           },
           {
             "score": "0-1",
-            "probability": 12.8
-          },
-          {
-            "score": "0-3",
-            "probability": 12.6
+            "probability": 11.6
           },
           {
             "score": "1-2",
-            "probability": 8
+            "probability": 9.6
           },
           {
-            "score": "0-4",
-            "probability": 7.6
+            "score": "1-1",
+            "probability": 9
+          },
+          {
+            "score": "0-3",
+            "probability": 8.9
           }
         ],
         "factors": [
           "Venue: weak home record (25% win rate at home)",
           "Rest: home team well rested (8 days)",
-          "Rest: away team well rested (8 days)",
           "Home injuries: no injuries reported",
           "Away injuries: no injuries reported",
           "Weather: no weather data",
           "Home motivation: close to relegation zone (21th)",
           "Home motivation: poor recent form (LDLLLL)",
-          "Away motivation: mid-table (12th)",
+          "Away motivation: mid-table (13th)",
           "H2H: no h2h data"
         ],
         "model": {
-          "homeAttackStr": 0.573,
-          "homeDefenceStr": 0.945,
-          "awayAttackStr": 2.148,
-          "awayDefenceStr": 0.486
+          "homeAttackStr": 0.578,
+          "homeDefenceStr": 0.925,
+          "awayAttackStr": 1.921,
+          "awayDefenceStr": 0.733
         }
       },
       "likelyScorers": {
@@ -6221,12 +5309,12 @@
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 1.7,
-          "gamesSampled": 3
+          "avgCardsPerGame": 2,
+          "gamesSampled": 2
         },
         "away": {
-          "avgCardsPerGame": 0,
-          "gamesSampled": 1
+          "avgCardsPerGame": 0.5,
+          "gamesSampled": 2
         }
       },
       "weather": null,
@@ -6236,7 +5324,7 @@
       },
       "daysRest": {
         "home": 8,
-        "away": 8
+        "away": 5
       }
     },
     {
@@ -6257,68 +5345,68 @@
         "name": "West Brom",
         "fullName": "West Bromwich Albion FC",
         "crest": "https://crests.football-data.org/74.png",
-        "form": "WWWDWD",
-        "rank": 2,
-        "points": 38
+        "form": "DWWWDW",
+        "rank": 3,
+        "points": 39
       },
       "awayTeam": {
         "id": 356,
         "name": "Sheffield Utd",
         "fullName": "Sheffield United FC",
         "crest": "https://crests.football-data.org/356.png",
-        "form": "DDDWLW",
-        "rank": 10,
-        "points": 28
+        "form": "DDDDWL",
+        "rank": 8,
+        "points": 29
       },
       "prediction": {
-        "homeXG": 2.66,
-        "awayXG": 0.4,
+        "homeXG": 2.33,
+        "awayXG": 0.66,
         "predictedScore": "2-0",
-        "predictedScoreProb": 16.6,
+        "predictedScoreProb": 13.6,
         "outcomes": {
-          "homeWin": 83.2,
-          "draw": 11.2,
-          "awayWin": 3.7
+          "homeWin": 73.8,
+          "draw": 16.4,
+          "awayWin": 8.9
         },
         "topScores": [
           {
             "score": "2-0",
-            "probability": 16.6
-          },
-          {
-            "score": "3-0",
-            "probability": 14.7
+            "probability": 13.6
           },
           {
             "score": "1-0",
-            "probability": 12.5
+            "probability": 11.7
           },
           {
-            "score": "4-0",
-            "probability": 9.7
+            "score": "3-0",
+            "probability": 10.6
           },
           {
             "score": "2-1",
-            "probability": 6.7
+            "probability": 9
+          },
+          {
+            "score": "1-1",
+            "probability": 7.8
           }
         ],
         "factors": [
-          "Venue: strong home fortress (67% win rate, 1.7 GPG at home)",
-          "Rest: home team well rested (13 days)",
-          "Rest: away team well rested (14 days)",
+          "Venue: 50% home win rate",
+          "Rest: home team well rested (10 days)",
+          "Rest: away team well rested (10 days)",
           "Home injuries: no injuries reported",
           "Away injuries: no injuries reported",
           "Weather: no weather data",
-          "Home motivation: title/promotion contender (2nd)",
-          "Home motivation: strong recent form (WWWDWD)",
-          "Away motivation: mid-table (10th)",
+          "Home motivation: playoff/European contention (3th)",
+          "Home motivation: strong recent form (DWWWDW)",
+          "Away motivation: mid-table (8th)",
           "H2H: h2h balanced (home 2W/3D/4L, away 4W/3D/2L from 9)"
         ],
         "model": {
-          "homeAttackStr": 1.128,
-          "homeDefenceStr": 0.263,
-          "awayAttackStr": 1.279,
-          "awayDefenceStr": 1.002
+          "homeAttackStr": 0.986,
+          "homeDefenceStr": 0.407,
+          "awayAttackStr": 1.327,
+          "awayDefenceStr": 1.09
         }
       },
       "likelyScorers": {
@@ -6333,12 +5421,12 @@
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 1.5,
-          "gamesSampled": 2
+          "avgCardsPerGame": 2,
+          "gamesSampled": 3
         },
         "away": {
-          "avgCardsPerGame": 1,
-          "gamesSampled": 2
+          "avgCardsPerGame": 2.7,
+          "gamesSampled": 3
         }
       },
       "weather": null,
@@ -6347,8 +5435,8 @@
         "away": []
       },
       "daysRest": {
-        "home": 13,
-        "away": 14
+        "home": 10,
+        "away": 10
       }
     },
     {
@@ -6378,46 +5466,46 @@
         "name": "Cardiff",
         "fullName": "Cardiff City FC",
         "crest": "https://crests.football-data.org/715.png",
-        "form": "WLLLWD",
+        "form": "DWLLLW",
         "rank": 18,
-        "points": 21
+        "points": 22
       },
       "prediction": {
-        "homeXG": 1.94,
-        "awayXG": 1.13,
+        "homeXG": 1.55,
+        "awayXG": 1.44,
         "predictedScore": "1-1",
-        "predictedScoreProb": 10.2,
+        "predictedScoreProb": 11.2,
         "outcomes": {
-          "homeWin": 55.8,
-          "draw": 22,
-          "awayWin": 21.9
+          "homeWin": 40.2,
+          "draw": 24.3,
+          "awayWin": 35.3
         },
         "topScores": [
           {
             "score": "1-1",
-            "probability": 10.2
+            "probability": 11.2
           },
           {
             "score": "2-1",
-            "probability": 9.9
-          },
-          {
-            "score": "1-0",
-            "probability": 9
-          },
-          {
-            "score": "2-0",
             "probability": 8.7
           },
           {
-            "score": "3-1",
-            "probability": 6.4
+            "score": "1-2",
+            "probability": 8.1
+          },
+          {
+            "score": "1-0",
+            "probability": 7.8
+          },
+          {
+            "score": "0-1",
+            "probability": 7.2
           }
         ],
         "factors": [
           "Venue: weak home record (0% win rate at home)",
           "Rest: home team well rested (14 days)",
-          "Rest: away team well rested (14 days)",
+          "Rest: away team well rested (11 days)",
           "Home injuries: no injuries reported",
           "Away injuries: no injuries reported",
           "Weather: no weather data",
@@ -6427,27 +5515,27 @@
           "H2H: h2h balanced (home 4W/2D/4L, away 4W/2D/4L from 10)"
         ],
         "model": {
-          "homeAttackStr": 0.668,
-          "homeDefenceStr": 2.376,
-          "awayAttackStr": 0.398,
-          "awayDefenceStr": 1.77
+          "homeAttackStr": 0.67,
+          "homeDefenceStr": 2.327,
+          "awayAttackStr": 0.503,
+          "awayDefenceStr": 1.425
         }
       },
       "likelyScorers": {
         "home": null,
         "away": {
           "name": "Jack Moylan",
-          "goals": 12
+          "goals": 13
         }
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 1,
-          "gamesSampled": 2
+          "avgCardsPerGame": 2,
+          "gamesSampled": 1
         },
         "away": {
-          "avgCardsPerGame": 2,
-          "gamesSampled": 2
+          "avgCardsPerGame": 1.7,
+          "gamesSampled": 3
         }
       },
       "weather": null,
@@ -6457,7 +5545,7 @@
       },
       "daysRest": {
         "home": 14,
-        "away": 14
+        "away": 11
       }
     },
     {
@@ -6478,68 +5566,67 @@
         "name": "Millwall",
         "fullName": "Millwall FC",
         "crest": "https://crests.football-data.org/384.png",
-        "form": "WLLLLL",
+        "form": "DWLLLL",
         "rank": 17,
-        "points": 21
+        "points": 22
       },
       "awayTeam": {
         "id": 348,
         "name": "Charlton",
         "fullName": "Charlton Athletic FC",
         "crest": "https://crests.football-data.org/348.png",
-        "form": "WLWLWL",
+        "form": "LWLWLW",
         "rank": 16,
         "points": 23
       },
       "prediction": {
-        "homeXG": 1.01,
-        "awayXG": 0.41,
+        "homeXG": 1.71,
+        "awayXG": 0.36,
         "predictedScore": "1-0",
-        "predictedScoreProb": 24.4,
+        "predictedScoreProb": 21.6,
         "outcomes": {
-          "homeWin": 49.8,
-          "draw": 35.3,
-          "awayWin": 14.9
+          "homeWin": 71,
+          "draw": 21.6,
+          "awayWin": 7.2
         },
         "topScores": [
           {
             "score": "1-0",
-            "probability": 24.4
-          },
-          {
-            "score": "0-0",
-            "probability": 24.2
+            "probability": 21.6
           },
           {
             "score": "2-0",
-            "probability": 12.3
+            "probability": 18.5
+          },
+          {
+            "score": "0-0",
+            "probability": 12.6
+          },
+          {
+            "score": "3-0",
+            "probability": 10.6
           },
           {
             "score": "1-1",
-            "probability": 10
-          },
-          {
-            "score": "0-1",
-            "probability": 9.9
+            "probability": 7.7
           }
         ],
         "factors": [
-          "Venue: weak home record (25% win rate at home)",
-          "Rest: home team well rested (14 days)",
-          "Rest: away team well rested (14 days)",
+          "Venue: weak home record (20% win rate at home)",
+          "Rest: home team well rested (11 days)",
+          "Rest: away team well rested (11 days)",
           "Home injuries: no injuries reported",
           "Away injuries: no injuries reported",
           "Weather: no weather data",
           "Home motivation: mid-table (17th)",
-          "Home motivation: poor recent form (WLLLLL)",
           "Away motivation: mid-table (16th)",
           "H2H: h2h favours home team (home 2W/1D/0L from 3)"
         ],
         "model": {
-          "homeAttackStr": 0.482,
-          "homeDefenceStr": 0.854,
-          "awayAttackStr": 0.403,
-          "awayDefenceStr": 1.107
+          "homeAttackStr": 0.76,
+          "homeDefenceStr": 1.025,
+          "awayAttackStr": 0.284,
+          "awayDefenceStr": 1.193
         }
       },
       "likelyScorers": {
@@ -6551,12 +5638,12 @@
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 1.5,
+          "avgCardsPerGame": 2.5,
           "gamesSampled": 2
         },
         "away": {
-          "avgCardsPerGame": 2.5,
-          "gamesSampled": 2
+          "avgCardsPerGame": 2.3,
+          "gamesSampled": 3
         }
       },
       "weather": null,
@@ -6565,8 +5652,8 @@
         "away": []
       },
       "daysRest": {
-        "home": 14,
-        "away": 14
+        "home": 11,
+        "away": 11
       }
     },
     {
@@ -6587,73 +5674,74 @@
         "name": "Birmingham",
         "fullName": "Birmingham City FC",
         "crest": "https://crests.football-data.org/332.png",
-        "form": "LLWLWW",
-        "rank": 6,
-        "points": 32
+        "form": "DLLWLW",
+        "rank": 5,
+        "points": 33
       },
       "awayTeam": {
         "id": 563,
         "name": "West Ham",
         "fullName": "West Ham United FC",
         "crest": "https://crests.football-data.org/563.png",
-        "form": "DWLDLD",
-        "rank": 9,
+        "form": "LDWLDL",
+        "rank": 12,
         "points": 28
       },
       "prediction": {
-        "homeXG": 2.77,
-        "awayXG": 1.5,
+        "homeXG": 2.88,
+        "awayXG": 1.68,
         "predictedScore": "2-1",
-        "predictedScoreProb": 8,
+        "predictedScoreProb": 7.3,
         "outcomes": {
-          "homeWin": 61.9,
-          "draw": 16.9,
-          "awayWin": 18.8
+          "homeWin": 59.7,
+          "draw": 16.7,
+          "awayWin": 20.6
         },
         "topScores": [
           {
             "score": "2-1",
-            "probability": 8
+            "probability": 7.3
           },
           {
             "score": "3-1",
-            "probability": 7.4
+            "probability": 7
           },
           {
             "score": "2-2",
-            "probability": 6
-          },
-          {
-            "score": "1-1",
-            "probability": 5.8
+            "probability": 6.1
           },
           {
             "score": "3-2",
-            "probability": 5.6
+            "probability": 5.9
+          },
+          {
+            "score": "1-1",
+            "probability": 5
           }
         ],
         "factors": [
-          "Venue: 50% home win rate",
-          "Rest: home team well rested (14 days)",
-          "Rest: away team well rested (15 days)",
+          "Venue: 40% home win rate",
+          "Rest: home team well rested (11 days)",
+          "Rest: away team well rested (11 days)",
           "Home injuries: no injuries reported",
           "Away injuries: no injuries reported",
           "Weather: no weather data",
-          "Home motivation: playoff/European contention (6th)",
-          "Away motivation: mid-table (9th)",
+          "Home motivation: playoff/European contention (5th)",
+          "Home motivation: poor recent form (DLLWLW)",
+          "Away motivation: mid-table (12th)",
           "H2H: no h2h data"
         ],
         "model": {
-          "homeAttackStr": 1.286,
-          "homeDefenceStr": 1.361,
-          "awayAttackStr": 0.92,
-          "awayDefenceStr": 1.016
+          "homeAttackStr": 1.462,
+          "homeDefenceStr": 1.646,
+          "awayAttackStr": 0.832,
+          "awayDefenceStr": 1.006
         }
       },
       "likelyScorers": {
         "home": {
           "name": "August Priske",
-          "goals": 8
+          "goals": 9
         },
         "away": {
           "name": "Jarrod Bowen",
@@ -6662,12 +5750,12 @@
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 1.5,
-          "gamesSampled": 2
+          "avgCardsPerGame": 1.7,
+          "gamesSampled": 3
         },
         "away": {
-          "avgCardsPerGame": 2.5,
-          "gamesSampled": 2
+          "avgCardsPerGame": 2.3,
+          "gamesSampled": 3
         }
       },
       "weather": null,
@@ -6676,8 +5764,8 @@
         "away": []
       },
       "daysRest": {
-        "home": 14,
-        "away": 15
+        "home": 11,
+        "away": 11
       }
     },
     {
@@ -6698,8 +5786,8 @@
         "name": "Swansea",
         "fullName": "Swansea City AFC",
         "crest": "https://crests.football-data.org/72.png",
-        "form": "WWLDLL",
-        "rank": 5,
+        "form": "LWWLDL",
+        "rank": 6,
         "points": 33
       },
       "awayTeam": {
@@ -6712,53 +5800,53 @@
         "points": 14
       },
       "prediction": {
-        "homeXG": 2.34,
-        "awayXG": 1.08,
-        "predictedScore": "2-1",
-        "predictedScoreProb": 9.7,
+        "homeXG": 1.91,
+        "awayXG": 1.45,
+        "predictedScore": "1-1",
+        "predictedScoreProb": 9.6,
         "outcomes": {
-          "homeWin": 64.5,
-          "draw": 18.5,
-          "awayWin": 16
+          "homeWin": 47.9,
+          "draw": 22.2,
+          "awayWin": 29.4
         },
         "topScores": [
           {
-            "score": "2-1",
-            "probability": 9.7
-          },
-          {
-            "score": "2-0",
-            "probability": 9
-          },
-          {
             "score": "1-1",
-            "probability": 8.3
+            "probability": 9.6
+          },
+          {
+            "score": "2-1",
+            "probability": 9.2
+          },
+          {
+            "score": "1-2",
+            "probability": 7
+          },
+          {
+            "score": "2-2",
+            "probability": 6.7
           },
           {
             "score": "1-0",
-            "probability": 7.7
-          },
-          {
-            "score": "3-1",
-            "probability": 7.5
+            "probability": 6.6
           }
         ],
         "factors": [
-          "Venue: strong home fortress (75% win rate, 2.8 GPG at home)",
-          "Rest: home team well rested (14 days)",
+          "Venue: 60% home win rate",
+          "Rest: home team well rested (11 days)",
           "Rest: away team well rested (13 days)",
           "Home injuries: no injuries reported",
           "Away injuries: no injuries reported",
           "Weather: no weather data",
-          "Home motivation: playoff/European contention (5th)",
+          "Home motivation: playoff/European contention (6th)",
           "Away motivation: relegation battle (23th of 24)",
           "H2H: h2h balanced (home 4W/2D/4L, away 4W/2D/4L from 10)"
         ],
         "model": {
-          "homeAttackStr": 1.766,
-          "homeDefenceStr": 0.675,
-          "awayAttackStr": 1.297,
-          "awayDefenceStr": 0.587
+          "homeAttackStr": 1.477,
+          "homeDefenceStr": 0.902,
+          "awayAttackStr": 1.272,
+          "awayDefenceStr": 0.59
         }
       },
       "likelyScorers": {
@@ -6770,12 +5858,12 @@
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 2,
-          "gamesSampled": 2
+          "avgCardsPerGame": 3,
+          "gamesSampled": 3
         },
         "away": {
           "avgCardsPerGame": 3,
-          "gamesSampled": 3
+          "gamesSampled": 2
         }
       },
       "weather": null,
@@ -6784,7 +5872,7 @@
         "away": []
       },
       "daysRest": {
-        "home": 14,
+        "home": 11,
         "away": 13
       }
     },
@@ -6806,68 +5894,69 @@
         "name": "Watford",
         "fullName": "Watford FC",
         "crest": "https://crests.football-data.org/346.png",
-        "form": "LDLLDW",
+        "form": "DLDLLD",
         "rank": 20,
-        "points": 16
+        "points": 17
       },
       "awayTeam": {
         "id": 60,
         "name": "Bolton",
         "fullName": "Bolton Wanderers FC",
         "crest": "https://crests.football-data.org/60.png",
-        "form": "WWLDLW",
-        "rank": 15,
-        "points": 24
+        "form": "WWWLDL",
+        "rank": 14,
+        "points": 27
       },
       "prediction": {
-        "homeXG": 0.66,
-        "awayXG": 1.47,
+        "homeXG": 0.73,
+        "awayXG": 1.69,
         "predictedScore": "0-1",
-        "predictedScoreProb": 17.4,
+        "predictedScoreProb": 15.1,
         "outcomes": {
-          "homeWin": 16.8,
-          "draw": 26.5,
-          "awayWin": 56.6
+          "homeWin": 15.7,
+          "draw": 23.7,
+          "awayWin": 60.4
         },
         "topScores": [
           {
             "score": "0-1",
-            "probability": 17.4
+            "probability": 15.1
           },
           {
             "score": "0-2",
             "probability": 12.8
           },
           {
-            "score": "0-0",
-            "probability": 11.8
-          },
-          {
             "score": "1-1",
-            "probability": 11.5
+            "probability": 10.9
           },
           {
             "score": "1-2",
-            "probability": 8.5
+            "probability": 9.3
+          },
+          {
+            "score": "0-0",
+            "probability": 8.9
           }
         ],
         "factors": [
           "Venue: weak home record (25% win rate at home)",
-          "Rest: home team well rested (14 days)",
-          "Rest: away team well rested (14 days)",
+          "Rest: home team well rested (11 days)",
+          "Rest: away team well rested (11 days)",
           "Home injuries: no injuries reported",
           "Away injuries: no injuries reported",
           "Weather: no weather data",
           "Home motivation: close to relegation zone (20th)",
-          "Home motivation: poor recent form (LDLLDW)",
-          "Away motivation: mid-table (15th)",
+          "Home motivation: poor recent form (DLDLLD)",
+          "Away motivation: mid-table (14th)",
+          "Away motivation: strong recent form (WWWLDL)",
           "H2H: no h2h data"
         ],
         "model": {
-          "homeAttackStr": 0.312,
-          "homeDefenceStr": 0.716,
-          "awayAttackStr": 1.716,
-          "awayDefenceStr": 1.154
+          "homeAttackStr": 0.389,
+          "homeDefenceStr": 0.791,
+          "awayAttackStr": 1.688,
+          "awayDefenceStr": 1.021
         }
       },
       "likelyScorers": {
@@ -6879,12 +5968,12 @@
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 3,
-          "gamesSampled": 2
+          "avgCardsPerGame": 4.3,
+          "gamesSampled": 3
         },
         "away": {
-          "avgCardsPerGame": 1.5,
-          "gamesSampled": 2
+          "avgCardsPerGame": 1.7,
+          "gamesSampled": 3
         }
       },
       "weather": null,
@@ -6893,8 +5982,8 @@
         "away": []
       },
       "daysRest": {
-        "home": 14,
-        "away": 14
+        "home": 11,
+        "away": 11
       }
     },
     {
@@ -6915,9 +6004,9 @@
         "name": "Middlesbrough",
         "fullName": "Middlesbrough FC",
         "crest": "https://crests.football-data.org/343.png",
-        "form": "DLWWDL",
-        "rank": 4,
-        "points": 36
+        "form": "WDLWWD",
+        "rank": 2,
+        "points": 39
       },
       "awayTeam": {
         "id": 325,
@@ -6925,75 +6014,75 @@
         "fullName": "Portsmouth FC",
         "crest": "https://crests.football-data.org/325.png",
         "form": "LLWDLW",
-        "rank": 14,
+        "rank": 15,
         "points": 26
       },
       "prediction": {
-        "homeXG": 1.47,
-        "awayXG": 0.24,
+        "homeXG": 1.53,
+        "awayXG": 0.22,
         "predictedScore": "1-0",
-        "predictedScoreProb": 26.7,
+        "predictedScoreProb": 26.6,
         "outcomes": {
-          "homeWin": 69.2,
-          "draw": 25.1,
-          "awayWin": 5.7
+          "homeWin": 71.1,
+          "draw": 23.7,
+          "awayWin": 5
         },
         "topScores": [
           {
             "score": "1-0",
-            "probability": 26.7
+            "probability": 26.6
           },
           {
             "score": "2-0",
-            "probability": 19.6
+            "probability": 20.3
           },
           {
             "score": "0-0",
-            "probability": 18.2
+            "probability": 17.4
           },
           {
             "score": "3-0",
-            "probability": 9.6
+            "probability": 10.4
           },
           {
             "score": "1-1",
-            "probability": 6.3
+            "probability": 5.9
           }
         ],
         "factors": [
           "Venue: strong home fortress (75% win rate, 2.0 GPG at home)",
-          "Rest: home team well rested (14 days)",
+          "Rest: home team well rested (11 days)",
           "Rest: away team well rested (14 days)",
           "Home injuries: no injuries reported",
           "Away injuries: no injuries reported",
           "Weather: no weather data",
-          "Home motivation: playoff/European contention (4th)",
-          "Away motivation: mid-table (14th)",
+          "Home motivation: title/promotion contender (2nd)",
+          "Away motivation: mid-table (15th)",
           "Away motivation: poor recent form (LLWDLW)",
           "H2H: h2h favours away team (away 3W/1D/0L from 4)"
         ],
         "model": {
-          "homeAttackStr": 1.132,
-          "homeDefenceStr": 0.509,
-          "awayAttackStr": 0.385,
-          "awayDefenceStr": 0.575
+          "homeAttackStr": 1.172,
+          "homeDefenceStr": 0.471,
+          "awayAttackStr": 0.377,
+          "awayDefenceStr": 0.576
         }
       },
       "likelyScorers": {
         "home": {
           "name": "William Lankshear",
-          "goals": 15
+          "goals": 16
         },
         "away": null
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 1.5,
-          "gamesSampled": 2
+          "avgCardsPerGame": 1.7,
+          "gamesSampled": 3
         },
         "away": {
-          "avgCardsPerGame": 2.3,
-          "gamesSampled": 3
+          "avgCardsPerGame": 2.5,
+          "gamesSampled": 2
         }
       },
       "weather": null,
@@ -7002,7 +6091,7 @@
         "away": []
       },
       "daysRest": {
-        "home": 14,
+        "home": 11,
         "away": 14
       }
     },
@@ -7024,68 +6113,68 @@
         "name": "Norwich",
         "fullName": "Norwich City FC",
         "crest": "https://crests.football-data.org/68.png",
-        "form": "DDDWWW",
-        "rank": 12,
-        "points": 27
+        "form": "DDDDWW",
+        "rank": 13,
+        "points": 28
       },
       "awayTeam": {
         "id": 76,
         "name": "Wolverhampton",
         "fullName": "Wolverhampton Wanderers FC",
         "crest": "https://crests.football-data.org/76.png",
-        "form": "WDWWDW",
+        "form": "WWDWWD",
         "rank": 1,
-        "points": 38
+        "points": 41
       },
       "prediction": {
-        "homeXG": 0.8,
-        "awayXG": 1.13,
+        "homeXG": 0.52,
+        "awayXG": 1.12,
         "predictedScore": "0-1",
-        "predictedScoreProb": 16.4,
+        "predictedScoreProb": 21.7,
         "outcomes": {
-          "homeWin": 25.8,
-          "draw": 30.9,
-          "awayWin": 43.2
+          "homeWin": 17.2,
+          "draw": 32.5,
+          "awayWin": 50.3
         },
         "topScores": [
           {
             "score": "0-1",
-            "probability": 16.4
+            "probability": 21.7
           },
           {
             "score": "0-0",
-            "probability": 14.6
-          },
-          {
-            "score": "1-1",
-            "probability": 13.1
-          },
-          {
-            "score": "1-0",
-            "probability": 11.6
+            "probability": 19.4
           },
           {
             "score": "0-2",
-            "probability": 9.3
+            "probability": 12.1
+          },
+          {
+            "score": "1-1",
+            "probability": 11.3
+          },
+          {
+            "score": "1-0",
+            "probability": 10.1
           }
         ],
         "factors": [
           "Venue: 40% home win rate",
-          "Rest: home team well rested (14 days)",
-          "Rest: away team well rested (14 days)",
+          "Rest: home team well rested (11 days)",
+          "Rest: away team well rested (11 days)",
           "Home injuries: no injuries reported",
           "Away injuries: no injuries reported",
           "Weather: no weather data",
-          "Home motivation: mid-table (12th)",
+          "Home motivation: mid-table (13th)",
           "Away motivation: title/promotion contender (1st)",
-          "Away motivation: strong recent form (WDWWDW)",
+          "Away motivation: strong recent form (WWDWWD)",
           "H2H: h2h balanced (home 0W/2D/1L, away 1W/2D/0L from 3)"
         ],
         "model": {
-          "homeAttackStr": 0.992,
-          "homeDefenceStr": 1.013,
-          "awayAttackStr": 0.876,
-          "awayDefenceStr": 0.403
+          "homeAttackStr": 0.987,
+          "homeDefenceStr": 1.029,
+          "awayAttackStr": 0.83,
+          "awayDefenceStr": 0.268
         }
       },
       "likelyScorers": {
@@ -7100,12 +6189,12 @@
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 0,
-          "gamesSampled": 1
+          "avgCardsPerGame": 0.5,
+          "gamesSampled": 2
         },
         "away": {
-          "avgCardsPerGame": 1.5,
-          "gamesSampled": 2
+          "avgCardsPerGame": 1.7,
+          "gamesSampled": 3
         }
       },
       "weather": null,
@@ -7114,8 +6203,8 @@
         "away": []
       },
       "daysRest": {
-        "home": 14,
-        "away": 14
+        "home": 11,
+        "away": 11
       }
     },
     {
@@ -7146,31 +6235,31 @@
         "fullName": "Stoke City FC",
         "crest": "https://crests.football-data.org/70.png",
         "form": "WLWWWW",
-        "rank": 3,
+        "rank": 4,
         "points": 38
       },
       "prediction": {
         "homeXG": 0.61,
-        "awayXG": 1.31,
+        "awayXG": 1.29,
         "predictedScore": "0-1",
-        "predictedScoreProb": 19.3,
+        "predictedScoreProb": 19.4,
         "outcomes": {
-          "homeWin": 17.2,
-          "draw": 29,
-          "awayWin": 53.7
+          "homeWin": 17.5,
+          "draw": 29.2,
+          "awayWin": 53.3
         },
         "topScores": [
           {
             "score": "0-1",
-            "probability": 19.3
+            "probability": 19.4
           },
           {
             "score": "0-0",
-            "probability": 14.7
+            "probability": 15
           },
           {
             "score": "0-2",
-            "probability": 12.6
+            "probability": 12.5
           },
           {
             "score": "1-1",
@@ -7178,7 +6267,7 @@
           },
           {
             "score": "1-0",
-            "probability": 8.9
+            "probability": 9.1
           }
         ],
         "factors": [
@@ -7189,15 +6278,15 @@
           "Away injuries: no injuries reported",
           "Weather: no weather data",
           "Home motivation: relegation battle (22th of 24)",
-          "Away motivation: playoff/European contention (3th)",
+          "Away motivation: playoff/European contention (4th)",
           "Away motivation: strong recent form (WLWWWW)",
           "H2H: h2h balanced (home 2W/2D/0L, away 0W/2D/2L from 4)"
         ],
         "model": {
-          "homeAttackStr": 0.575,
-          "homeDefenceStr": 1.04,
-          "awayAttackStr": 1,
-          "awayDefenceStr": 0.614
+          "homeAttackStr": 0.576,
+          "homeDefenceStr": 1.02,
+          "awayAttackStr": 0.979,
+          "awayDefenceStr": 0.617
         }
       },
       "likelyScorers": {
@@ -7206,12 +6295,12 @@
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 3.3,
-          "gamesSampled": 3
+          "avgCardsPerGame": 3,
+          "gamesSampled": 2
         },
         "away": {
-          "avgCardsPerGame": 3,
-          "gamesSampled": 3
+          "avgCardsPerGame": 3.5,
+          "gamesSampled": 2
         }
       },
       "weather": null,
@@ -7257,22 +6346,22 @@
       },
       "prediction": {
         "homeXG": 1.97,
-        "awayXG": 0.91,
+        "awayXG": 0.9,
         "predictedScore": "1-0",
-        "predictedScoreProb": 11.1,
+        "predictedScoreProb": 11.2,
         "outcomes": {
-          "homeWin": 61.7,
+          "homeWin": 62,
           "draw": 21.2,
-          "awayWin": 16.7
+          "awayWin": 16.4
         },
         "topScores": [
           {
             "score": "1-0",
-            "probability": 11.1
+            "probability": 11.2
           },
           {
             "score": "2-0",
-            "probability": 10.9
+            "probability": 11.1
           },
           {
             "score": "1-1",
@@ -7301,10 +6390,10 @@
           "H2H: no h2h data"
         ],
         "model": {
-          "homeAttackStr": 0.614,
-          "homeDefenceStr": 1.219,
-          "awayAttackStr": 0.634,
-          "awayDefenceStr": 1.652
+          "homeAttackStr": 0.617,
+          "homeDefenceStr": 1.192,
+          "awayAttackStr": 0.622,
+          "awayDefenceStr": 1.659
         }
       },
       "likelyScorers": {
@@ -7314,11 +6403,11 @@
       "discipline": {
         "home": {
           "avgCardsPerGame": 1,
-          "gamesSampled": 3
+          "gamesSampled": 2
         },
         "away": {
-          "avgCardsPerGame": 1.7,
-          "gamesSampled": 3
+          "avgCardsPerGame": 2,
+          "gamesSampled": 2
         }
       },
       "weather": null,
@@ -7349,67 +6438,69 @@
         "name": "Wrexham",
         "fullName": "Wrexham AFC",
         "crest": "https://crests.football-data.org/404.png",
-        "form": "DWDWDW",
-        "rank": 13,
-        "points": 26
+        "form": "WDWDWD",
+        "rank": 10,
+        "points": 29
       },
       "awayTeam": {
         "id": 69,
         "name": "QPR",
         "fullName": "Queens Park Rangers FC",
         "crest": "https://crests.football-data.org/69.png",
-        "form": "LDDWWD",
-        "rank": 8,
+        "form": "LLDDWW",
+        "rank": 9,
         "points": 29
       },
       "prediction": {
-        "homeXG": 1.49,
+        "homeXG": 1.81,
         "awayXG": 0.2,
         "predictedScore": "1-0",
-        "predictedScoreProb": 27.5,
+        "predictedScoreProb": 24.3,
         "outcomes": {
-          "homeWin": 70.8,
-          "draw": 24.4,
-          "awayWin": 4.7
+          "homeWin": 77.5,
+          "draw": 18.7,
+          "awayWin": 3.5
         },
         "topScores": [
           {
             "score": "1-0",
-            "probability": 27.5
+            "probability": 24.3
           },
           {
             "score": "2-0",
-            "probability": 20.5
+            "probability": 21.9
           },
           {
             "score": "0-0",
-            "probability": 18.5
+            "probability": 13.4
           },
           {
             "score": "3-0",
-            "probability": 10.2
+            "probability": 13.2
           },
           {
-            "score": "1-1",
-            "probability": 5.5
+            "score": "4-0",
+            "probability": 6
           }
         ],
         "factors": [
-          "Venue: strong home fortress (67% win rate, 1.3 GPG at home)",
-          "Rest: home team well rested (14 days)",
-          "Rest: away team well rested (14 days)",
+          "Venue: strong home fortress (75% win rate, 1.5 GPG at home)",
+          "Rest: home team well rested (11 days)",
+          "Rest: away team well rested (11 days)",
           "Home injuries: no injuries reported",
           "Away injuries: no injuries reported",
           "Weather: no weather data",
-          "Home motivation: mid-table (13th)",
-          "Away motivation: mid-table (8th)",
+          "Home motivation: mid-table (10th)",
+          "Home motivation: strong recent form (WDWDWD)",
+          "Away motivation: mid-table (9th)",
+          "Away motivation: poor recent form (LLDDWW)",
           "H2H: h2h balanced (home 1W/0D/1L, away 1W/0D/1L from 2)"
         ],
         "model": {
-          "homeAttackStr": 0.822,
-          "homeDefenceStr": 0.293,
-          "awayAttackStr": 0.573,
-          "awayDefenceStr": 0.82
+          "homeAttackStr": 0.968,
+          "homeDefenceStr": 0.203,
+          "awayAttackStr": 0.532,
+          "awayDefenceStr": 0.829
         }
       },
       "likelyScorers": {
@@ -7421,12 +6512,12 @@
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 1.5,
-          "gamesSampled": 2
+          "avgCardsPerGame": 1,
+          "gamesSampled": 3
         },
         "away": {
-          "avgCardsPerGame": 1.5,
-          "gamesSampled": 2
+          "avgCardsPerGame": 1.3,
+          "gamesSampled": 3
         }
       },
       "weather": null,
@@ -7435,8 +6526,8 @@
         "away": []
       },
       "daysRest": {
-        "home": 14,
-        "away": 14
+        "home": 11,
+        "away": 11
       }
     },
     {
@@ -7466,46 +6557,46 @@
         "name": "Blackburn",
         "fullName": "Blackburn Rovers FC",
         "crest": "https://crests.football-data.org/59.png",
-        "form": "LWWDWL",
+        "form": "DLWWDW",
         "rank": 11,
-        "points": 28
+        "points": 29
       },
       "prediction": {
-        "homeXG": 4.35,
+        "homeXG": 4.42,
         "awayXG": 0.39,
         "predictedScore": "4-0",
-        "predictedScoreProb": 13.1,
+        "predictedScoreProb": 13,
         "outcomes": {
-          "homeWin": 81,
-          "draw": 3.1,
+          "homeWin": 80.4,
+          "draw": 3,
           "awayWin": 0.8
         },
         "topScores": [
           {
             "score": "4-0",
-            "probability": 13.1
+            "probability": 13
           },
           {
             "score": "3-0",
-            "probability": 12
+            "probability": 11.7
           },
           {
             "score": "5-0",
-            "probability": 11.4
-          },
-          {
-            "score": "2-0",
-            "probability": 8.3
+            "probability": 11.5
           },
           {
             "score": "6-0",
-            "probability": 8.3
+            "probability": 8.4
+          },
+          {
+            "score": "2-0",
+            "probability": 8
           }
         ],
         "factors": [
           "Venue: strong home fortress (100% win rate, 2.7 GPG at home)",
           "Rest: home team well rested (14 days)",
-          "Rest: away team well rested (14 days)",
+          "Rest: away team well rested (11 days)",
           "Home injuries: no injuries reported",
           "Away injuries: no injuries reported",
           "Weather: no weather data",
@@ -7514,10 +6605,10 @@
           "H2H: h2h balanced (home 2W/1D/1L, away 1W/1D/2L from 4)"
         ],
         "model": {
-          "homeAttackStr": 1.511,
-          "homeDefenceStr": 0.333,
+          "homeAttackStr": 1.52,
+          "homeDefenceStr": 0.328,
           "awayAttackStr": 0.966,
-          "awayDefenceStr": 1.302
+          "awayDefenceStr": 1.328
         }
       },
       "likelyScorers": {
@@ -7532,12 +6623,12 @@
       },
       "discipline": {
         "home": {
-          "avgCardsPerGame": 0.7,
-          "gamesSampled": 3
+          "avgCardsPerGame": 0.5,
+          "gamesSampled": 2
         },
         "away": {
           "avgCardsPerGame": 3,
-          "gamesSampled": 2
+          "gamesSampled": 3
         }
       },
       "weather": null,
@@ -7547,7 +6638,7 @@
       },
       "daysRest": {
         "home": 14,
-        "away": 14
+        "away": 11
       }
     }
   ],
@@ -7569,12 +6660,12 @@
       "shortName": "CH",
       "totalTeams": 24,
       "leagueAvg": {
-        "avgHomeGoals": 1.6057692307692308,
-        "avgAwayGoals": 1.1730769230769231,
-        "avgGoalsPerGame": 2.7788461538461537,
-        "games": 104
+        "avgHomeGoals": 1.5892857142857142,
+        "avgAwayGoals": 1.2053571428571428,
+        "avgGoalsPerGame": 2.794642857142857,
+        "games": 112
       },
-      "gamesRemaining": 27
+      "gamesRemaining": 26
     }
   }
 }
