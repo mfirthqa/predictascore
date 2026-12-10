@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T06:18:17.577Z",
+  "generated": "2026-12-10T06:05:41.758Z",
   "results": [
     {
       "id": 560658,
@@ -300,46 +300,6 @@
       "homeScore": 1,
       "awayScore": 1,
       "winner": "draw"
-    },
-    {
-      "id": 561961,
-      "date": "2026-11-25T19:45:00Z",
-      "league": "ELC",
-      "homeTeam": "Watford",
-      "awayTeam": "Blackburn",
-      "homeScore": 0,
-      "awayScore": 1,
-      "winner": "away"
-    },
-    {
-      "id": 561963,
-      "date": "2026-11-25T19:45:00Z",
-      "league": "ELC",
-      "homeTeam": "Bolton",
-      "awayTeam": "West Brom",
-      "homeScore": 1,
-      "awayScore": 3,
-      "winner": "away"
-    },
-    {
-      "id": 561964,
-      "date": "2026-11-25T19:45:00Z",
-      "league": "ELC",
-      "homeTeam": "Burnley",
-      "awayTeam": "Birmingham",
-      "homeScore": 0,
-      "awayScore": 2,
-      "winner": "away"
-    },
-    {
-      "id": 561962,
-      "date": "2026-11-25T20:00:00Z",
-      "league": "ELC",
-      "homeTeam": "Stoke",
-      "awayTeam": "Millwall",
-      "homeScore": 2,
-      "awayScore": 1,
-      "winner": "home"
     },
     {
       "id": 561968,
@@ -659,6 +619,46 @@
       "awayTeam": "Watford",
       "homeScore": 3,
       "awayScore": 3,
+      "winner": "draw"
+    },
+    {
+      "id": 561998,
+      "date": "2026-12-09T19:45:00Z",
+      "league": "ELC",
+      "homeTeam": "Preston NE",
+      "awayTeam": "Portsmouth",
+      "homeScore": 0,
+      "awayScore": 1,
+      "winner": "away"
+    },
+    {
+      "id": 561999,
+      "date": "2026-12-09T19:45:00Z",
+      "league": "ELC",
+      "homeTeam": "Lincoln City",
+      "awayTeam": "Stoke",
+      "homeScore": 2,
+      "awayScore": 0,
+      "winner": "home"
+    },
+    {
+      "id": 562000,
+      "date": "2026-12-09T19:45:00Z",
+      "league": "ELC",
+      "homeTeam": "Derby County",
+      "awayTeam": "Bristol City",
+      "homeScore": 3,
+      "awayScore": 0,
+      "winner": "home"
+    },
+    {
+      "id": 561997,
+      "date": "2026-12-09T20:00:00Z",
+      "league": "ELC",
+      "homeTeam": "Southampton",
+      "awayTeam": "Burnley",
+      "homeScore": 1,
+      "awayScore": 1,
       "winner": "draw"
     }
   ]
