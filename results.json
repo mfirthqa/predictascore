@@ -1,16 +1,6 @@
 {
-  "generated": "2026-12-11T06:17:06.094Z",
+  "generated": "2026-12-12T06:05:35.257Z",
   "results": [
-    {
-      "id": 560658,
-      "date": "2026-11-27T20:00:00Z",
-      "league": "PL",
-      "homeTeam": "Nottingham",
-      "awayTeam": "Chelsea",
-      "homeScore": 3,
-      "awayScore": 2,
-      "winner": "home"
-    },
     {
       "id": 560652,
       "date": "2026-11-28T15:00:00Z",
@@ -300,16 +290,6 @@
       "homeScore": 1,
       "awayScore": 1,
       "winner": "draw"
-    },
-    {
-      "id": 561968,
-      "date": "2026-11-27T20:00:00Z",
-      "league": "ELC",
-      "homeTeam": "Southampton",
-      "awayTeam": "Middlesbrough",
-      "homeScore": 2,
-      "awayScore": 0,
-      "winner": "home"
     },
     {
       "id": 561969,
