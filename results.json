@@ -1,16 +1,6 @@
 {
-  "generated": "2026-12-15T06:16:17.710Z",
+  "generated": "2026-12-16T06:07:10.640Z",
   "results": [
-    {
-      "id": 560668,
-      "date": "2026-12-01T20:00:00Z",
-      "league": "PL",
-      "homeTeam": "Coventry City",
-      "awayTeam": "Ipswich Town",
-      "homeScore": 2,
-      "awayScore": 0,
-      "winner": "home"
-    },
     {
       "id": 560663,
       "date": "2026-12-02T19:30:00Z",
@@ -289,6 +279,16 @@
       "awayTeam": "Man United",
       "homeScore": 2,
       "awayScore": 1,
+      "winner": "home"
+    },
+    {
+      "id": 560684,
+      "date": "2026-12-14T20:00:00Z",
+      "league": "PL",
+      "homeTeam": "Hull City",
+      "awayTeam": "Tottenham",
+      "homeScore": 2,
+      "awayScore": 0,
       "winner": "home"
     },
     {
