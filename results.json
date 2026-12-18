@@ -1,16 +1,6 @@
 {
-  "generated": "2026-12-17T06:19:00.794Z",
+  "generated": "2026-12-18T06:08:04.095Z",
   "results": [
-    {
-      "id": 560662,
-      "date": "2026-12-03T20:00:00Z",
-      "league": "PL",
-      "homeTeam": "Tottenham",
-      "awayTeam": "Fulham",
-      "homeScore": 1,
-      "awayScore": 1,
-      "winner": "draw"
-    },
     {
       "id": 560676,
       "date": "2026-12-05T12:30:00Z",
