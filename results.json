@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T06:20:45.374Z",
+  "generated": "2026-12-26T06:08:49.632Z",
   "results": [
     {
       "id": 560686,
@@ -200,16 +200,6 @@
       "homeScore": 0,
       "awayScore": 2,
       "winner": "away"
-    },
-    {
-      "id": 562006,
-      "date": "2026-12-11T20:00:00Z",
-      "league": "ELC",
-      "homeTeam": "Bolton",
-      "awayTeam": "Wrexham",
-      "homeScore": 1,
-      "awayScore": 0,
-      "winner": "home"
     },
     {
       "id": 562003,
