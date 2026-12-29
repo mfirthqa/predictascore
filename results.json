@@ -1,16 +1,6 @@
 {
-  "generated": "2026-12-28T06:06:52.382Z",
+  "generated": "2026-12-29T06:09:29.901Z",
   "results": [
-    {
-      "id": 560684,
-      "date": "2026-12-14T20:00:00Z",
-      "league": "PL",
-      "homeTeam": "Hull City",
-      "awayTeam": "Tottenham",
-      "homeScore": 2,
-      "awayScore": 0,
-      "winner": "home"
-    },
     {
       "id": 560695,
       "date": "2026-12-19T12:30:00Z",
