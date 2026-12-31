@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T06:10:33.556Z",
+  "generated": "2026-12-31T06:14:12.271Z",
   "results": [
     {
       "id": 560695,
@@ -230,6 +230,76 @@
       "homeScore": 0,
       "awayScore": 0,
       "winner": "draw"
+    },
+    {
+      "id": 560712,
+      "date": "2026-12-30T19:30:00Z",
+      "league": "PL",
+      "homeTeam": "Fulham",
+      "awayTeam": "Arsenal",
+      "homeScore": 1,
+      "awayScore": 2,
+      "winner": "away"
+    },
+    {
+      "id": 560713,
+      "date": "2026-12-30T19:30:00Z",
+      "league": "PL",
+      "homeTeam": "Coventry City",
+      "awayTeam": "Brentford",
+      "homeScore": 1,
+      "awayScore": 3,
+      "winner": "away"
+    },
+    {
+      "id": 560715,
+      "date": "2026-12-30T19:30:00Z",
+      "league": "PL",
+      "homeTeam": "Newcastle",
+      "awayTeam": "Nottingham",
+      "homeScore": 2,
+      "awayScore": 2,
+      "winner": "draw"
+    },
+    {
+      "id": 560717,
+      "date": "2026-12-30T19:30:00Z",
+      "league": "PL",
+      "homeTeam": "Man United",
+      "awayTeam": "Sunderland",
+      "homeScore": 2,
+      "awayScore": 0,
+      "winner": "home"
+    },
+    {
+      "id": 560721,
+      "date": "2026-12-30T19:30:00Z",
+      "league": "PL",
+      "homeTeam": "Crystal Palace",
+      "awayTeam": "Bournemouth",
+      "homeScore": 0,
+      "awayScore": 2,
+      "winner": "away"
+    },
+    {
+      "id": 560714,
+      "date": "2026-12-30T20:15:00Z",
+      "league": "PL",
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Liverpool",
+      "homeScore": 2,
+      "awayScore": 5,
+      "winner": "away"
+    },
+    {
+      "id": 560718,
+      "date": "2026-12-30T20:15:00Z",
+      "league": "PL",
+      "homeTeam": "Ipswich Town",
+      "awayTeam": "Chelsea",
+      "homeScore": 0,
+      "awayScore": 4,
+      "winner": "away"
     },
     {
       "id": 562021,
