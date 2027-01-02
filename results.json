@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T06:04:23.558Z",
+  "generated": "2027-01-02T06:00:20.433Z",
   "results": [
     {
       "id": 560695,
@@ -300,16 +300,6 @@
       "homeScore": 0,
       "awayScore": 4,
       "winner": "away"
-    },
-    {
-      "id": 562021,
-      "date": "2026-12-18T20:00:00Z",
-      "league": "ELC",
-      "homeTeam": "West Brom",
-      "awayTeam": "Sheffield Utd",
-      "homeScore": 2,
-      "awayScore": 0,
-      "winner": "home"
     },
     {
       "id": 562014,
